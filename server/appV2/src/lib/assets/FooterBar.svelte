@@ -1,65 +1,26 @@
-
 <script>
-  //@ts-nocheck
-    export let Map_name;
-    export let Map_type;
+  let { Map_name, Map_type } = $props();
 
-  import { onMount, onDestroy } from 'svelte';
+  const sizes = {
+    wide:  { name: 'text-[68px]', type: 'text-[28px]' },
+    mid:   { name: 'text-[54px]', type: 'text-[24px]' },
+    small: { name: 'text-[42px]', type: 'text-[20px]' }
+  };
 
-  let container;
-  let width = 0;
-  let height = 0;
-  let observer;
-
-  onMount(() => {
-    observer = new ResizeObserver(([entry]) => {
-      width = entry.contentRect.width;
-      height = entry.contentRect.height;
-    });
-
-    observer.observe(container);
-  });
-
-  onDestroy(() => {
-    observer?.disconnect();
-  });
+  let width = $state(0);
+  let s = $derived(width >= 500 ? sizes.wide : width >= 300 ? sizes.mid : sizes.small);
 </script>
 
-
-<div bind:this={container} class="w-full h-full">
-  {#if width >= 500}
-  <div class="absolute bottom-0 inset-x-0 z-20 bg-[#0a0a0add] h-[116px] text-white">
-    <div class="max-w-8xl mx-auto py-6 px-8 text-center">
-      <p class="text-5xl tracking-wide">
-          {Map_name} 
-      </p>
-      <p class="text-2xl tracking-wide">
-          {Map_type}
-      </p>
-    </div>
+<div bind:clientWidth={width} class="w-full h-full">
+  <div
+    class="absolute bottom-0 inset-x-0 z-20 h-[116px] bg-[#0a0a0add] text-white
+           flex flex-col items-center justify-center shadow-[inset_0_4px_0_0_#ffffff26]"
+  >
+    <p class="max-w-full truncate px-8 translate-y-[0.1em] font-[teko] uppercase tracking-wider leading-[1.1] {s.name}">
+      {Map_name}
+    </p>
+    <p class="uppercase tracking-[0.3em] leading-none text-white/60 {s.type}">
+      {Map_type}
+    </p>
   </div>
-  {:else if width >= 300}
-<div class="absolute bottom-0 inset-x-0 z-20 bg-[#0a0a0add] h-[116px] text-white">
-    <div class="max-w-6xl mx-auto py-6 px-6 text-center">
-      <p class="text-4xl tracking-wide">
-          {Map_name} 
-      </p>
-      <p class="text-xl tracking-wide">
-          {Map_type}
-      </p>
-    </div>
-  </div>
-  {:else}
-  <div class="absolute bottom-0 inset-x-0 z-20 bg-[#0a0a0add] h-[116px] text-white">
-      <div class="max-w-6xl mx-auto py-6 px-6 text-center">
-      <p class="text-2xl tracking-wide">
-          {Map_name} 
-      </p>
-      <p class="text-l tracking-wide">
-          {Map_type}
-      </p>
-    </div>
-  </div>
-  {/if}
 </div>
-
