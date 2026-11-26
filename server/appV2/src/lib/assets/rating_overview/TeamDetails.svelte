@@ -3,6 +3,8 @@
   import Detail from "./Detail.svelte";
   let { teamid,season } = $props();
     let data = $state();
+  
+  const COLS = 4;
 
   async function getIDVData(id,season) {
     try {
@@ -18,12 +20,18 @@
   $effect(()=>{
     getIDVData(teamid,season);
   })
+  const filler = $derived((COLS-(data.length%COLS))%COLS);
 </script>
 
 {#if data != null}
-<div class="w-full h-auto shrink-0 p-1 grid grid-cols-4 gap-1">
+<div class="w-full grid grid-cols-4 bg-white/5
+            border-x border-white/25 border-b border-b-white/10
+            shadow-[inset_3px_0_0_0_#fde047]">
 {#each data as item }
   <Detail head_txt={item.txt} value={item.value}></Detail>
 {/each}
+  {#each Array(filler) as _}
+    <div class="border-l border-white/15 border-b border-b-white/10"></div>
+  {/each}
 </div>
 {/if}
