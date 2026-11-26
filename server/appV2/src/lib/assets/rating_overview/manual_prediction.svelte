@@ -8,7 +8,7 @@ let predData=$state({})
 
 let leftfade = $state("");
 let rightfade = $state("");
-let {trigger = $bindable(true), team1,team2,select_map} = $props();
+let {trigger = $bindable(true), team1,team2,select_map, sharedata} = $props();
 
 $effect(()=>{
   if(select_map==undefined||team1==undefined||team2==undefined)
@@ -25,6 +25,7 @@ async function getPred(map,t1,t2) {
         headers: { "Content-Type": "application/json" },
       });
       predData = await res.json();
+	  sharedata(predData);
     } catch (err) {
       console.warn(err);
     }
