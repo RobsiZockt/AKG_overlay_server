@@ -8,7 +8,7 @@
   import { onMount, settled } from "svelte";
   import Textfield from "../Textfield.svelte";
   import TimeField from "../TimeField.svelte";
-  import BoxText from "$lib/assets/wrapper/BoxText.svelte";
+  import SetupCard from "../SetupCard.svelte";
 
 
 
@@ -132,65 +132,79 @@ async function reset() {
   })
 </script>
 
-<div class="flex flex-col w-full h-full items-center">
-<BoxText title="Select Teams">
-  <div class="flex items-center w-[80%] gap-3">
-    <DropdownMenu list={$teamdata} bind:value={first_team} nulltext="First named team" width={300} ></DropdownMenu>
-    <DropdownMenu list={$teamdata} bind:value={second_team} nulltext="Second named team" width={300} ></DropdownMenu>
-  </div>
-</BoxText>
-<BoxText title="Caster Setup">
-  <div class=" w-[80%] h-fit">
-    {#if $casters!=null}
-      {#each casters_local as caster}
-        <div class="flex w-full gap-1 h-fit pb-3">
-				<p>Caster: </p>
-          <Textfield placeholdertxt="Name" bind:value={caster.name} width={300} onBlur={()=>saveCaster(caster.id - 1)}></Textfield>
-          <Textfield placeholdertxt="Social name" bind:value={caster.social} width={300} onBlur={()=>saveCaster(caster.id - 1)}></Textfield>
-          <Textfield placeholdertxt="social ico" bind:value={caster.social_ico} onBlur={()=>saveCaster(caster.id - 1)}></Textfield>
+<div class="w-full h-full min-h-0 overflow-y-auto p-4 [scrollbar-width:thin] [scrollbar-color:#4a4d52_#2b2d30]">
+  <div class="grid grid-cols-1 xl:grid-cols-2 gap-4 max-w-[1600px] mx-auto">
+
+    <SetupCard title="Select Teams">
+      <div class="flex gap-3">
+        <DropdownMenu fluid list={$teamdata} bind:value={first_team} nulltext="First named team" />
+        <DropdownMenu fluid list={$teamdata} bind:value={second_team} nulltext="Second named team" />
+      </div>
+    </SetupCard>
+
+    <SetupCard title="Timer Setup">
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-3 text-zinc-300">
+        <div class="flex items-center gap-2">
+          <span>Start Time</span>
+          <TimeField bind:hours={starttime[0]} bind:minutes={starttime[1]} onBlur={()=>setSTconf("starttime")} />
         </div>
-      {/each}
-    {/if}
-  </div>
-</BoxText>
-<BoxText title="Interview">
-  {#if $interview!=null}
-  <div class="flex w-full gap-1 h-fit pb-3">
-    <Textfield placeholdertxt="Name" bind:value={interview_local.name} width={300} onBlur={()=>saveInterview()}></Textfield>
-    <Textfield placeholdertxt="Team" bind:value={interview_local.team} width={100} onBlur={()=>saveInterview()}></Textfield>
-    <Textfield placeholdertxt="Role" bind:value={interview_local.role} width={100} onBlur={()=>saveInterview()}></Textfield>
-    <Textfield placeholdertxt="team_ico" bind:value={interview_local.team_img} width={100} onBlur={()=>saveInterview()}></Textfield>
-  </div>
-  {/if}
-</BoxText>
+        <div class="flex items-center gap-2">
+          <span>Prep Time</span>
+          <TimeField hours="00" bind:minutes={delaytime} onBlur={()=>setSTconf("preptime")} />
+        </div>
+        <div class="flex items-center gap-2">
+          <span>Pause Time</span>
+          <TimeField hours="00" bind:minutes={pausetime} onBlur={()=>setSTconf("pausetime")} />
+        </div>
+      </div>
+    </SetupCard>
 
-<BoxText title="Timer Setup">
-<div>
-  <div class="flex">
- 		<p>Start Time:</p>
-    <TimeField bind:hours={starttime[0]} bind:minutes={starttime[1]} onBlur={()=>setSTconf("starttime")}></TimeField>
-    <p>Prep Time</p>
-    <TimeField hours="00" bind:minutes={delaytime} onBlur={()=>setSTconf("preptime")}></TimeField>
- 	</div>
-  
-  <div class="flex pt-1">
-    <p>Pause Time</p>
-    <TimeField hours="00" bind:minutes={pausetime} onBlur={()=>setSTconf("pausetime")}></TimeField>
+    <SetupCard title="Caster Setup" class="xl:col-span-2">
+      {#if $casters != null}
+        <div class="flex flex-col gap-3">
+          {#each casters_local as caster}
+            <div class="flex items-center gap-2">
+              <span class="w-[70px] shrink-0 text-zinc-300">Caster</span>
+              <Textfield fluid placeholdertxt="Name" bind:value={caster.name} onBlur={()=>saveCaster(caster.id - 1)} />
+              <Textfield fluid placeholdertxt="Social name" bind:value={caster.social} onBlur={()=>saveCaster(caster.id - 1)} />
+              <Textfield fluid placeholdertxt="Social ico" bind:value={caster.social_ico} onBlur={()=>saveCaster(caster.id - 1)} />
+            </div>
+          {/each}
+        </div>
+      {/if}
+    </SetupCard>
+
+    <SetupCard title="Interview">
+      {#if $interview != null}
+        <div class="flex gap-2">
+          <Textfield fluid placeholdertxt="Name" bind:value={interview_local.name} onBlur={()=>saveInterview()} />
+          <Textfield placeholdertxt="Team" width={120} bind:value={interview_local.team} onBlur={()=>saveInterview()} />
+          <Textfield placeholdertxt="Role" width={120} bind:value={interview_local.role} onBlur={()=>saveInterview()} />
+          <Textfield placeholdertxt="Team ico" width={120} bind:value={interview_local.team_img} onBlur={()=>saveInterview()} />
+        </div>
+      {/if}
+    </SetupCard>
+
+    <SetupCard title="Footer Texts">
+      <div class="flex flex-col gap-2">
+        <div class="flex">
+          <Textfield fluid placeholdertxt="TOP TEXT (OVERRIDE)" bind:value={toptxt} onBlur={()=>setSTconf("toptext")} />
+        </div>
+        <div class="flex">
+          <Textfield fluid placeholdertxt="Bottom text" bind:value={bottxt} onBlur={()=>setSTconf("bottext")} />
+        </div>
+      </div>
+    </SetupCard>
+
+    <SetupCard title="Ruleset (very WIP)">
+      <p class="text-zinc-400">The Ruleset system will come soon™</p>
+    </SetupCard>
+
+    <SetupCard title="Functions" class="xl:col-span-2">
+      <button class="w-[220px] h-[44px] text-zinc-300 rounded-lg bg-red-700" onclick={()=>reset()}>
+        RESET PLAYED MAPS
+      </button>
+    </SetupCard>
+
   </div>
-</div>
-</BoxText>
-
-<BoxText title="Footer Texts">
-  <Textfield placeholdertxt="TOP TEXT (OVERRIDE)" bind:value={toptxt} width={600} onBlur={()=>setSTconf("toptext")}></Textfield>
-  <Textfield placeholdertxt="Bottom text" bind:value={bottxt} width={600} onBlur={()=>setSTconf("bottext")}></Textfield>
-</BoxText>
-
-<BoxText title="Ruleset (very WIP)">
-	<p>The Ruleset system will come soonTM</p>
-</BoxText>
-<BoxText title="Reset Played Maps">
-  <button class="w-full h-[50px] text-white rounded-lg bg-red-700" onclick={()=>reset()}>
-  RESET MAPS      
-  </button>
-</BoxText>
 </div>
