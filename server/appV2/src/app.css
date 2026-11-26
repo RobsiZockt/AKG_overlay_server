@@ -1,13 +1,13 @@
 @font-face {
-    font-family: "Teko";
-    src: url("./fonts/Teko-VariableFont_wght.ttf") format("truetype");
+    font-family: "teko";
+    src: url("/fonts/Teko-VariableFont_wght.ttf") format("truetype");
     font-weight: 100 900;
     font-display: swap;
     font-style: normal;
 }
 @font-face {
     font-family: "Rajdhani";
-    src: url("./fonts/Rajdhani-Bold.ttf") format("truetype");
+    src: url("/fonts/Rajdhani-Bold.ttf") format("truetype");
     font-weight: 700;
     font-display: swap;
     font-style: normal;
@@ -15,7 +15,7 @@
 
 @font-face {
     font-family: "Cascadia Mono";
-    src: url("./fonts/CascadiaMono-VariableFont_wght.ttf") format("truetype");
+    src: url("/fonts/CascadiaMono-VariableFont_wght.ttf") format("truetype");
     font-display: swap;
     font-style: normal;
     font-weight: 400;
