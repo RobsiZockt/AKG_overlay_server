@@ -10,11 +10,14 @@ import ListComponent from "$lib/assets/rating_overview/ListComponent.svelte";
   import BoxText from "$lib/assets/wrapper/BoxText.svelte";
   import { onMount } from "svelte";
   import { goto } from "$app/navigation";
+  import Title from "$lib/assets/ow/Title.svelte";
+  import OWNav from "$lib/assets/ow/OW-Nav.svelte";
+  import OWFooter from "$lib/assets/ow/OW-Footer.svelte";
 
 
 let data = $state();
 let { updatedAt } = $props();
-let formatedData = $state();
+let formatedData = $state(); 
 let openIndex = $state(-1);
 let openOverlay = $state(false);
 let leastGames = $state(Infinity);
@@ -117,29 +120,17 @@ function formatObjects(objects) {
 
 
 
-<div class="w-full h-dvh bg-[#1e1e1e] flex flex-col overflow-x-hidden overflow-y-auto">
+<div class="w-full bg-[#1e1e1e] overflow-x-hidden overflow-y-auto">
+
+  <div class=" w-full h-dvh flex flex-col">
   <!-- Top nav -->
-  <div class="h-10 w-full shrink-0 flex items-center justify-end">
-    <div class="w-auto h-full flex" href='/team_prediction'>
-      <span class="text-gray-300 text-lg 2xl:text-2xl underline drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] whitespace-pre font-['Cascadia_Mono'] font-mono p-2"> Prediction System</span>
-    </div>
-    <a class="w-auto h-full flex" href="/next_week">
-      <span class="text-gray-300 text-lg 2xl:text-2xl underline drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] whitespace-pre font-['Cascadia_Mono'] font-mono p-2"> Next Week Prediction</span>
-    </a>
-  </div>
+   <OWNav current=""/>
 
   <!-- Main content: fills the remaining height -->
   <div class="w-full flex-1 min-h-0 flex flex-col items-center">
     <!-- Header -->
     <div class="w-full shrink-0 flex flex-col items-center justify-center pb-4 2xl:pb-12 mt-2 2xl:mt-4 gap-2 2xl:gap-3 px-4">
-      <div class="flex items-end gap-3">
-        <span class="font-mono text-white text-4xl xl:text-5xl 2xl:text-7xl drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] p-2 text-center">
-          Funny Team Power Rating
-        </span>
-        <span class="font-mono text-gray-400 text-sm border border-gray-600 rounded px-2 py-0.5 mb-3 2xl:mb-5">
-          v0.4
-        </span>
-      </div>
+      <Title title="Funny Team Power Rating" version="v1.0"/>
       <div class="flex items-center gap-2 font-mono text-sm text-amber-300 bg-amber-400/10 border border-amber-400/40 rounded px-3 py-1">
         <span class="font-bold tracking-widest">PREFIRE</span>
         <span class="text-amber-200/70">– Rating may change</span>
@@ -156,17 +147,19 @@ function formatObjects(objects) {
     </div>
 
     <!-- List: takes the remaining height, scrolls internally -->
-    <div class="w-full flex-1 min-h-[300px] flex justify-center pt-4 px-4 pb-4">
-      <div class="w-full max-w-[1330px] h-full overflow-y-auto">
-        {#each formatedData as split_data, index}
-          <div class="w-full h-10" onclick={() => { openIndex = (openIndex === index ? null : index) }}>
-            <ListComponent index={index} data={split_data}></ListComponent>
-          </div>
-          {#if openIndex === index}
-            <TeamDetails teamid={split_data.id} season={"prefire_clone"} />
-          {/if}
-        {/each}
+      <div class="w-full flex-1 min-h-[300px] flex justify-center pt-4 px-4 pb-4">
+        <div class="w-full max-w-[1330px] h-full overflow-y-auto">
+          {#each formatedData as split_data, index}
+            <div class="w-full h-10" onclick={() => { index === 0 ?null:openIndex = (openIndex === index ? null : index) }}>
+              <ListComponent index={index} data={split_data} open={openIndex === index}></ListComponent>
+            </div>
+            {#if openIndex === index}
+              <TeamDetails teamid={split_data.id} season={sec_season} />
+            {/if}
+          {/each}
+        </div>
       </div>
     </div>
   </div>
+  <OWFooter></OWFooter>
 </div>
