@@ -1,8 +1,11 @@
 <script>
-    let { list=[], nulltext="", value = $bindable(0), width=100, height=50, mode="default" } = $props();
+    let { list=[], nulltext="", value = $bindable(0), width=100, height=50, mode="default", fluid=false } = $props();
 </script>
 
-<select bind:value class="flex shrink-0 p-3 text-base" style="width: {width}px; height: {height}px;">
+
+<select bind:value
+    class="flex p-3 text-zinc-300 text-base {fluid ? 'flex-1 min-w-0' : 'shrink-0'}"
+    style={fluid ? `height: ${height}px;` : `width: ${width}px; height: ${height}px;`}>
   <option value={0} disabled>{nulltext}</option>
 
   {#each list as item,i}
