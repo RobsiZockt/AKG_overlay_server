@@ -28,13 +28,13 @@ async function newteam() {
 </script>
 
 <div class="flex w-full h-full pt-1 pr-1">
-    <div class="flex flex-col w-[15%] h-full border-2 border-black overflow-y-scroll ">
+    <div class="flex flex-col w-[15%] h-full border-2 border-black overflow-y-auto overflow-x-hidden">
         {#each $teamdata as team}
-            <button class="w-full h-[50px] text-white border border-black" onclick={()=>handleclick(parseInt(team))}>
+            <button class="w-full h-[50px] text-white border border-black shrink-0" onclick={()=>handleclick(parseInt(team))}>
                 {team}        
             </button>
         {/each}
-        <button class="w-full h-[50px] text-white border border-dashed border-black" onclick={()=>newteam()}>
+        <button class="w-full h-[50px] text-white border border-dashed border-black shrink-0" onclick={()=>newteam()}>
                 Add Team        
             </button>
     </div>
