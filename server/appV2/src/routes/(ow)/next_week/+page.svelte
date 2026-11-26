@@ -2,6 +2,8 @@
 import Scaled from "$lib/assets/wrapper/Scaled.svelte";
 import PredDisplay from "$lib/assets/Pred/pred_display.svelte";
   import { onMount } from "svelte";
+  import OWFooter from "$lib/assets/ow/OW-Footer.svelte";
+  import OWNav from "$lib/assets/ow/OW-Nav.svelte";
 
 let predictData;
 let entries=[];
@@ -31,14 +33,7 @@ async function get_week_Pred() {
 <div class="w-full h-dvh bg-[#1e1e1e] flex flex-col overflow-x-hidden overflow-y-auto">
 
 <div class="mb-16 px-20">
-  <div class="h-[40px] w-full flex items-center justify-end">
-    <a class="w-auto h-full flex" href="/team_rating" >
-      <span class="text-gray-300 text-lg 2xl:text-2xl underline drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] whitespace-pre font-['Cascadia_Mono'] font-mono p-2"> Team Rating</span>
-    </a>
-    <a class="w-auto h-full flex" href='/team_prediction'>
-      <span class="text-gray-300 text-lg 2xl:text-2xl underline drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] whitespace-pre font-['Cascadia_Mono'] font-mono p-2"> Prediction System</span>
-    </a> 
-  </div>
+<OWNav current="next"></OWNav>
 <div>
   <div class="w-full flex items-center justify-center">
     <span class="font-[Cascadia Mono] text-white text-7xl drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] whitespace-pre font-mono p-2">Next Week Prediction</span>
@@ -68,9 +63,6 @@ async function get_week_Pred() {
       {/if}
   {/each}
   </div>
-    <footer class="w-full border-t border-gray-700 py-6 px-4 flex flex-wrap justify-center gap-x-6 gap-y-2">
-    <a href="/patchnotes" class="font-mono text-gray-400 hover:text-gray-200 text-sm underline">Patchnotes</a>
-    <a href="/team_rating/prefire" class="font-mono text-gray-400 hover:text-gray-200 text-sm underline">Prefire</a>
-  </footer>
+<OWFooter></OWFooter>
 </div>
 </div>
