@@ -1,0 +1,45 @@
+{
+  "control": [
+    {     "name": "Samoa",
+    "path": "/img/maps/samoa.webp" },
+    { "name": "Nepal", "path": "/img/maps/nepal.webp" },
+    { "name": "Oasis", "path": "/img/maps/paraiso.webp" }
+  ],
+    "escort": [
+    {     "name": "Junkertown",
+    "path": "/img/maps/junkertown.webp" },
+    {     "name": "Route 66",
+    "path": "/img/maps/route_66.webp" },
+    {    "name": "Circuit Royal",
+    "path": "/img/maps/circuit_royal.webp"},
+    {    "name": "Watchpoint: Grimsvötn",
+    "path": "/img/maps/grimsvoetn.webp"}
+  ],
+    "hybrid": [
+    {     "name": "Paraiso",
+    "path": "/img/maps/paraiso.webp" },
+    {    "name": "Neon Junction",
+    "path": "/img/maps/neonjunction.webp" },
+    {     "name": "Numbani",
+    "path": "/img/maps/numbani.webp" },
+    {     "name": "King's Row",
+    "path": "/img/maps/kings_row.webp" }
+  ],
+  "push": [
+    {     "name": "Colosseo",
+    "path": "/img/maps/colosseo.webp" },
+    {     "name": "Esperanca",
+    "path": "/img/maps/esperanca.webp" },
+    {     "name": "Runasapi",
+    "path": "/img/maps/runasapi.webp"}
+  ],
+
+  "flashpoint": [
+    {     "name": "Aatlis",
+    "path": "/img/maps/aatlis.webp"},
+    {     "name": "New Junk City",
+    "path": "/img/maps/new_junk_city.webp" },
+    {     "name": "Suravasa",
+    "path": "/img/maps/suravasa.webp" }
+  ]
+}
