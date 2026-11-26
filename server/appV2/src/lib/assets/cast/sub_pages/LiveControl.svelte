@@ -8,6 +8,7 @@
   import { playedMaps } from '$lib/stores/playedMapsUpdate';
   import { matchupData } from "$lib/stores/matchupData";
   import EventLogger from "../EventLogger.svelte";
+  import Scaled from "$lib/assets/wrapper/Scaled.svelte";
 
   let blue_team, blue_name, red_team , red_name, current_map;
 
@@ -55,7 +56,9 @@ let update_sel_map = (newData) => {
  <div class="w-[50%] h-[90%] ">
 
   <div class="w-full h-[20%] bg-green-700">
+  <Scaled width={960} height={180} fit="contain">
     <ScoreControl selected_map ={update_sel_map}/> 
+  </Scaled>
   </div>
   <div class="flex  w-full h-[80%]">
     <div class="flex h-full w-full object-contain bg-blue-200">
