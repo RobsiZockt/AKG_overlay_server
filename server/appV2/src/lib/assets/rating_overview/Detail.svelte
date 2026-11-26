@@ -2,13 +2,11 @@
     let {head_txt,value} = $props();
 </script>
 
-<div class="w-full h-[200px] p-3">
-    <div class="w-full h-full border-[#ffaa00] border-2">
-        <div class="w-full h-1/4 border-[#ffaa00] border-b-2 flex items-center justify-center">
-            <span class="font-[Cascadia Mono] text-white text-2xl drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] whitespace-pre font-mono p-2">{head_txt}</span>
-        </div>
-        <div class="w-full h-3/4 flex items-center justify-center">
-            <span class="font-[Cascadia Mono] text-yellow-300 text-3xl drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] whitespace-pre font-mono p-2">{value}</span>
-        </div>
-    </div>
+<div class="flex flex-col items-center justify-center gap-1 min-w-0 px-4 py-3 font-mono
+            border-l border-white/15 border-b border-b-white/10
+            [&:nth-child(4n+1)]:border-l-0">
+  <span class="text-yellow-300 uppercase tracking-widest text-sm whitespace-pre
+               drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)]">{head_txt}</span>
+  <span class="text-gray-200 text-xl whitespace-pre
+               drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)]">{value}</span>
 </div>

@@ -12,6 +12,9 @@ import ListComponent from "$lib/assets/rating_overview/ListComponent.svelte";
   import { goto } from "$app/navigation";
   import PrefireRedirect from "$lib/assets/rating_overview/Prefire_redirect.svelte";
   import Notification from "$lib/assets/Pred/Notification.svelte";
+  import Title from "$lib/assets/ow/Title.svelte";
+  import OWNav from "$lib/assets/ow/OW-Nav.svelte";
+  import OWFooter from "$lib/assets/ow/OW-Footer.svelte";
 
 let sec_season = $state("wise_26");
 let data = $state()
@@ -96,27 +99,13 @@ function formatObjects(objects) {
 
   <div class=" w-full h-dvh flex flex-col">
     <!-- Top nav -->
-    <div class="h-10 w-full shrink-0 flex items-center justify-end">
-      <a class="w-auto h-full flex" href='/team_prediction'>
-        <span class="text-gray-300 text-lg 2xl:text-2xl underline drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] whitespace-pre font-['Cascadia_Mono'] font-mono p-2"> Prediction System</span>
-      </a>
-      <div class="w-auto h-full flex" onclick={() => { showOverlay() }}>
-        <span class="text-gray-300 text-lg 2xl:text-2xl underline drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] whitespace-pre font-['Cascadia_Mono'] font-mono p-2"> How it Works</span>
-      </div>
-    </div>
+     <OWNav current="rating"/>
 
     <!-- Main content: fills the remaining height -->
     <div class="w-full flex-1 min-h-0 flex flex-col items-center">
       <!-- Header -->
       <div class="w-full shrink-0 flex flex-col items-center justify-center pb-4 2xl:pb-12 mt-2 2xl:mt-4 gap-2 2xl:gap-3 px-4">
-        <div class="flex items-end gap-3">
-          <span class="font-mono text-white text-4xl xl:text-5xl 2xl:text-7xl drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] p-2 text-center">
-            Funny Team Power Rating
-          </span>
-          <span class="font-mono text-gray-400 text-sm border border-gray-600 rounded px-2 py-0.5 mb-3 2xl:mb-5">
-            v0.4
-          </span>
-        </div>
+        <Title title="Funny Team Power Rating" version="v1.0"/>
         {#if leastGames < 10}
         <Notification type="warning" color="yellow" text="Upcoming Rating recalculation, check patchnotes for more information"/>
         {/if}
@@ -133,8 +122,8 @@ function formatObjects(objects) {
       <div class="w-full flex-1 min-h-[300px] flex justify-center pt-4 px-4 pb-4">
         <div class="w-full max-w-[1330px] h-full overflow-y-auto">
           {#each formatedData as split_data, index}
-            <div class="w-full h-10" onclick={() => { openIndex = (openIndex === index ? null : index) }}>
-              <ListComponent index={index} data={split_data}></ListComponent>
+            <div class="w-full h-10" onclick={() => { index === 0 ?null:openIndex = (openIndex === index ? null : index) }}>
+              <ListComponent index={index} data={split_data} open={openIndex === index}></ListComponent>
             </div>
             {#if openIndex === index}
               <TeamDetails teamid={split_data.id} season={sec_season} />
@@ -144,8 +133,5 @@ function formatObjects(objects) {
       </div>
     </div>
   </div>
-  <footer class="w-full border-t border-gray-700 py-6 px-4 flex flex-wrap justify-center gap-x-6 gap-y-2">
-    <a href="/patchnotes" class="font-mono text-gray-400 hover:text-gray-200 text-sm underline">Patchnotes</a>
-    <a href="/team_rating/prefire" class="font-mono text-gray-400 hover:text-gray-200 text-sm underline">Prefire</a>
-  </footer>
+<OWFooter></OWFooter>
 </div>
