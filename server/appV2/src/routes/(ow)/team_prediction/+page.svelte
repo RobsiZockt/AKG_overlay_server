@@ -24,9 +24,14 @@
   import DropdownMenu from "$lib/assets/DropdownMenu.svelte";
   import { onMount } from "svelte";
   import { goto } from "$app/navigation";
+  import Title from "$lib/assets/ow/Title.svelte";
+  import OWNav from "$lib/assets/ow/OW-Nav.svelte";
+  import OWFooter from "$lib/assets/ow/OW-Footer.svelte";
+  import TeamCompare from "$lib/assets/ow/TeamCompare.svelte";
 
   let maps = $state();
   let teams = $state();
+  let matchdata= $state({});
 
   let selec_t1= $state(0);
   let selec_t2= $state(0);
@@ -51,6 +56,7 @@
         aDat1.push("Overall");
       });
       maps = aDat1;
+      
       let dat2 = await res2.json();
       let aDat2 = [];
       dat2.forEach(dat =>{
@@ -65,12 +71,6 @@
 
 onMount(()=>{getLists();});
 
-// $effect(()=>{
-//   if(selec_map==0||selec_t1==0||selec_t2==0)
-//     return;
-//   console.log(maps[selec_map-1],teams[selec_t1-1],teams[selec_t2-1]);
-// })
-
 
 </script>
 
@@ -79,40 +79,42 @@ onMount(()=>{getLists();});
   <title>OW Uniliga Prediction - by RZ</title>
 </svelte:head>
 
-<div class="w-full h-[100vh] bg-[#1e1e1e] overflow-hidden">
-  <div class="h-[40px] w-full flex items-center justify-end">
-    <div class="w-auto h-full flex" onclick={()=>{goto('/team_rating')}}>
-      <span class="font-[Cascadia Mono] text-gray-300 text-2xl underline drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] whitespace-pre font-mono p-2"> Team Rating</span>
-    </div>  
-    <div class="w-auto h-full flex" onclick={()=>{showOverlay()}}>
-      <span class="font-[Cascadia Mono] text-gray-300 text-2xl underline drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] whitespace-pre font-mono p-2"> How it Works</span>
-    </div>
-  </div>
-  <div class="w-full h-full flex-col items-center justify-center">
-    <div class="w-full h-auto flex items-center justify-center pb-12 bt-4">
-      <span class="font-[Cascadia Mono] text-white text-7xl drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] whitespace-pre font-mono p-2"> Funny Prediction System V0.0</span>
-    </div>
-    {#if maps!= undefined && teams != undefined}
-    <div class="w-full h-auto items-center justify-center flex">
-      <span class="font-[teko] w-[200px] text-white text-5xl drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)]">Team 1:</span>
-      <div class="h-full w-[20px]"></div>
-      <span class="font-[teko] w-[200px] text-white text-5xl drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)]">Map</span>
-      <div class="h-full w-[20px]"></div>
-      <span class="font-[teko] w-[200px] text-white text-5xl drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)]">Team: 2</span>
-    </div>
-        <div class="w-full h-auto items-center justify-center flex">
-      <DropdownMenu list={teams} nulltext={"Team 1"} bind:value={selec_t1} mode={"alt"} width={200}></DropdownMenu>
-      <div class="h-full w-[20px]"></div>
-      <DropdownMenu list={maps} nulltext={"Map auswahl"} bind:value={selec_map} mode={"alt"} width={200}></DropdownMenu>
-      <div class="h-full w-[20px]"></div>
-      <DropdownMenu list={teams} nulltext={"Team 2"} bind:value={selec_t2} mode={"alt"} width={200}></DropdownMenu>
-    </div>
+<div class="min-h-screen bg-[#1e1e1e] flex flex-col">
+  <OWNav current="prediction" />
 
-    <div class="p-6 flex w-full h-full items-start justify-center">
-    <div class="w-[800px] h-[500px]">
-      <ManualPrediction team1={teams[selec_t1-1]} team2={teams[selec_t2-1]} select_map={maps[selec_map-1]}></ManualPrediction>
-    </div>
-    </div>
+  <main class="flex-1 flex flex-col items-center justify-center gap-6 p-6">
+    <Title title="Funny Prediction System" version="v1.0" />
+
+    {#if maps != undefined && teams != undefined}
+      <!-- headings and dropdowns share the same 3 columns, so they always line up -->
+      <div
+        class="grid grid-cols-[repeat(3,200px)] gap-x-5 gap-y-2 justify-center
+               [&>span]:font-[teko] [&>span]:text-white [&>span]:text-5xl
+               [&>span]:drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)]"
+      >
+        <span>Team 1:</span>
+        <span>Map</span>
+        <span>Team 2:</span>
+
+        <DropdownMenu list={teams} nulltext="Team 1" bind:value={selec_t1} mode="alt" width={200} />
+        <DropdownMenu list={maps} nulltext="Map auswahl" bind:value={selec_map} mode="alt" width={200} />
+        <DropdownMenu list={teams} nulltext="Team 2" bind:value={selec_t2} mode="alt" width={200} />
+      </div>
+
+      <div class="w-[800px] h-[500px]">
+        <ManualPrediction
+          team1={teams[selec_t1 - 1]}
+          team2={teams[selec_t2 - 1]}
+          select_map={maps[selec_map - 1]}
+          sharedata={(d) => (matchdata = d)}
+        />
+      </div>
+
+      
+        <TeamCompare match={matchdata} />
+      
     {/if}
-  </div>
+  </main>
+
+  <OWFooter />
 </div>
