@@ -1,43 +1,17 @@
 <script>
-    export let team ="";
-    export let name;
-    export let main;
-    export let role ="";
-    
+  let { team = 'blue', name, main, role = '' } = $props();
 
-</script> 
- 
- 
-    {#if team.toLowerCase() === "blue"}
-   
-    <div  class="max-h-[90%] max-w-[20%] flex justify-end bg-blue-700/50">
-        <div class="flex flex-1 flex-col overflow-hidden ">
-            <div class="flex-1 flex max-w-full items-center overflow-hidden ">
-                <span class= "font-arial text-white text-[30px] p-0 m-0 leading-none inline-block pl-2 justify-start overflow-hidden" > {name}</span>
-            </div>
-            <div class="flex max-w-full h-[18px] overflow-hidden bg-[#000000aa] pr-1 justify-end">
-                <span class= "flex-1 flex font-arial text-white w-full text-[15px] p-0 m-0 leading-none inline-block pl-2 text-end" > {role}</span>
-            </div>
-        </div>        
-        <div class="h-full">
-            <img src={main} alt="" class= "h-full flex aspect-square object-contain"/>
-        </div>
-  
-    </div>
+  const styles = {
+    blue: { row: 'flex-row-reverse border-r-[6px] border-blue-500', align: 'items-end text-right' },
+    red:  { row: 'flex-row border-l-[6px] border-red-500',          align: 'items-start text-left' }
+  };
+  let s = $derived(styles[team.toLowerCase()] ?? styles.blue);
+</script>
 
-    {:else}
-    
-    <div  class="max-h-[90%] max-w-[20%] flex justify-end bg-red-700/50">
-        <div  class="h-full">
-            <img src={main} alt="" class= "h-full flex aspect-square object-contain"/>
-        </div>
-        <div class="flex flex-1 flex-col overflow-hidden "> 
-            <div class="flex-1 flex max-w-full items-center overflow-hidden ">
-                <span class= "font-arial text-white text-[30px] p-0 m-0 leading-none inline-block pl-2 justify-end overflow-hidden" > {name}</span>
-            </div>
-            <div class="flex max-w-full h-[18px] overflow-hidden bg-[#000000aa] pr-1">
-                <span class= "flex-1 flex font-arial text-white w-full text-[15px] p-0 m-0 leading-none inline-block pl-2 justify-start" > {role}</span>
-            </div>
-        </div>                
-    </div>
-    {/if}
+<div class="h-full w-full min-w-0 flex bg-slate-900/80 [direction:ltr] {s.row}">
+  <img src={main} alt="" class="h-full aspect-square object-contain shrink-0" />
+  <div class="flex-1 min-w-0 flex flex-col justify-center px-3 gap-1 {s.align}">
+    <span class="max-w-full truncate font-[teko] uppercase text-[36px] leading-[1.1] text-white">{name}</span>
+    <span class="max-w-full truncate text-[22px] leading-none text-white/80 uppercase">{role}</span>
+  </div>
+</div>
