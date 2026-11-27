@@ -29,6 +29,7 @@ const caster = path.join(__dirname,"api","caster.json");
 const stream_conf = path.join(__dirname,"api","stream_config.json");
 const past_matchups = path.join(__dirname,"api","past_matchups");
 const interview = path.join(__dirname,"api","interview.json");
+const mappool = path.join(__dirname, "api", "mappool.json");
 
 //Univeral paths
 const uv_matchup = path.join(__dirname,"api","universal","uv_matchup.json");
@@ -1450,6 +1451,16 @@ app.post('/login',loginLimiter, async(req,res)=>{
 })
 
 // END AUTH API
+
+
+// START RULESET / MAPPOOL API
+
+app.get("/mappool",async(req,res)=>{
+  const mappool_copy = await fs.readFile(mappool, "utf8");
+  return res.json(JSON.parse(mappool_copy));
+})
+
+// END RULESET / MAPPOOL API
 
 app.listen(PORT, '0.0.0.0', () => console.log(`Server is listening on ${PORT}`));
 
