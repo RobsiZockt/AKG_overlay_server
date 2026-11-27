@@ -20,7 +20,7 @@ let sec_season = $state("wise_26");
 let data = $state()
 let formatedData = $state();
 let openIndex = $state(-1);
-let openOverlay = $state(true);
+let openOverlay = $state(false);
 let openRedirect = $state(false);
 let leastGames = $state(Infinity);
 
