@@ -9,6 +9,7 @@
   import Textfield from "../Textfield.svelte";
   import TimeField from "../TimeField.svelte";
   import SetupCard from "../SetupCard.svelte";
+  import MappoolEdit from "../Rulesets/MappoolEdit.svelte";
 
 
 
@@ -197,6 +198,7 @@ async function reset() {
     </SetupCard>
 
     <SetupCard title="Ruleset (very WIP)">
+    <MappoolEdit></MappoolEdit>
       <p class="text-zinc-400">The Ruleset system will come soon™</p>
     </SetupCard>
 

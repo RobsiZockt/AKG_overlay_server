@@ -529,6 +529,15 @@ app.get("/api/maps", async (req, res) => {
     res.status(500).json({ error: "Could not read maps.json" });
   }
 });
+app.get("/maps", async (req, res) => {
+  try {
+    const content = await fs.readFile(maps, "utf8");
+    res.json(JSON.parse(content));
+  } catch (err) {
+    console.error("Error reading maps.json:", err);
+    res.status(500).json({ error: "Could not read maps.json" });
+  }
+});
 
 // GET: heros.json asynchronously
 app.get("/api/heros", async (req, res) => {
@@ -1458,6 +1467,42 @@ app.post('/login',loginLimiter, async(req,res)=>{
 app.get("/mappool",async(req,res)=>{
   const mappool_copy = await fs.readFile(mappool, "utf8");
   return res.json(JSON.parse(mappool_copy));
+})
+
+app.post("/mappool/:action",async(req,res)=>{
+  const action = req.params.action;
+  const {map_id}=req.body; 
+  const mappool_copy = JSON.parse(await fs.readFile(mappool, "utf8"));
+  if(action==="add"){
+    const map = map_data[map_id];
+    const maptype = map.type.toLowerCase();
+    if(mappool_copy[maptype]==null){
+      mappool_copy[maptype]=[];
+    }
+    for(let m of mappool_copy[maptype]){
+      if(m.id == map_id)
+        return res.status(500).json({"error":"Map allready added"});
+    }
+    mappool_copy[maptype].push({...map,"id":map_id});
+    console.log(mappool_copy);
+    
+    await fs.writeFile(mappool,JSON.stringify(mappool_copy,null,2),"utf-8");
+    return res.status(200).json({"status":"ok"});
+    
+  } else if(action ==="remove"){
+    const map = map_data[map_id];
+    const maptype = map.type.toLowerCase();
+    for( let i =0; i< mappool_copy[maptype].length;i++){
+      let m = mappool_copy[maptype][i];
+      if(m.id == map_id){
+        mappool_copy[maptype].splice(i,1);
+         await fs.writeFile(mappool,JSON.stringify(mappool_copy,null,2),"utf-8");
+        return res.status(200).json({"status":"ok"});
+      }
+    }
+  return res.status(500).json({"error":"no Map to delete"});
+  }
+  res.status(500).json({});
 })
 
 // END RULESET / MAPPOOL API

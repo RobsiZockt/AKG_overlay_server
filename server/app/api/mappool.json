@@ -1,45 +1,114 @@
 {
   "control": [
-    {     "name": "Samoa",
-    "path": "/img/maps/samoa.webp" },
-    { "name": "Nepal", "path": "/img/maps/nepal.webp" },
-    { "name": "Oasis", "path": "/img/maps/paraiso.webp" }
+    {
+      "name": "Samoa",
+      "path": "/img/maps/samoa.webp",
+      "type": "Control",
+      "id": 28
+    },
+    {
+      "name": "Nepal",
+      "path": "/img/maps/nepal.webp",
+      "type": "Control",
+      "id": 19
+    },
+    {
+      "name": "Oasis",
+      "path": "/img/maps/oasis.webp",
+      "type": "Control",
+      "id": 23
+    }
   ],
-    "escort": [
-    {     "name": "Junkertown",
-    "path": "/img/maps/junkertown.webp" },
-    {     "name": "Route 66",
-    "path": "/img/maps/route_66.webp" },
-    {    "name": "Circuit Royal",
-    "path": "/img/maps/circuit_royal.webp"},
-    {    "name": "Watchpoint: Grimsvötn",
-    "path": "/img/maps/grimsvoetn.webp"}
+  "escort": [
+    {
+      "name": "Junkertown",
+      "path": "/img/maps/junkertown.webp",
+      "type": "Escort",
+      "id": 15
+    },
+    {
+      "name": "Route 66",
+      "path": "/img/maps/route_66.webp",
+      "type": "Escort",
+      "id": 26
+    },
+    {
+      "name": "Circuit Royal",
+      "path": "/img/maps/circuit_royal.webp",
+      "type": "Escort",
+      "id": 5
+    },
+    {
+      "name": "Watchpoint: Grimsvötn",
+      "path": "/img/maps/grimsvoetn.webp",
+      "type": "Escort",
+      "id": 33
+    }
   ],
-    "hybrid": [
-    {     "name": "Paraiso",
-    "path": "/img/maps/paraiso.webp" },
-    {    "name": "Neon Junction",
-    "path": "/img/maps/neonjunction.webp" },
-    {     "name": "Numbani",
-    "path": "/img/maps/numbani.webp" },
-    {     "name": "King's Row",
-    "path": "/img/maps/kings_row.webp" }
+  "flashpoint": [
+    {
+      "name": "Aatlis",
+      "path": "/img/maps/aatlis.webp",
+      "type": "Flashpoint",
+      "id": 1
+    },
+    {
+      "name": "New Junk City",
+      "path": "/img/maps/new_junk_city.webp",
+      "type": "Flashpoint",
+      "id": 20
+    },
+    {
+      "name": "Suravasa",
+      "path": "/img/maps/suravasa.webp",
+      "type": "Flashpoint",
+      "id": 30
+    }
+  ],
+  "hybrid": [
+    {
+      "name": "Paraiso",
+      "path": "/img/maps/paraiso.webp",
+      "type": "Hybrid",
+      "id": 24
+    },
+    {
+      "name": "Neon Junction",
+      "path": "/img/maps/neonjunction.webp",
+      "type": "Hybrid",
+      "id": 32
+    },
+    {
+      "name": "Numbani",
+      "path": "/img/maps/numbani.webp",
+      "type": "Hybrid",
+      "id": 22
+    },
+    {
+      "name": "King's Row",
+      "path": "/img/maps/kings_row.webp",
+      "type": "Hybrid",
+      "id": 16
+    }
   ],
   "push": [
-    {     "name": "Colosseo",
-    "path": "/img/maps/colosseo.webp" },
-    {     "name": "Esperanca",
-    "path": "/img/maps/esperanca.webp" },
-    {     "name": "Runasapi",
-    "path": "/img/maps/runasapi.webp"}
-  ],
-
-  "flashpoint": [
-    {     "name": "Aatlis",
-    "path": "/img/maps/aatlis.webp"},
-    {     "name": "New Junk City",
-    "path": "/img/maps/new_junk_city.webp" },
-    {     "name": "Suravasa",
-    "path": "/img/maps/suravasa.webp" }
+    {
+      "name": "Colosseo",
+      "path": "/img/maps/colosseo.webp",
+      "type": "Push",
+      "id": 6
+    },
+    {
+      "name": "esperanca",
+      "path": "/img/maps/esperanca.webp",
+      "type": "Push",
+      "id": 9
+    },
+    {
+      "name": "Runasapi",
+      "path": "/img/maps/runasapi.webp",
+      "type": "Push",
+      "id": 27
+    }
   ]
 }

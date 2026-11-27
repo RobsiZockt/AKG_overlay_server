@@ -18,20 +18,7 @@
       console.warn(err);
     }
   }
-  const mockPool = {
-    control:    [{ name: 'Busan', path: '' }, { name: 'Ilios', path: '' }, { name: 'Lijiang Tower', path: '' }, { name: 'Nepal', path: '' }, { name: 'Oasis', path: '' }],
-    push:       [{ name: 'Colosseo', path: '' }, { name: 'Esperança', path: '' }, { name: 'New Queen Street', path: '' }, { name: 'Runasapi', path: '' }],
-    escort:     [{ name: 'Circuit Royal', path: '' }, { name: 'Dorado', path: '' }, { name: 'Havana', path: '' }, { name: 'Junkertown', path: '' }, { name: 'Rialto', path: '' }],
-    hybrid:     [{ name: 'Blizzard World', path: '' }, { name: 'Eichenwalde', path: '' }, { name: 'Hollywood', path: '' }, { name: "King's Row", path: '' }, { name: 'Midtown', path: '' }],
-    flashpoint: [{ name: 'Aatlis', path: '' }, { name: 'New Junk City', path: '' }, { name: 'Suravasa', path: '' }]
-  };
 
-
-  const mockPlayed = [
-    { name: 'Lijiang Tower', picked_by: 1 },
-    { name: 'Dorado', picked_by: 2 },
-    { name: 'Hollywood', picked_by: 0 }
-  ];
 
   let { pool={}, played = $playedMaps } = $props();
 
@@ -104,24 +91,25 @@
     </p>
   </div>
 {/snippet}
+<div class="h-[900px] w-[2560px] flex items-center justify-center">
+  <div class="h-[900px] w-[2000px] grid grid-cols-5 gap-x-4 p-6 bg-transparent">
+    {#each Object.entries(pool) as [type, maps] (type)}
+    {@const categoryPicked = Object.values(maps).some((m) => pickedMap.has(norm(m.name)))}
+      <section class="min-w-0 grid grid-rows-[64px_repeat(5,minmax(0,1fr))] gap-y-3">
+        <!-- Category header: slanted plate, wider at the bottom like the break header -->
+        <div
+          class="flex items-center justify-center bg-[#000000ee] shadow-[inset_0_4px_0_0_#ffffff33]"
+          style="clip-path: polygon(29px 0, calc(100% - 29px) 0, 100% 100%, 0 100%);"
+        >
+          <p class="translate-y-[0.1em] font-[teko] uppercase tracking-widest text-[44px] leading-none text-white">
+            {type}
+          </p>
+        </div>
 
-<div class="h-[900px] w-[2000px] grid grid-cols-5 gap-x-4 p-6 bg-transparent">
-  {#each Object.entries(pool) as [type, maps] (type)}
-  {@const categoryPicked = Object.values(maps).some((m) => pickedMap.has(norm(m.name)))}
-    <section class="min-w-0 grid grid-rows-[64px_repeat(5,minmax(0,1fr))] gap-y-3">
-      <!-- Category header: slanted plate, wider at the bottom like the break header -->
-      <div
-        class="flex items-center justify-center bg-[#000000ee] shadow-[inset_0_4px_0_0_#ffffff33]"
-        style="clip-path: polygon(29px 0, calc(100% - 29px) 0, 100% 100%, 0 100%);"
-      >
-        <p class="translate-y-[0.1em] font-[teko] uppercase tracking-widest text-[44px] leading-none text-white">
-          {type}
-        </p>
-      </div>
-
-      {#each Object.values(maps) as map (map.name)}
-        {@render card(map, categoryPicked)}
-      {/each}
-    </section>
-  {/each}
+        {#each Object.values(maps) as map (map.name)}
+          {@render card(map, categoryPicked)}
+        {/each}
+      </section>
+    {/each}
+  </div>
 </div>
