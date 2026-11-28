@@ -3,6 +3,7 @@
   import { playedMaps } from '$lib/stores/playedMapsUpdate';
   import Bans from './Bans.svelte';
   import ScoreStripes from './ScoreStripes.svelte';
+  import { streamConfData } from '$lib/stores/streamConfData';
 
   //Left displayed Team
   $: l_logo = "";
@@ -25,7 +26,7 @@
 $: count = entries.length;
 $: latestIndex = count - 1;
 $: latest = entries.at(-1);
-
+$: max_score = $streamConfData?.ruleset?.max_score||3;
 
   $: if($matchupData.switched == 0){
     l_logo = $matchupData.blue_logo; 
@@ -75,13 +76,13 @@ $: latest = entries.at(-1);
   <Bans hero={l_ban} size={68} mode={"header"} />
 
   <!-- Blue Score -->
-  <ScoreStripes score={Number(l_score)} color="#00a2d9" side="left" />
+  <ScoreStripes max={max_score} score={Number(l_score)} color="#00a2d9" side="left" />
 
   <!-- Middle Spacer -->
   <div id="h-mid-spacer" class="w-[30%] bg-transparent flex-shrink-0"></div>
 
   <!-- Red Score -->
-  <ScoreStripes score={Number(r_score)} color="#ca4b5d" side="right" />
+  <ScoreStripes max={max_score} score={Number(r_score)} color="#ca4b5d" side="right" />
  <Bans hero={r_ban} size={68} mode={"header"} />
   <!-- Right Gray Section -->
   <div

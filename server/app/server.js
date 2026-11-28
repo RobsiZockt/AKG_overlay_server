@@ -1505,6 +1505,49 @@ app.post("/mappool/:action",async(req,res)=>{
   res.status(500).json({});
 })
 
+app.get("/rs/gamemode",async(req,res)=>{
+  let data ={"1":{"type":"First to","name":"FT1"},"2":{"type":"First to","name":"FT2"},"3":{"type":"First to","name":"FT3"},"4":{"type":"First to","name":"FT4"}};
+  res.json(data);
+})
+
+app.post("/rs/gamemode/:action",async(req,res)=>{
+    const action = req.params.action;
+    const {id}=req.body; 
+    try{
+    const conf = JSON.parse(await fs.readFile(stream_conf,"utf8"));
+    if(action=="set"){
+      conf.ruleset.max_score=id;
+      conf.ruleset.gamemode=`FT${id}`;
+      await fs.writeFile(stream_conf, JSON.stringify(conf,null,2), "utf8");
+      return res.status(200).json({"status":"ok"});
+    }
+    } catch (err){
+      return res.status(500).json({"error":err});
+    }
+    res.status(500).json({});
+})
+
+app.post("/rs/banrules/:action",async(req,res)=>{
+    const action = req.params.action;
+    const {id}=req.body;
+    try{
+      const conf = JSON.parse(await fs.readFile(stream_conf,"utf8"));
+      if(action=="toggle"){
+        const val = conf.ruleset.bans[Object.keys(conf.ruleset.bans)[id]];
+        if(val){
+          conf.ruleset.bans[Object.keys(conf.ruleset.bans)[id]] = false;
+        } else{
+          conf.ruleset.bans[Object.keys(conf.ruleset.bans)[id]] = true;
+        }
+        await fs.writeFile(stream_conf, JSON.stringify(conf,null,2), "utf8");
+        return res.status(200).json({"status":"ok"});
+      }
+    } catch(err){
+      return res.status(500).json({"error":err});
+    }
+    res.status(500).json({});
+})
+
 // END RULESET / MAPPOOL API
 
 app.listen(PORT, '0.0.0.0', () => console.log(`Server is listening on ${PORT}`));

@@ -10,6 +10,8 @@
   import TimeField from "../TimeField.svelte";
   import SetupCard from "../SetupCard.svelte";
   import MappoolEdit from "../Rulesets/MappoolEdit.svelte";
+  import GameModeEdit from "../Rulesets/GameModeEdit.svelte";
+  import BanRulesEdit from "../Rulesets/BanRulesEdit.svelte";
 
 
 
@@ -198,8 +200,12 @@ async function reset() {
     </SetupCard>
 
     <SetupCard title="Ruleset (very WIP)">
-    <MappoolEdit></MappoolEdit>
-      <p class="text-zinc-400">The Ruleset system will come soon™</p>
+      <div class="flex gap-2 grid grid-cols-2">
+        <MappoolEdit></MappoolEdit>
+        <GameModeEdit></GameModeEdit>
+        <BanRulesEdit></BanRulesEdit>
+          <p class="text-zinc-400">The Ruleset system will come soon™</p>
+      </div>
     </SetupCard>
 
     <SetupCard title="Functions" class="xl:col-span-2">

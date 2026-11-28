@@ -1,9 +1,24 @@
 {
-  "first_team": 1,
-  "second_team": 2,
-  "starttime": "18:01",
-  "preptime": "15",
-  "pausetime": "3",
-  "inf_txt": ["Folgt uns auf","Instagram, threads: @akgamingkempten","X/Twitter: @akgamingev", "twitch"],
-  "ruleset": null
+  "first_team": 2,
+  "second_team": 4,
+  "starttime": "20:00",
+  "preptime": "20",
+  "pausetime": "10",
+  "override_top": "",
+  "inf_txt": [
+    "Folgt uns auf",
+    "Instagram, threads: @akgamingkempten",
+    "X/Twitter: @akgamingev",
+    "twitch"
+  ],
+  "ruleset": {
+    "gamemode": "FT3",
+    "max_score": 3,
+    "bans": {
+      "allowed": true,
+      "one_type_per_round": true,
+      "once_per_team": true,
+      "once_per_match": false
+    }
+  }
 }
