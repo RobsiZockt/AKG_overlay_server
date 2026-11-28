@@ -24,8 +24,8 @@
  })
  });
 
-  let cast1=$state({name:"",social:"",social_ico: null});
- let cast2=$state({name:"",social:"",social_ico: null});
+  let cast1=$state({name:"",social:"",social_ico: ""});
+ let cast2=$state({name:"",social:"",social_ico: ""});
 let interview_local = $state({name:"",team:"",role:"",team_img:""});
 
 $effect(()=>{if($casters.length){
@@ -40,13 +40,13 @@ $effect(()=>{if($casters.length){
 <div class="h-[100vh] w-full px-10 flex-col items-center justify-center bg-transparent">
   <div class="h-[5%]"></div>
     <div class="flex items-center justify-center">
-    <FacecamSmall name={cast1.name} social={cast1.social} img="" no_vid={false} trigger={trig}></FacecamSmall> 
+    <FacecamSmall name={cast1.name} social={cast1.social} img="" ico={cast1.social_ico} trigger={trig}></FacecamSmall> 
     <!--SPACER-->
     <div class="w-[7%] h-full"></div>
-    <FacecamSmall name={cast2.name} social={cast2.social} img="" no_vid={false} trigger={trig}></FacecamSmall>
+    <FacecamSmall name={cast2.name} social={cast2.social} img="" ico={cast2.social_ico} trigger={trig}></FacecamSmall>
   </div>
   <div class="h-[5%]"></div>
   <div class="w-full flex items-center justify-center">
-    <FacecamSmall name={interview_local.name} social={interview_local.team} img="" no_vid={false} trigger={trig}></FacecamSmall>
+    <FacecamSmall name={interview_local.name} social={interview_local.team} img="" ico={interview_local.team_img} trigger={trig}></FacecamSmall>
   </div>
 </div>

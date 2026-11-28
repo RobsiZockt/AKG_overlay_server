@@ -1,20 +1,16 @@
 <script>
-    export let name = "";
-    export let social= "";
-    export let no_vid=false;
-    export let img;
-    export let trigger=false;
-
-    import Background from "./Background.svelte";
      import SplitRevealBox from "./animations/SplitRevealBox.svelte";
 
-    let open = false;
+     let open = $state(false);
+     let {name = "", social="",img="",trigger=false,ico=""} = $props();
 
- $:if(name != ""){ 
-  if(trigger==true)
-  setTimeout(() => open = true, 400);
- if(trigger==false) open = false;
- }
+    $effect(()=>{
+      if(name != ""){ 
+        if(trigger==true)
+          setTimeout(() => open = true, 400);
+        if(trigger==false) open = false;
+      }
+    })
 </script>
 <SplitRevealBox {open} width={1031} height={612} color="#348333">
 <div class="h-[612px] w-[1031px] flex justify-center">
@@ -33,9 +29,7 @@
       </div>
 
       <div class="h-full w-[1011px]">
-        {#if no_vid === true}
-          <Background Map_url={img} />
-        {/if}
+          <!---->
       </div>
 
       <div class="h-full w-[10px] flex flex-col "> <!--bg-[#348333]-->
@@ -52,7 +46,12 @@
      {#if name != ""}
     <div class="h-[12%] w-full text-center bg-[#000000ee] flex flex-col justify-center">
       <p class="text-4xl text-white tracking-wide">{name}</p>
-      <p class="text-xl text-white tracking-wide">{social}</p>
+      <div class="flex w-full justify-center">
+      {#if ico != ""}
+        <img class="h-[2em] w-[2em] object-contain" src="{ico}" alt="" />
+      {/if}
+        <p class="text-xl text-white tracking-wide">{social}</p>
+      </div>
     </div>
       {/if}
   </div>
