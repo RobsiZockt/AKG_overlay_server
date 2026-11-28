@@ -208,7 +208,7 @@ async function reset() {
       </div>
     </SetupCard>
 
-    <SetupCard title="Functions" class="xl:col-span-2">
+    <SetupCard title="Functions">
       <button class="w-[220px] h-[44px] text-zinc-300 rounded-lg bg-red-700" onclick={()=>reset()}>
         RESET PLAYED MAPS
       </button>
