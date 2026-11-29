@@ -39,7 +39,7 @@ let new_stages={  //new === target stages
 async function foo() {
    
 }
- async function main(){
+ async function main(first= false){
      const startTime = Date.now();
   await import_entire_liga.run(new_db,tournament_id).then(async()=>{
     await import_matches.run(new_db);
@@ -50,6 +50,7 @@ async function foo() {
     await split_matches.run(new_db);
     await split_players.run(new_db);
  }).then(async()=>{
+   if(!first)
      await rate_next_season.run(old_db,new_db,new_stages);
  }).then(async()=>{
      await calculate_ratings.run(new_db,new_stages);
@@ -73,7 +74,7 @@ async function createAll() {
    "8139467604166459392": 3,
    "8252599910484574208": 4,
    };
-   await main();
+   await main(first= true);
 
 // wise 24 -> sose 25
    tournament_id = "8635309642524221440"; // new tournament id, corresponding to new_db
