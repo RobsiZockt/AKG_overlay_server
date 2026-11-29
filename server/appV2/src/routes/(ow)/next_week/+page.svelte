@@ -4,6 +4,7 @@ import PredDisplay from "$lib/assets/Pred/pred_display.svelte";
   import { onMount } from "svelte";
   import OWFooter from "$lib/assets/ow/OW-Footer.svelte";
   import OWNav from "$lib/assets/ow/OW-Nav.svelte";
+  import Title from "$lib/assets/ow/Title.svelte";
 
 let predictData;
 let entries=[];
@@ -32,19 +33,16 @@ async function get_week_Pred() {
 
 <div class="w-full h-dvh bg-[#1e1e1e] flex flex-col overflow-x-hidden overflow-y-auto">
 
-<div class="mb-16 px-20">
+<div class="mb-16 flex flex-col items-center">
 <OWNav current="next"></OWNav>
 <div>
   <div class="w-full flex items-center justify-center">
-    <span class="font-[Cascadia Mono] text-white text-7xl drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] whitespace-pre font-mono p-2">Next Week Prediction</span>
-    <span class="font-mono text-gray-400 text-sm border border-gray-600 rounded px-2 py-0.5 mb-3 2xl:mb-5">
-      v0.0.tt
-    </span>
+  <Title title="Next Week Prediction" version="v0.5"></Title>
   </div>  
 
   <!---->
 </div>
-<div class="bg-[#1e1e1e] flex flex-col items-center justify-center">
+<div class="bg-[#1e1e1e] flex flex-col items-center justify-center w-full max-w-[1330px]">
   {#each predictData as stage}
   <div class="w-full py-6">
       <span class="font-[Cascadia Mono] text-white text-3xl drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] whitespace-pre font-mono p-2 underline">{stage.stage}</span>

@@ -99,7 +99,7 @@ $effect(()=>{
 						<div class="h-full" style:width={`${predData.team1_win_probability}%`}>
 							
 								<div class='bg-blue-400 h-full w-full'>
-									<div class="appear w-full h-full flex">
+									<div class="w-full h-full flex">
 										{#if predData.team1_win_probability>=20}
 											<div class="items-center justify-start pl-2 flex ">				
 											<span class="font-[teko] text-white text-5xl drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)]">{predData.team1_win_probability.toFixed()}%</span>								
@@ -117,7 +117,7 @@ $effect(()=>{
 						<div class="h-full" style:width={`${predData.team2_win_probability}%`}>
 							
 								<div class= "bg-red-400 h-full w-full">
-									<div class="appear w-full h-full flex">
+									<div class="w-full h-full flex">
 										{#if predData.team1_win_probability<20}
 											<div class="items-center justify-start pl-2 flex ">				
 												<span class="font-[teko] text-white text-5xl drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)]">{predData.team1_win_probability.toFixed()}%</span>								
