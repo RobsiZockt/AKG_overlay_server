@@ -13,6 +13,7 @@ import ListComponent from "$lib/assets/rating_overview/ListComponent.svelte";
   import Title from "$lib/assets/ow/Title.svelte";
   import OWNav from "$lib/assets/ow/OW-Nav.svelte";
   import OWFooter from "$lib/assets/ow/OW-Footer.svelte";
+  import Notification from "$lib/assets/Pred/Notification.svelte";
 
 
 let data = $state();
