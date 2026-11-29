@@ -156,7 +156,7 @@ function formatObjects(objects) {
               <ListComponent index={index} data={split_data} open={openIndex === index}></ListComponent>
             </div>
             {#if openIndex === index}
-              <TeamDetails teamid={split_data.id} season={sec_season} />
+              <TeamDetails teamid={split_data.id} season={"prefire_clone"} />
             {/if}
           {/each}
         </div>
