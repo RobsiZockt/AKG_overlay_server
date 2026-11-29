@@ -344,39 +344,32 @@ async function getStayingPlayers(old_teams, new_teams) {
 
   let usedOldTeams = new Set();
 
-  for(team of Object.values(new_teams)){
-    let bestMatch = null;
-    let bestStayed = 0;
+    for (const team of Object.values(new_teams)) {
+      let bestMatch = null;
+      let bestStayed = 0;
 
-    for(const prev_team of Object.values(old_teams)){
-      if(usedOldTeams.has(prev_team.id)) continue;
+      for (const prev_team of Object.values(old_teams)) {
+        if (usedOldTeams.has(prev_team.id)) continue;
 
-      const oldPlayers = new Set(prev_team.players);
-      const stayed = team.players.filter(player=> oldPlayers.has(player)).length;
+        const oldPlayers = new Set(prev_team.players);
+        const stayed = team.players.filter(p => oldPlayers.has(p)).length;
 
-      if(stayed > bestStayed){
-        bestStayed = stayed;
-        bestMatch = prev_team;
+        if (stayed > bestStayed) {
+          bestStayed = stayed;
+          bestMatch = prev_team;
+        }
       }
 
-      if(!bestMatch || team.players.length===0 || bestStayed/ bestMatch.players.length <0.5){
-        results[team.id]={
-          old_id: null,
-          amount_stayed:-1
-      };
-      continue;
+      // runs once per new team, even if no old team was left to compare against
+      if (!bestMatch || bestStayed / bestMatch.players.length < 0.5) {
+        results[team.id] = { old_id: null, amount_stayed: -1 };
+        continue;
+      }
+
+      results[team.id] = { old_id: bestMatch.id, amount_stayed: bestStayed };
+      usedOldTeams.add(bestMatch.id);
     }
-    results[team.id]={
-      old_id: bestMatch.id,
-      amount_stayed: bestStayed
-    };
-    
-  }
-
-   if(bestMatch!=null) usedOldTeams.add(bestMatch.id);
-
-  }
-    return results;
+  return results;
     
 }
 
@@ -483,6 +476,9 @@ async function calculateNewMapRatings(old_maps, stayedplayers) {
   const prev_ratings = await getSeasonRatingMaps(old_pool);
   const glicko = new Glicko2();
 
+      const missing = current_teams.filter(t => !stayedplayers[t.id]).map(t => t.id);
+console.log("teams without stayedplayers entry:", missing);
+
 
 
   // ------
@@ -496,6 +492,7 @@ async function calculateNewMapRatings(old_maps, stayedplayers) {
     // Team id lookup / link is supplied in stayed players. index is the new team id, old_id is the old team id
     if (stayedplayers[teamID].old_id != null) {
       const prev_rating = prev_ratings[stayedplayers[teamID].old_id];
+      if(!prev_rating) continue;
       const stageBoost = glicko.getStageBoost(team.stage_id, new_stages);
       const init_rating = glicko.defaultRating + stageBoost;
 
