@@ -4,7 +4,7 @@ RUN apt-get update \
     && apt-get install -y postgresql-common ca-certificates \
     && /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh -y \
     && apt-get update \
-    && apt-get install -y postgresql-client-18 \
+    && apt-get install -y postgresql-client-19 \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
