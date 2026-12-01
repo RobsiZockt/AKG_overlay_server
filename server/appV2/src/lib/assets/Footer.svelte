@@ -34,13 +34,26 @@ if(liga==false && cd_mode!="end"){
     textconf="w-[1910px] flex flex-col";
 }
 
-function rmdtxt(){
+function rmdtxt() {
+    if (!Array.isArray(rot_text_cache) || rot_text_cache.length === 0) {
+        return;
+    }
 
-    const n = Math.floor(Math.random()*(rot_text_cache.length - 1))+1;
-    toptext = rot_text_cache[n].toUpperCase();
-    rot_text_cache.splice(n,1);
-    if(rot_text_cache.length < 5) rot_text_cache=$rot_text;
+    const n = Math.floor(Math.random() * rot_text_cache.length);
+    const selectedText = rot_text_cache[n];
+
+    if (typeof selectedText !== "string") {
+        return;
+    }
+
+    toptext = selectedText.toUpperCase();
+    rot_text_cache.splice(n, 1);
+
+    if (rot_text_cache.length < 5) {
+        rot_text_cache = [...$rot_text];
+    }
 }
+
 let rotate = setInterval(rmdtxt,13000);
 $effect(()=>{
     clearInterval(rotate);
@@ -64,7 +77,7 @@ onDestroy(()=>clearInterval(rotate));
     <div class="w-[4px] h-full bg-black"></div>
     {#if !end}
     <div class="flex flex-col h-full w-[310px] items-center justify-center">
-    <span class="text-white text-2xl font-thin pb-1 pr-2">{cd_text.toUpperCase()}</span>
+    <span class="text-white text-2xl font-thin pb-1 pr-2">{(cd_text ?? "").toUpperCase()}</span>
 <Countdown mode={cd_mode} time={time}></Countdown>
     </div>
     <div class="w-[4px] h-full bg-black"></div>
