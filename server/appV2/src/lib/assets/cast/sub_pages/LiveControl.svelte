@@ -9,6 +9,7 @@
   import { matchupData } from "$lib/stores/matchupData";
   import EventLogger from "../EventLogger.svelte";
   import Scaled from "$lib/assets/wrapper/Scaled.svelte";
+  import BanBlock from "../BanBlock.svelte";
 
   let blue_team, blue_name, red_team , red_name, current_map;
 
@@ -34,6 +35,7 @@ $: entries = Object.entries($playedMaps ?? {})
 
 $: latest = entries?.[current_map] || entries.at(-1);
 
+
 let update_sel_map = (newData) => {
     current_map =newData;
   }
@@ -44,40 +46,46 @@ let update_sel_map = (newData) => {
 
 </script>
 
-
-{#if $maps.length == 0}
-  <p>Loading…</p>
-{:else if $maps.length != 0}
-<div class="flex h-[90%] w-[25%] object-contain">
- <ImgPicker items={$maps} selectedItem={latest} target={"map"} mode={"mappick"}/>
-</div>
- {/if}
-
- <div class="w-[50%] h-[90%] ">
-
-  <div class="w-full h-[20%] bg-green-700">
-  <Scaled width={960} height={180} fit="contain">
-    <ScoreControl selected_map ={update_sel_map}/> 
-  </Scaled>
+<div class="h-[90%] w-full flex">
+  {#if $maps.length == 0}
+    <p>Loading…</p>
+  {:else if $maps.length != 0}
+  <div class="flex w-[25%] object-contain">
+  <ImgPicker items={$maps} selectedItem={latest} target={"map"} mode={"mappick"}/>
   </div>
-  <div class="flex  w-full h-[80%]">
-    <div class="flex h-full w-full object-contain bg-blue-200">
-    {#if $heros.length == 0}
-  <p>Loading…</p>
-{:else if $heros.length != 0}
-        <ImgPicker items={$heros} selectedItem={latest} target={"ban"} mode={"ban"} team={blue_team} title={blue_name}/>
+  {/if}
+
+  <div class="w-[50%]">
+
+    <div class="w-full h-[20%] bg-green-700">
+    <Scaled width={960} height={180} fit="contain">
+      <ScoreControl selected_map ={update_sel_map}/> 
+    </Scaled>
+    </div>
+    <div class="flex  w-full h-[80%]">
+      <div class="flex h-full w-full object-contain bg-blue-200">
+      {#if $heros.length == 0}
+    <p>Loading…</p>
+  {:else if $heros.length != 0}
+          <ImgPicker items={$heros} selectedItem={latest} target={"ban"} mode={"ban"} team={blue_team} title={blue_name}/>
+          {/if}
+      </div>
+      <div class="flex h-full w-full object-contain bg-red-700">
+      {#if $heros.length == 0}
+    <p>Loading…</p>
+  {:else if $heros.length != 0}
+        <ImgPicker items={$heros} selectedItem={latest} target={"ban"} mode={"ban"} team={red_team} title={red_name}/>
         {/if}
-    </div>
-    <div class="flex h-full w-full object-contain bg-red-700">
-    {#if $heros.length == 0}
-  <p>Loading…</p>
-{:else if $heros.length != 0}
-       <ImgPicker items={$heros} selectedItem={latest} target={"ban"} mode={"ban"} team={red_team} title={red_name}/>
-       {/if}
+      </div>
     </div>
   </div>
-</div>
-<div class="w-[25%] h-[90%]">
+  <div class="w-[25%]">
 
-  <EventLogger></EventLogger>
+    <EventLogger></EventLogger>
+  </div>
+</div>
+<div class="w-full h-[10%] flex object-contain">
+  {#each entries as map}
+    <BanBlock round={map.id} t1_ban={map.ban_red} t2_ban={map.ban_blue}/>
+  {/each}
 </div>

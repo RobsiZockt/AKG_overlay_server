@@ -33,7 +33,7 @@
 
   <main class="flex-1 min-h-0 w-full">
     {#if current_tag === "Live"}
-      <div class="flex h-full w-full">
+      <div class="h-full w-full">
         <LiveControl/>
       </div>
     {:else if current_tag === "Setup"}
