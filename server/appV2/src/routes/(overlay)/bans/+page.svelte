@@ -1,4 +1,3 @@
-<!-- BansOverlay.svelte -->
 <script lang="ts">
   import FooterBar from '$lib/assets/FooterBar.svelte';
   import { playedMaps } from '$lib/stores/playedMapsUpdate';
@@ -45,12 +44,12 @@
           style="background: radial-gradient(ellipse 80% 60% at 50% 70%, {s.color}73 0%, {s.color}1f 55%, transparent 80%);"
         ></div>
 
-        <!-- 24° stripe texture -->
+        <!-- 24° stripe texture --> 
         <div
           class="absolute inset-0 opacity-[0.07]"
           style="background: repeating-linear-gradient(66deg, #fff 0 2px, transparent 2px 28px);"
         ></div>
-
+    
         <!-- top team-color wash -->
         <div
           class="absolute inset-x-0 top-0 h-[220px]"
