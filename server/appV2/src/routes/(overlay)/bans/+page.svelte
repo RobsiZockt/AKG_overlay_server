@@ -29,7 +29,7 @@
   ]);
 </script>
 
-<div class="flex h-[900px] w-[2000px] items-center justify-center gap-[120px]">
+<div class="flex h-[950px] w-[2560px] items-center justify-center gap-[120px]">
   {#each sides as s (s.key)}
     <!-- outer = gradient frame (3px), drop-shadow lives here -->
     <div
