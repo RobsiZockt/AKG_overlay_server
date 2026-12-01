@@ -3,6 +3,7 @@
  import PlayerBarMini from "$lib/assets/PlayerBarMini.svelte";
   import { playerData } from "$lib/stores/playersData";
   import { matchupData } from "$lib/stores/matchupData";
+  import VSHeader from "$lib/assets/VSHeader.svelte";
 
   let bluePlayers = $derived(
     ($playerData?.blue ?? []).map(item => ({ ...item, key: `${item.id}` }))
@@ -16,19 +17,10 @@
   let redSubs      = $derived(redPlayers.filter((p) => p.id > 5));
 </script>
 
-<div class="h-[1171px] w-[2560px] grid grid-rows-[120px_1fr] bg-slate-950/60">
-  <header class="grid grid-cols-[minmax(0,1fr)_200px_minmax(0,1fr)] grid-rows-1 items-center px-16 h-[120px] overflow-hidden">
-    <div class="flex items-center justify-end gap-4 min-w-0">
-      <span class="min-w-0 truncate font-[teko] uppercase tracking-wide text-[64px] leading-[1.1] text-white">{$matchupData.blue}</span>
-      <img src={$matchupData.blue_logo} alt="" class="size-[96px] shrink-0 object-contain" />
-    </div>
+<div class="h-[1171px] w-[2560px] grid grid-rows-[120px_1fr] bg-transparent">
 
-    <div></div>
-
-    <div class="flex items-center justify-start gap-4 min-w-0">
-      <img src={$matchupData.red_logo} alt="" class="size-[96px] shrink-0 object-contain" />
-      <span class="min-w-0 truncate font-[teko] uppercase tracking-wide text-[64px] leading-[1.1] text-white">{$matchupData.red}</span>
-    </div>
+  <header class="flex items-center justify-center h-[120px] overflow-hidden">
+  <VSHeader matchData={$matchupData}></VSHeader>
   </header>
 
   <main class="grid grid-cols-[minmax(0,1fr)_200px_minmax(0,1fr)] gap-x-12 px-16 py-8 min-h-0">
