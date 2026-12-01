@@ -415,16 +415,16 @@ app.put(
 
         switch (playedMapsCache[entryKey].picked_by){
           case 0:
-            logger.log(EventTypes.MAP_PICK,{by:"SYSTEM", map:lookupdata.name, img_path:lookupdata.path});
+            logger.log(EventTypes.MAP_PICK,{team:"SYSTEM", map:lookupdata.name, img_path:lookupdata.path});
             break;
           case 1:
-            logger.log(EventTypes.MAP_PICK,{by:matchupCache.blue, map:lookupdata.name, img_path:lookupdata.path});
+            logger.log(EventTypes.MAP_PICK,{team:matchupCache.blue, map:lookupdata.name, img_path:lookupdata.path});
             break;
           case 2:
-            logger.log(EventTypes.MAP_PICK,{by:matchupCache.red, map:lookupdata.name, img_path:lookupdata.path});
+            logger.log(EventTypes.MAP_PICK,{team:matchupCache.red, map:lookupdata.name, img_path:lookupdata.path});
             break;
           default:
-            logger.log(EventTypes.MAP_PICK,{by:"UNKNOWN", map:lookupdata.name, img_path:lookupdata.path});
+            logger.log(EventTypes.MAP_PICK,{team:"UNKNOWN", map:lookupdata.name, img_path:lookupdata.path});
             break;
         }
       //  log("","pickedMap",value); //how do i detect wich team picked or where??????
@@ -438,10 +438,14 @@ app.put(
         let t_hero;
         let path_hero;
         if (Number(match[1]) === 1) {
+          playedMapsCache[entryKey].ban_blue_full = ban_data[match[2]].path_full || "";
+          playedMapsCache[entryKey].ban_blue_type = ban_data[match[2]].role;
           path_hero = playedMapsCache[entryKey].ban_blue = ban_data[match[2]].path;
           t_hero = playedMapsCache[entryKey].ban_blue_name = ban_data[match[2]].name;
           logger.log(EventTypes.HERO_BAN,{team:matchupCache.blue, hero:t_hero, img_path:path_hero});
         } else if (Number(match[1]) === 2) {
+          playedMapsCache[entryKey].ban_red_full = ban_data[match[2]].path_full || "";
+          playedMapsCache[entryKey].ban_red_type = ban_data[match[2]].role;
           path_hero = playedMapsCache[entryKey].ban_red = ban_data[match[2]].path;
           t_hero = playedMapsCache[entryKey].ban_red_name = ban_data[match[2]].name;
           logger.log(EventTypes.HERO_BAN,{team:matchupCache.red, hero:t_hero, img_path:path_hero});
@@ -1393,7 +1397,7 @@ app.get("/next_week",async(req,res)=>{
 
 // app.get("/pred/fast_forward",[],async(req,res)=>{
 //   try{
-//     init_insertDB.createAll();
+//      init_insertDB.createAll();
 //     res.status(200).json({ status: "ok", latest: data });
 //   } catch (err){
 //     res.status(500).json({ error:err });
