@@ -2,266 +2,325 @@
   "1": {
     "name": "ana",
     "role": "Support",
-    "path": "/img/heros/ana.png"
+    "path": "/img/heros/ana.png",
+    "path_full": "/img/heros/full_body/ana.webp"
   },
   "2": {
     "name": "ash",
     "role": "DPS",
-    "path": "/img/heros/ash.png"
+    "path": "/img/heros/ash.png",
+    "path_full": "/img/heros/full_body/ash.webp"
   },
   "3": {
     "name": "baptiste",
     "role": "Support",
-    "path": "/img/heros/baptiste.png"
+    "path": "/img/heros/baptiste.png",
+    "path_full": "/img/heros/full_body/baptiste.webp"
   },
   "4": {
     "name": "bastion",
     "role": "DPS",
-    "path": "/img/heros/bastion.png"
+    "path": "/img/heros/bastion.png",
+    "path_full": "/img/heros/full_body/bastion.webp"
   },
   "5": {
     "name": "brigitte",
     "role": "Support",
-    "path": "/img/heros/brigitte.png"
+    "path": "/img/heros/brigitte.png",
+    "path_full": "/img/heros/full_body/brigitte.webp"
   },
   "6": {
     "name": "cassidy",
     "role": "DPS",
-    "path": "/img/heros/cassidy.png"
+    "path": "/img/heros/cassidy.png",
+    "path_full": "/img/heros/full_body/cassidy.webp"
   },
   "7": {
     "name": "diva",
     "role": "Tank",
-    "path": "/img/heros/diva.png"
+    "path": "/img/heros/diva.png",
+    "path_full": "/img/heros/full_body/dva.webp"
   },
   "8": {
     "name": "doomfist",
     "role": "Tank",
-    "path": "/img/heros/doomfist.png"
+    "path": "/img/heros/doomfist.png",
+    "path_full": "/img/heros/full_body/doomfist.webp"
   },
   "9": {
     "name": "echo",
     "role": "DPS",
-    "path": "/img/heros/echo.png"
+    "path": "/img/heros/echo.png",
+    "path_full": "/img/heros/full_body/echo.webp"
   },
   "10": {
     "name": "freja",
     "role": "DPS",
-    "path": "/img/heros/freja.png"
+    "path": "/img/heros/freja.png",
+    "path_full": "/img/heros/full_body/freja.webp"
   },
   "11": {
     "name": "genji",
     "role": "DPS",
-    "path": "/img/heros/genji.png"
+    "path": "/img/heros/genji.png",
+    "path_full": "/img/heros/full_body/genji.webp"
   },
   "12": {
     "name": "hanzo",
     "role": "DPS",
-    "path": "/img/heros/hanzo.png"
+    "path": "/img/heros/hanzo.png",
+    "path_full": "/img/heros/full_body/hanzo.webp"
   },
   "13": {
     "name": "hazard",
     "role": "Tank",
-    "path": "/img/heros/hazard.png"
+    "path": "/img/heros/hazard.png",
+    "path_full": "/img/heros/full_body/hazard.webp"
   },
   "14": {
     "name": "illari",
     "role": "Support",
-    "path": "/img/heros/illari.png"
+    "path": "/img/heros/illari.png",
+    "path_full": "/img/heros/full_body/illari.webp"
   },
   "15": {
     "name": "junker_queen",
     "role": "Tank",
-    "path": "/img/heros/junker_queen.png"
+    "path": "/img/heros/junker_queen.png",
+    "path_full": "/img/heros/full_body/junker_queen.webp"
   },
   "16": {
     "name": "junkrat",
     "role": "DPS",
-    "path": "/img/heros/junkrat.png"
+    "path": "/img/heros/junkrat.png",
+    "path_full": "/img/heros/full_body/junkrat.webp"
   },
   "17": {
     "name": "juno",
     "role": "Support",
-    "path": "/img/heros/juno.png"
+    "path": "/img/heros/juno.png",
+    "path_full": "/img/heros/full_body/juno.webp"
   },
   "18": {
     "name": "kiriko",
     "role": "Support",
-    "path": "/img/heros/kiriko.png"
+    "path": "/img/heros/kiriko.png",
+    "path_full": "/img/heros/full_body/kiriko.webp"
   },
   "19": {
     "name": "lifeweaver",
     "role": "Support",
-    "path": "/img/heros/lifeweaver.png"
+    "path": "/img/heros/lifeweaver.png",
+    "path_full": "/img/heros/full_body/lifeweaver.webp"
   },
   "20": {
     "name": "lucio",
     "role": "Support",
-    "path": "/img/heros/lucio.png"
+    "path": "/img/heros/lucio.png",
+    "path_full": "/img/heros/full_body/lucio.webp"
   },
   "21": {
     "name": "mauga",
     "role": "Tank",
-    "path": "/img/heros/mauga.png"
+    "path": "/img/heros/mauga.png",
+    "path_full": "/img/heros/full_body/mauga.webp"
   },
   "22": {
     "name": "mei",
     "role": "DPS",
-    "path": "/img/heros/mei.png"
+    "path": "/img/heros/mei.png",
+    "path_full": "/img/heros/full_body/mei.webp"
   },
   "23": {
     "name": "mercy",
     "role": "Support",
-    "path": "/img/heros/mercy.png"
+    "path": "/img/heros/mercy.png",
+    "path_full": "/img/heros/full_body/mercy.webp"
   },
   "24": {
     "name": "moira",
     "role": "Support",
-    "path": "/img/heros/moira.png"
+    "path": "/img/heros/moira.png",
+    "path_full": "/img/heros/full_body/moira.webp"
   },
   "25": {
     "name": "orisa",
     "role": "Tank",
-    "path": "/img/heros/orisa.png"
+    "path": "/img/heros/orisa.png",
+    "path_full": "/img/heros/full_body/orisa.webp"
   },
   "26": {
     "name": "pharah",
     "role": "DPS",
-    "path": "/img/heros/pharah.png"
+    "path": "/img/heros/pharah.png",
+    "path_full": "/img/heros/full_body/pharah.webp"
   },
   "27": {
     "name": "ramatra",
     "role": "Tank",
-    "path": "/img/heros/ramatra.png"
+    "path": "/img/heros/ramatra.png",
+    "path_full": "/img/heros/full_body/ramatra.webp"
   },
   "28": {
     "name": "reaper",
     "role": "DPS",
-    "path": "/img/heros/reaper.png"
+    "path": "/img/heros/reaper.png",
+    "path_full": "/img/heros/full_body/reaper.webp"
   },
   "29": {
     "name": "reinhart",
     "role": "Tank",
-    "path": "/img/heros/reinhart.png"
+    "path": "/img/heros/reinhart.png",
+    "path_full": "/img/heros/full_body/reinhart.webp"
   },
   "30": {
     "name": "roadhog",
     "role": "Tank",
-    "path": "/img/heros/roadhog.png"
+    "path": "/img/heros/roadhog.png",
+    "path_full": "/img/heros/full_body/roadhog.webp"
   },
   "31": {
     "name": "sigma",
     "role": "Tank",
-    "path": "/img/heros/sigma.png"
+    "path": "/img/heros/sigma.png",
+    "path_full": "/img/heros/full_body/sigma.webp"
   },
   "32": {
     "name": "soilder_76",
     "role": "DPS",
-    "path": "/img/heros/soilder_76.png"
+    "path": "/img/heros/soilder_76.png",
+    "path_full": "/img/heros/full_body/soilder_76.webp"
   },
   "33": {
     "name": "sojourn",
     "role": "DPS",
-    "path": "/img/heros/sojourn.png"
+    "path": "/img/heros/sojourn.png",
+    "path_full": "/img/heros/full_body/sojourn.webp"
   },
   "34": {
     "name": "sombra",
     "role": "DPS",
-    "path": "/img/heros/sombra.png"
+    "path": "/img/heros/sombra.png",
+    "path_full": "/img/heros/full_body/sombra.webp"
   },
   "35": {
     "name": "symmetra",
     "role": "DPS",
-    "path": "/img/heros/symmetra.png"
+    "path": "/img/heros/symmetra.png",
+    "path_full": "/img/heros/full_body/symmetra.webp"
   },
   "36": {
     "name": "torbjörn",
     "role": "DPS",
-    "path": "/img/heros/torbjörn.png"
+    "path": "/img/heros/torbjörn.png",
+    "path_full": "/img/heros/full_body/torbjorn.webp"
   },
   "37": {
     "name": "tracer",
     "role": "DPS",
-    "path": "/img/heros/tracer.png"
+    "path": "/img/heros/tracer.png",
+    "path_full": "/img/heros/full_body/tracer.webp"
   },
   "38": {
     "name": "venture",
     "role": "DPS",
-    "path": "/img/heros/venture.png"
+    "path": "/img/heros/venture.png",
+    "path_full": "/img/heros/full_body/venture.webp"
   },
   "39": {
     "name": "widowmaker",
     "role": "DPS",
-    "path": "/img/heros/widowmaker.png"
+    "path": "/img/heros/widowmaker.png",
+    "path_full": "/img/heros/full_body/widowmaker.webp"
   },
   "40": {
     "name": "winston",
     "role": "Tank",
-    "path": "/img/heros/winston.png"
+    "path": "/img/heros/winston.png",
+    "path_full": "/img/heros/full_body/winston.webp"
   },
   "41": {
     "name": "wrecking_ball",
     "role": "Tank",
-    "path": "/img/heros/wrecking_ball.png"
+    "path": "/img/heros/wrecking_ball.png",
+    "path_full": "/img/heros/full_body/wrecking_ball.webp"
   },
   "42": {
     "name": "zarya",
     "role": "Tank",
-    "path": "/img/heros/zarya.png"
+    "path": "/img/heros/zarya.png",
+    "path_full": "/img/heros/full_body/zarya.webp"
   },
   "43": {
     "name": "zenyatta",
     "role": "Support",
-    "path": "/img/heros/zenyatta.png"
+    "path": "/img/heros/zenyatta.png",
+    "path_full": "/img/heros/full_body/zenyatta.webp"
   },
   "44": {
     "name": "wuyang",
     "role": "Support",
-    "path": "/img/heros/wuyang.png"
+    "path": "/img/heros/wuyang.png",
+    "path_full": "/img/heros/full_body/wuyang.webp"
   },
   "45": {
     "name": "Vendetta",
     "role": "DPS",
-    "path": "/img/heros/vendetta.png"
+    "path": "/img/heros/vendetta.png",
+    "path_full": "/img/heros/full_body/vendetta.webp"
   },
   "46": {
     "name": "Anran",
     "role": "DPS",
-    "path": "/img/heros/anran.png"
+    "path": "/img/heros/anran.png",
+    "path_full": "/img/heros/full_body/anran.webp"
   },
   "47": {
     "name": "Domina",
     "role": "Tank",
-    "path": "/img/heros/domina.png"
+    "path": "/img/heros/domina.png",
+    "path_full": ""
   },
   "48": {
     "name": "Emre",
     "role": "DPS",
-    "path": "/img/heros/emre.png"
+    "path": "/img/heros/emre.png",
+    "path_full": "/img/heros/full_body/emre.webp"
   },
   "49": {
     "name": "Jetpack Cat",
     "role": "Support",
-    "path": "/img/heros/jetpack_cat.png"
+    "path": "/img/heros/jetpack_cat.png",
+    "path_full": ""
   },
   "50": {
     "name": "Mizuki",
     "role": "Support",
-    "path": "/img/heros/mizuki.png"
+    "path": "/img/heros/mizuki.png",
+    "path_full": "/img/heros/full_body/mizuki.webp"
   },
   "51":{
     "name": "Sierra",
     "role": "DPS",
-    "path": "/img/heros/sierra.png"
+    "path": "/img/heros/sierra.png",
+    "path_full": "/img/heros/full_body/sierra.webp"
   },
   "52":{
     "name": "Shion",
     "role": "DPS",
-    "path": "/img/heros/shion.png"
+    "path": "/img/heros/shion.png",
+    "path_full": "/img/heros/full_body/shion.webp"
   },
    "53": {
     "name": "Doctrine",
     "role": "Support",
-    "path": "/img/heros/doctrine.png"
+    "path": "/img/heros/doctrine.png",
+    "path_full": ""
+  },
+  "54":{
+    "name": "D.Mon",
+    "role":"Tank",
+    "path":"/img/heros/dmon.webp",
+    "path_full": ""
   }
 }
