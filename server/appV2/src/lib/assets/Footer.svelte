@@ -71,28 +71,117 @@ onDestroy(()=>clearInterval(rotate));
 </script>
 
 
-<div class="flex w-full h-[177px] bg-[#222222] p-2">
-<div class="flex border-2  w-full h-full">
-    <img class="pr-1 pl-1" src={ico=="akg"?akg_logo:ico=="rz"?rz_logo:akg_logo} alt=""/>
-    <div class="w-[4px] h-full bg-black"></div>
-    {#if !end}
-    <div class="flex flex-col h-full w-[310px] items-center justify-center">
-    <span class="text-white text-2xl font-thin pb-1 pr-2">{(cd_text ?? "").toUpperCase()}</span>
-<Countdown mode={cd_mode} time={time}></Countdown>
+<div class="footer flex w-full h-[177px] bg-[#0a0a0add] shadow-[inset_0_6px_0_0_rgba(255,255,255,0.3)] overflow-hidden">
+
+  <!-- Logo plate -->
+  <div class="plate_right has-left-block flex items-center justify-center w-[330px] shrink-0 bg-[#000000ee] pl-[40px] pr-[90px] py-4">
+    <img class="h-full w-full object-contain"
+         src={ico=="akg"?akg_logo:ico=="rz"?rz_logo:akg_logo} alt=""/>
+  </div>
+
+  <!-- Countdown plate -->
+  {#if !end}
+  <div class="plate has-solo-block -ml-[70px] flex flex-col items-center justify-center w-[440px] shrink-0 bg-[#000000ee] px-[100px]">
+    <span class="font-[teko] uppercase tracking-wide leading-[1.1] translate-y-[0.1em] text-[34px] text-gray-300 drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)]">
+      {(cd_text ?? "").toUpperCase()}
+    </span>
+    <div class="font-[teko] text-white text-[80px] leading-[1.1] translate-y-[0.1em]">
+      <Countdown mode={cd_mode} time={time}></Countdown>
     </div>
-    <div class="w-[4px] h-full bg-black"></div>
-    {/if}
-    <div class={textconf}>
-        <span class="text-white text-7xl text-nowrap font-bold pb-1 pr-2">{toptext}</span>
-        <div class="w-full h-[2px] bg-black"></div>
-        <InfiniteScrollText content={scrolltext} speed={60}></InfiniteScrollText>
+  </div>
+  {/if}
+
+  <!-- Main text plate -->
+    <div class="plate -ml-[70px] flex flex-col flex-1 min-w-0 justify-center bg-[#000000ee]">
+        <span class="px-[100px] font-[teko] uppercase tracking-wide leading-[1.1] translate-y-[0.1em] text-[104px] text-white text-nowrap drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)]">
+            {toptext}
+        </span>
+
+        <!-- fading divider -->
+        <div class="w-full h-[2px] my-1 bg-gradient-to-r from-transparent via-white/30 to-transparent"></div>
+
+        <!-- full-width scroll row, soft fade at both ends -->
+        <div class="fade font-[teko] uppercase tracking-wide text-[44px] text-gray-300">
+            <InfiniteScrollText content={scrolltext} speed={60}></InfiniteScrollText>
+        </div>
     </div>
-    <div class="w-[4px] h-full bg-black"></div>
+
+  <!-- Sponsor / Liga plate -->
+  {#if sponsor || liga}
+  <div class="plate_left has-solo-block -ml-[70px] flex items-center gap-6 shrink-0 bg-[#000000ee] pl-[100px] pr-[40px] py-4">
     {#if sponsor}
-    <img class="pl-1" src={soloplan} alt=""/>
+    <div class="solo_wrap">
+      <img class="h-full w-full object-contain" src={soloplan} alt=""/>
+    </div>
     {/if}
-    {#if liga}
-    <img class="p-[15px]" src={uniliga} alt=""/>
-    {/if}
+    {#if liga}<img class="h-full object-contain" src={uniliga} alt=""/>{/if}
+  </div>
+  {/if}
 </div>
-</div>
+
+<style>
+  .plate {
+    clip-path: polygon(79px 0, 100% 0, calc(100% - 79px) 100%, 0 100%);
+  }
+  .plate_right{
+    clip-path: polygon(0 0, 100% 0, calc(100% - 79px) 100%, 0 100%);
+  }
+  .plate_left{
+    clip-path: polygon(79px 0, 100% 0, 100% 100%, 0 100%);
+  }
+  .fade {
+    -webkit-mask-image: linear-gradient(to right, transparent 0, black 140px, black calc(100% - 140px), transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0, black 140px, black calc(100% - 140px), transparent 100%);
+  }
+  .solo_wrap {
+    position: relative;
+    height: 100%;
+    aspect-ratio: 69.54 / 59;
+    flex-shrink: 0;
+  }
+.has-solo-block {
+  position: relative;
+}
+
+.has-solo-block::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 57%;
+  height: 16px;
+  background: #212121;
+  clip-path: polygon(
+    7px 0,
+    100% 0,
+    calc(100% - 7px) 100%,
+    0 100%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+
+.has-left-block {
+  position: relative;
+}
+
+.has-left-block::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 32%;
+  height: 16px;
+  background: #212121;
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    calc(100% - 7px) 100%,
+    0 100%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+  
+</style>
