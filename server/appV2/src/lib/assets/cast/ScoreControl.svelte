@@ -42,6 +42,42 @@ async function changeScore(team, op) {
     console.error("Request failed:", err);
   }
 }
+
+
+async function handleClick(tag) {
+		if(tag=="positiv") curr_map++;
+		if(tag=="negativ") curr_map>1? curr_map-- : curr_map=1;
+		if(tag=="new") {
+			try {
+      			const res = await fetch("/api/api/played_maps/new", {
+        			method: "POST",
+        			headers: {
+          			"Content-Type": "application/json"
+        			}
+      			});
+      			const data = await res.json();
+    		} catch (err) {
+      		console.error("Request failed:", err);
+  			}
+		}
+		if(tag=="swap"){
+			try {
+    			const res = await fetch(`/api/api/matchup?op=swap`, {
+      				method: "PUT",
+      				headers: {
+        				"Content-Type": "application/json",
+      				},
+    			});
+      			const data = await res.json();
+    		} catch (err) {
+      		console.error("Request failed:", err);
+  			}
+		}
+
+		selected_map(curr_map-1);
+
+	}
+
 </script>
 
 {#if entries?.length == 0}
