@@ -109,7 +109,7 @@ function formatObjects(objects) {
         {#if leastGames < 10}
         <Notification type="warning" color="yellow" text="Upcoming Rating recalculation, check patchnotes for more information"/>
         {/if}
-        <Notification type="warning" color="red" text="Moving to new Server, expected downtime 29.11.26 22:30-00:00 CET, move will wait for TULOW"/>
+        <Notification type="critical warning" color="red" text="Host Server is experiencing Problems, Server might be unavailable or slow "/>
       </div>
 
       <div class="shrink-0">

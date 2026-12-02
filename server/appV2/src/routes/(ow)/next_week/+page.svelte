@@ -5,6 +5,7 @@ import PredDisplay from "$lib/assets/Pred/pred_display.svelte";
   import OWFooter from "$lib/assets/ow/OW-Footer.svelte";
   import OWNav from "$lib/assets/ow/OW-Nav.svelte";
   import Title from "$lib/assets/ow/Title.svelte";
+  import Notification from "$lib/assets/Pred/Notification.svelte";
 
 let predictData;
 let entries=[];
@@ -36,8 +37,9 @@ async function get_week_Pred() {
 <div class="mb-16 flex flex-col items-center">
 <OWNav current="next"></OWNav>
 <div>
-  <div class="w-full flex items-center justify-center">
+  <div class="w-full flex flex-col items-center justify-center">
   <Title title="Next Week Prediction" version="v0.5"></Title>
+  <Notification type="critical warning" color="red" text="Host Server is experiencing Problems, Server might be unavailable or slow "/>
   </div>  
 
   <!---->
