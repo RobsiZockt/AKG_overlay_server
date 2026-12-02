@@ -29,6 +29,7 @@
   import OWFooter from "$lib/assets/ow/OW-Footer.svelte";
   import TeamCompare from "$lib/assets/ow/TeamCompare.svelte";
   import Notification from "$lib/assets/Pred/Notification.svelte";
+  import NotificationBar from "$lib/assets/ow/NotificationBar.svelte";
 
   let maps = $state();
   let teams = $state();
@@ -85,8 +86,7 @@ onMount(()=>{getLists();});
 
   <main class="flex-1 flex flex-col items-center justify-center gap-6 p-6">
     <Title title="Funny Prediction System" version="v1.0" />
-    <Notification type="critical warning" color="red" text="Host Server is experiencing Problems, Server might be unavailable or slow "/>
-
+    <NotificationBar/>
     {#if maps != undefined && teams != undefined}
       <!-- headings and dropdowns share the same 3 columns, so they always line up -->
       <div

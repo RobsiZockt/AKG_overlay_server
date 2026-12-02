@@ -15,6 +15,7 @@ import ListComponent from "$lib/assets/rating_overview/ListComponent.svelte";
   import Title from "$lib/assets/ow/Title.svelte";
   import OWNav from "$lib/assets/ow/OW-Nav.svelte";
   import OWFooter from "$lib/assets/ow/OW-Footer.svelte";
+  import NotificationBar from "$lib/assets/ow/NotificationBar.svelte";
 
 let sec_season = $state("wise_26");
 let data = $state()
@@ -109,7 +110,7 @@ function formatObjects(objects) {
         {#if leastGames < 10}
         <Notification type="warning" color="yellow" text="Upcoming Rating recalculation, check patchnotes for more information"/>
         {/if}
-        <Notification type="critical warning" color="red" text="Host Server is experiencing Problems, Server might be unavailable or slow "/>
+        <NotificationBar/>
       </div>
 
       <div class="shrink-0">
