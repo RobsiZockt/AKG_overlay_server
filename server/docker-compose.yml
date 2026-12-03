@@ -47,6 +47,8 @@ services:
       - svelte
     networks:
       - app-network
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
 
   db:
     image: postgres:alpine
