@@ -1,6 +1,9 @@
 <script lang="ts">
+  import Facecam from '$lib/assets/Facecam.svelte';
+  import { casters } from '$lib/stores/casters';
   import FooterBar from '$lib/assets/FooterBar.svelte';
   import { playedMaps } from '$lib/stores/playedMapsUpdate';
+  import { onMount } from 'svelte';
 
   let entries = $derived(
     Object.entries($playedMaps ?? {})
@@ -9,6 +12,14 @@
   );
 
   let latest = $derived(entries.at(-1));
+
+  let cast1=$state({name:"",social:"",social_ico: ""});
+  let cast2=$state({name:"",social:"",social_ico: ""});
+
+  $effect(()=>{if($casters.length){
+      cast1 = $casters[0];
+      cast2 = $casters[1];
+  }})
 
   const sides = $derived([
     {
@@ -26,9 +37,35 @@
       type: latest?.ban_red_type ?? ''
     }
   ]);
+
+
+
+    let trig=$state(false);
+    onMount(()=>{casters.load();
+        document.addEventListener("visibilitychange",()=>{
+        if(!document.hidden){
+          casters.refresh();
+          if($casters.length){
+            cast1 = $casters[0];
+            cast2 = $casters[1];
+          }
+          trig=true;
+        }
+        else if (document.hidden){
+          trig=false;
+        };
+
+    })
+    });
+
 </script>
 
-<div class="flex h-[950px] w-[2560px] items-center justify-center gap-[120px]">
+<div class="flex h-[1100px] w-[2560px] items-center justify-center gap-[120px]">
+  <div class=" flex flex-col">
+    <Facecam name={cast1.name} social={cast1.social} ico={cast1.social_ico} trigger={trig} size="s"></Facecam>
+    <div class="h-[30px]"></div>
+    <Facecam name={cast2.name} social={cast2.social} ico={cast2.social_ico} trigger={trig} size="s"></Facecam>
+  </div>
   {#each sides as s (s.key)}
     <!-- outer = gradient frame (3px), drop-shadow lives here -->
     <div
