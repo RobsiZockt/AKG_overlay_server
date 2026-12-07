@@ -93,11 +93,11 @@
 </script>
 
 <div class="lex flex-col items-center justify-center p-1 font-mono">
-  <div class={`flex text-2xl font-bold items-center justify-center ${liveColor}`}>
+  <div class={`flex text-3xl font-bold items-center justify-center ${liveColor}`}>
     {formatWithMs(live)}
   </div>
 
-  <div class={`flex text-lg font-bold items-center justify-center ${delayColor}`}>
+  <div class={`flex text-xl font-bold items-center justify-center ${delayColor}`}>
     {formatWithMs(delayed)}
   </div>
 </div>

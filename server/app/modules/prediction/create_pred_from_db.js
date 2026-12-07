@@ -213,10 +213,18 @@ async function predict_map_outcome(
   const teams = await getTeamData(host, user,password,db);
   const teamLookup = new Map(teams.map((team) => [team.id, team]));
 
+  const t1_rank = await getTeamPlacement(host,user,password,db,team1_id);
+  const t2_rank = await getTeamPlacement(host,user,password,db,team2_id);
+
+  const t1_rating = glicko.getTeamRating(team1_id).rating.toFixed(2);
+  const t2_rating = glicko.getTeamRating(team2_id).rating.toFixed(2);
+
 
   return {
     map_name,
     team1_id,
+    team1_rank : Number(t1_rank),
+    team2_rank : Number(t2_rank),
     team1_name: teamLookup.get(team1_id).name,
     team1_kurz: teamLookup.get(team1_id).kurz,
     team1_logo: t1_logo,
@@ -233,8 +241,10 @@ async function predict_map_outcome(
     // Effective ratings actually used for prediction.
     // ----------------------------------------------------
 
-    team1_rating: Number(team1.rating.toFixed(2)),
-    team2_rating: Number(team2.rating.toFixed(2)),
+    team1_blend_rating: Number(team1.rating.toFixed(2)),
+    team2_blend_rating: Number(team2.rating.toFixed(2)),
+    team1_rating: Number(t1_rating),
+    team2_rating: Number(t2_rating),
 
     team1_rd: Number(team1.rd.toFixed(2)),
     team2_rd: Number(team2.rd.toFixed(2)),
@@ -300,6 +310,33 @@ async function sendAllTeamRatings( host,  user, password, database) {
   return Object.values(allTeamRatings).sort((a, b) => b.rating - a.rating);
   //return console.log(Object.values(allTeamRatings).sort((a, b) => b.rating - a.rating));
   
+}
+
+async function getTeamPlacement(host,user,password,database,teamid) {
+   const client = new Client({
+    host: host,
+    port: 5432,
+    user: user,
+    password: password,
+    database: database,
+  });
+
+  try {
+      await client.connect();
+    const result = await client.query(
+      `SELECT t.team_id,
+       (SELECT COUNT(*) + 1 FROM team_rating r WHERE r.rating > t.rating) AS rank
+        FROM team_rating t
+        WHERE t.team_id = '${teamid}'
+      ;`,
+    );
+    return result.rows[0].rank;
+  }catch (err){
+    console.error("Error reading team Placement:", error);
+    throw error;
+  } finally {
+    client.end();
+  }
 }
 
 async function getPrediction( host,  user, password, database, map_name, team1_id, team2_id,score_t1,score_t2,picked_by) {

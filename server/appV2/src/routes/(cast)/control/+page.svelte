@@ -18,7 +18,7 @@
 </svelte:head>
 
 <div class="flex flex-col w-full h-dvh bg-[#2b2d30] overflow-hidden">
-  <div class="w-full h-[68px] shrink-0 relative">
+  <div class="w-full h-[85px] shrink-0 relative">
     <div class="absolute inset-0">
       <Header/>
     </div>

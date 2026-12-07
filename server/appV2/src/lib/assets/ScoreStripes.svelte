@@ -5,15 +5,17 @@
   let left = $derived(side === 'left');
 </script>
 
-<div
-  class="self-stretch flex items-stretch gap-[6px] px-6 py-2 {left ? 'flex-row' : 'flex-row-reverse'}"
-  style="background-color: #000000ee; clip-path: {left
-    ? 'polygon(0 0, 100% 0, calc(100% - 30px) 100%, 0 100%)'
-    : 'polygon(0 0, 100% 0, 100% 100%, 30px 100%)'};"
->
+<div class="relative overflow-hidden self-stretch flex items-stretch gap-[6px] px-8 py-2 {left ? 'flex-row' : 'flex-row-reverse'}">
+  <!-- background: same skew as the stripes, only the outer edge is slanted -->
+  <div
+    class="absolute inset-y-0 bg-[#000000ee] {left
+      ? '-left-10 right-0 origin-top-right -skew-x-[24deg]'
+      : '-right-10 left-0 origin-top-left skew-x-[24deg]'}"
+  ></div>
+
   {#each Array(max) as _, i}
     <div
-      class="w-[12px] transition-colors duration-300 {left ? '-skew-x-[24deg]' : 'skew-x-[24deg]'}"
+      class="relative w-[12px] transition-colors duration-300 {left ? '-skew-x-[24deg]' : 'skew-x-[24deg]'}"
       style="background-color: {i < wins ? color : '#242930'}"
     ></div>
   {/each}
