@@ -79,7 +79,7 @@ getPredData()
       {team.name}
     </span>
     <div class="flex items-center text-white/90 text-[14px] leading-none font-arial">
-      <span>Pos: <b class="text-white">{team.pos}</b></span>
+      <span>Rank: <b class="text-white">{team.pos}</b></span>
       <div class="w-[16px]"></div>
       <span>Rating: <b class="text-white">{team.rating}</b></span>
       <span><b class={team.mapDiff > 0 ? "text-green-400": team.mapDiff < 0 ?"text-red-400" : "text-white"}>{team.mapDiff >= 0 ? '+' : ''}{team.mapDiff.toFixed(2)}</b></span>
