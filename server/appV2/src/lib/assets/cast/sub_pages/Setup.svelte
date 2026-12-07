@@ -108,6 +108,30 @@ async function reset() {
 				console.warn(err);
 			}
 }
+
+async function delete_last() {
+    	try{
+				const res = await fetch(`/api/played_maps/deletelast`, {
+            method: "POST",
+						headers: { "Content-Type": "application/json"},
+        });
+				const rec = await res.json();
+			} catch (err){
+				console.warn(err);
+			}
+}
+
+async function recalc() {
+  	try{
+				const res = await fetch(`/api/api/matchup?op=calc`, {
+            method: "PUT",
+						headers: { "Content-Type": "application/json"}
+        });
+				const rec = await res.json();
+			} catch (err){
+				console.warn(err);
+			}  
+}
   $effect(()=>{interview_local = $interview});
 	$effect(()=>{ casters_local = $casters;});
 	$effect(()=>{setTeam("first_team",first_team)});
@@ -211,6 +235,12 @@ async function reset() {
     <SetupCard title="Functions">
       <button class="w-[220px] h-[44px] text-zinc-300 rounded-lg bg-red-700" onclick={()=>reset()}>
         RESET PLAYED MAPS
+      </button>
+      <button class="w-[220px] h-[44px] text-zinc-300 rounded-lg bg-red-700" onclick={()=>delete_last()}>
+        DELETE LAST MAP
+      </button>
+      <button class="w-[220px] h-[44px] text-zinc-300 rounded-lg bg-freen-700" onclick={()=>recalc()}>
+        RECALC
       </button>
     </SetupCard>
 

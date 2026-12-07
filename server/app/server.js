@@ -576,6 +576,25 @@ app.post("/api/matchup", [], async (req, res) => {
 });
 
 
+// MATCHUP API START
+
+app.post("/played_maps/deletelast",[],async(req,res)=>{
+  try{
+    let content = JSON.parse(await fs.readFile(playedmaps, "utf8"));
+    let keys = Object.keys(content).map(Number);
+    let highest = Math.max(...keys);
+    if(highest === 1 || highest == null || highest == undefined) 
+      return res.status(500).json({ error: "Could not delete Last" });
+    delete content[highest];
+    await fs.writeFile(playedmaps, JSON.stringify(content, null, 2), "utf8");
+    res.status(200).json({ status: "ok"});
+  }catch (err) {
+    res.status(500).json({ error: "Could not delete Last" });
+  }
+})
+
+
+// MATCHUP API END
 
 
 

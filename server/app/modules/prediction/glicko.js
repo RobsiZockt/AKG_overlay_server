@@ -11,7 +11,7 @@ class Glicko2 {
     this.defaultRD = 350;
     this.defaultSigma = 0.06;
     this.maxStepPerRD = 0.3; //bock overshooting
-    this.favDamp = { winCut: 0.6, lossBoost: 0.8 };
+    this.favDamp = { winCut: 0.6, lossBoost: 1 };
 
     this.trace = {};
 
@@ -31,7 +31,7 @@ class Glicko2 {
     // -----------------------------
     this.leagueConfig = {
       stageCount: 4,
-      stageGaps: [300, 140, 40]
+      stageGaps: [370, 190, 80]
     };
 
     // ----------------------------------------------------
@@ -270,88 +270,6 @@ class Glicko2 {
   // UPDATE ONE RATING
   // ========================================================
 
-  // updateRating(rating, rd, sigma, opponents, selfAdjustment=0) {
-  //   const mu = this.ratingToMu(rating);
-  //   const phi = this.rdToPhi(rd);
-
-  //   // ----------------------------------------------------
-  //   // Step 1:
-  //   // Increase uncertainty before rating period.
-  //   // ----------------------------------------------------
-
-  //   const phiStar = Math.sqrt(Math.pow(phi, 2) + Math.pow(sigma, 2));
-
-  //   // ----------------------------------------------------
-  //   // Step 2:
-  //   // Calculate variance.
-  //   // ----------------------------------------------------
-
-  //   let varianceInverse = 0;
-
-  //   for (const opponent of opponents) {
-  //     const selfMu = this.ratingToMu(selfAdjustment);
-  //     const opponentMu = this.ratingToMu(opponent.rating)+this.ratingToMu(opponent.ratingAdjustment || 0);
-  //     const opponentPhi = this.rdToPhi(opponent.rd);
-  //     const gValue = this.g(opponentPhi);
-  //     const expected = this.expectedScore(selfMu, opponentMu, opponentPhi);
-  //     varianceInverse += Math.pow(gValue, 2) * expected * (1 - expected);
-  //   }
-
-  //   // No useful information.
-  //   if (varianceInverse <= 0) {
-  //     return {
-  //       rating,
-  //       rd: this.phiToRD(phiStar),
-  //       sigma,
-  //     };
-  //   }
-
-  //   const variance = 1 / varianceInverse;
-
-  //   // ----------------------------------------------------
-  //   // Step 3:
-  //   // Calculate delta.
-  //   // ----------------------------------------------------
-
-  //   let deltaSum = 0;
-
-  //   for (const opponent of opponents) {
-  //     const opponentMu = this.ratingToMu(opponent.rating);
-  //     const opponentPhi = this.rdToPhi(opponent.rd);
-  //     const gValue = this.g(opponentPhi);
-  //     const expected = this.expectedScore(mu, opponentMu, opponentPhi);
-  //     deltaSum += gValue * (opponent.score - expected);
-  //   }
-
-  //   const delta = variance * deltaSum;
-
-  //   // ----------------------------------------------------
-  //   // Step 4:
-  //   // New volatility.
-  //   // ----------------------------------------------------
-
-  //   const newSigma = this.calculateNewSigma(phi, sigma, delta, variance);
-
-  //   // ----------------------------------------------------
-  //   // Step 5:
-  //   // New RD.
-  //   // ----------------------------------------------------
-
-  //   const newPhi = 1 / Math.sqrt(1 / Math.pow(phiStar, 2) + 1 / variance);
-
-  //   // ----------------------------------------------------
-  //   // Step 6:
-  //   // New rating.
-  //   // ----------------------------------------------------
-
-  //   const newMu = mu + Math.pow(newPhi, 2) * deltaSum;
-
-  //   return {
-  //     rating: this.muToRating(newMu),
-  //     rd: this.phiToRD(newPhi),
-  //     sigma: newSigma,
-  //   };
-  // }
 updateRating(rating, rd, sigma, opponents, selfAdjustment = 0) {
   const mu = this.ratingToMu(rating);
   const phi = this.rdToPhi(rd);
@@ -397,7 +315,10 @@ updateRating(rating, rd, sigma, opponents, selfAdjustment = 0) {
   const rawRating = this.muToRating(newMu);
   const rawStep   = rawRating - rating;
   const maxStep   = this.maxStepPerRD * rd;
-  const step      = Math.max(-maxStep, Math.min(maxStep, rawStep));
+  const favLoss = opps.length === 1 && opps[0].expected > 0.5 && opps[0].score < 0.5;
+  const step = favLoss
+  ? rawStep                                   // let dampFavorite scale the real loss
+  : Math.max(-maxStep, Math.min(maxStep, rawStep));
 
   // if part of the step was cut, only part of the information was absorbed
   const absorbed  = Math.abs(rawStep) < 1e-9 ? 1 : Math.abs(step / rawStep);
@@ -685,7 +606,11 @@ updateRating(rating, rd, sigma, opponents, selfAdjustment = 0) {
   }
 
   updateTeamRating(teamId, rating) {
-    this.teamCache.set(teamId, rating);
+      const prev = this.teamCache.get(teamId) ?? {};
+  const defined = Object.fromEntries(
+    Object.entries(rating).filter(([, v]) => v !== undefined)
+  );
+  this.teamCache.set(teamId, { ...prev, ...defined });
   }
 
   // ========================================================

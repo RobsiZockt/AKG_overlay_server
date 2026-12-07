@@ -47,29 +47,26 @@ async function mapTeamtoStage(stages){
     }
     const g_result = await g_response.json();
 
-    const toor_stage = g_result.items[0].id;
 
 
     // GET TEAMS IN TOOR STAGE
     //ranking url
-    const r_url = new URL(
-      "https://play.toornament.com/api/ranking-items/"
-    );
-    r_url.searchParams.set("group_ids",String(toor_stage));
+    for (const group of g_result.items) {
+      const r_url = new URL("https://play.toornament.com/api/ranking-items/");
+      r_url.searchParams.set("group_ids", String(group.id));
 
-    const r_response = await fetch(r_url.toString(), {
-      method: 'GET',
-      headers:{
-        'Content-Type': 'application/json',
+      const r_response = await fetch(r_url.toString(), {
+        method: "GET",
+        headers: { "Content-Type": "application/json" },
+      });
+      if (!r_response.ok) {
+        throw new Error(`HTTP error! status: ${r_response.status}`);
       }
-    });
-    if(!r_response.ok){
-      throw new Error(`HTTP error! status: ${r_response.status}`)
-    }
-    const r_result = await r_response.json();
-    
-    for(const t of r_result.items){
-      stageLookup[t.participant.id] = stage;
+      const r_result = await r_response.json();
+
+      for (const t of r_result.items) {
+        stageLookup[t.participant.id] = stage;
+      }
     }  
   }
 
