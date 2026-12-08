@@ -1482,6 +1482,10 @@ app.post('/login',loginLimiter, async(req,res)=>{
   res.json({token});
 })
 
+app.get('/me/admin',reqAuth,reqRole("admin"),async(req,res)=>{
+ res.status(200).json({status: "ok"});
+})
+
 // END AUTH API
 
 
