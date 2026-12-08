@@ -14,6 +14,7 @@ import ListComponent from "$lib/assets/rating_overview/ListComponent.svelte";
   import OWNav from "$lib/assets/ow/OW-Nav.svelte";
   import OWFooter from "$lib/assets/ow/OW-Footer.svelte";
   import Notification from "$lib/assets/Pred/Notification.svelte";
+  import NotificationBar from "$lib/assets/ow/NotificationBar.svelte";
 
 
 let data = $state();
@@ -142,10 +143,7 @@ function formatObjects(objects) {
         </span>
       {/if}
       </div>
-      <Notification type="warning" color="red" text="Moving to new Server, expected downtime 29.11.26 22:30-00:00 CET, move will wait for TULOW"/>
-      {#if leastGames < 10}
-        <Notification type="critical warning" color="red" text="Host Server is experiencing Problems, Server might be unavailable or slow "/>
-      {/if}
+        <NotificationBar/>
     </div>
 
     <!-- List: takes the remaining height, scrolls internally -->
