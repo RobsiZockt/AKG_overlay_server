@@ -1292,7 +1292,7 @@ app.get("/pred/predict_current",[],async(req,res)=>{
     let t1_score = matchupCache.blue_score;
     let t2_score = matchupCache.red_score;
     let picked_by = Object.values(playedMapsCache).at(-1).picked_by;
-    if(matchupCache.switched ===1)
+    if(matchupCache.switched === 1)
       {
         [t1_id,t2_id] = [t2_id,t1_id];
         [t1_score,t2_score]=[t2_score,t1_score];
@@ -1302,7 +1302,7 @@ app.get("/pred/predict_current",[],async(req,res)=>{
           picked_by =1;
         }
       }
-    const map = Object.values(playedMapsCache).at(-1).name.toLowerCase();
+    const map = Object.values(playedMapsCache).at(-1).name.toLowerCase().replace(" ","_").replace(":","").replace("'","_");
     if(map==""||map==undefined){
       res.status(500).json({error:"No Map selected"});
       return;
