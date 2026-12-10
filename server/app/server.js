@@ -1582,11 +1582,30 @@ app.post("/rs/banrules/:action",async(req,res)=>{
 
 // START BETTER TOORNAMENT
 
+function toApiResponse(array, params = new URLSearchParams()) {
+  const offset = Math.max(0, Number(params.get("offset")) || 0);
+
+  const limit = params.has("limit")
+    ? Math.max(0, Number(params.get("limit")) || 0)
+    : array.length;
+
+  const items = array.slice(offset, offset + limit);
+
+  return {
+    items,
+    range: {
+      offset,
+      length: items.length,
+      total: array.length
+    }
+  };
+}
+
 app.get("/groups/:toornament_id",async(req,res)=>{
   const tId = req.params.toornament_id;
   const file_loc = path.join(btm,tId,"groups.json");
   const data = await JSON.parse(await fs.readFile(file_loc,"utf-8"));
-  res.status(200).json(data);
+  res.status(200).json(toApiResponse(data));
 
 })
 
@@ -1601,7 +1620,7 @@ app.get("/rankings/:toornament_id/:groupid",async(req,res)=>{
       filtered.push(rank);
     }
   }
-  res.status(200).json(filtered);
+  res.status(200).json(toApiResponse(filtered));
 
 })
 
@@ -1616,16 +1635,10 @@ app.get("/matches/:toornament_id/:groupid",async(req,res)=>{
       filtered.push(match);
     }
   }
-  res.status(200).json(filtered);
+  res.status(200).json(toApiResponse(filtered));
 
 })
-app.get("/groups/:toornament_id",async(req,res)=>{
-  const tId = req.params.toornament_id;
-  const file_loc = path.join(btm,tId,"groups.json");
-  const data = await JSON.parse(await fs.readFile(file_loc,"utf-8"));
-  res.status(200).json(data);
 
-})
 // END BETTER TOORNAMENT
 
 app.listen(PORT, '0.0.0.0', () => console.log(`Server is listening on ${PORT}`));
