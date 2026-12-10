@@ -100,7 +100,7 @@ app.use(express.static(path.join(__dirname, "p")));
 app.set("trust proxy", 1); //trust nginx
 
 const corsOptions={
-  origin: ["https://overlay.robsizockt.de", "https://cast.robsizockt.de", "http://cast.localhost", "http://overlay.localhost"]
+  origin: ["https://overlay.robsizockt.de", "https://cast.robsizockt.de", "http://cast.localhost", "http://overlay.localhost", "https://play.toornament.com"]
 };
 
 // Keep track of all connected SSE clients
