@@ -30,6 +30,7 @@ const stream_conf = path.join(__dirname,"api","stream_config.json");
 const past_matchups = path.join(__dirname,"api","past_matchups");
 const interview = path.join(__dirname,"api","interview.json");
 const mappool = path.join(__dirname, "api", "mappool.json");
+const btm = path.join(__dirname,"api","manual_inserts");
 
 //Univeral paths
 const uv_matchup = path.join(__dirname,"api","universal","uv_matchup.json");
@@ -1576,6 +1577,56 @@ app.post("/rs/banrules/:action",async(req,res)=>{
 })
 
 // END RULESET / MAPPOOL API
+
+
+
+// START BETTER TOORNAMENT
+
+app.get("/groups/:toornament_id",async(req,res)=>{
+  const tId = req.params.toornament_id;
+  const file_loc = path.join(btm,tId,"groups.json");
+  const data = await JSON.parse(await fs.readFile(file_loc,"utf-8"));
+  res.status(200).json(data);
+
+})
+
+app.get("/rankings/:toornament_id/:groupid",async(req,res)=>{
+  const tId = req.params.toornament_id;
+  const gId = req.params.groupid;
+  const file_loc = path.join(btm,tId,"rankings.json");
+  const data = await JSON.parse(await fs.readFile(file_loc,"utf-8"));
+  let filtered = [];
+  for (var rank of data){
+    if(rank.ranking.group.id == gId){
+      filtered.push(rank);
+    }
+  }
+  res.status(200).json(filtered);
+
+})
+
+app.get("/matches/:toornament_id/:groupid",async(req,res)=>{
+  const tId = req.params.toornament_id;
+  const gId = req.params.groupid;
+  const file_loc = path.join(btm,tId,"matches.json");
+  const data = await JSON.parse(await fs.readFile(file_loc,"utf-8"));
+  let filtered = [];
+  for (var match of data){
+    if(match.group.id == gId){
+      filtered.push(match);
+    }
+  }
+  res.status(200).json(filtered);
+
+})
+app.get("/groups/:toornament_id",async(req,res)=>{
+  const tId = req.params.toornament_id;
+  const file_loc = path.join(btm,tId,"groups.json");
+  const data = await JSON.parse(await fs.readFile(file_loc,"utf-8"));
+  res.status(200).json(data);
+
+})
+// END BETTER TOORNAMENT
 
 app.listen(PORT, '0.0.0.0', () => console.log(`Server is listening on ${PORT}`));
 

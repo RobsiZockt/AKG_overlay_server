@@ -1,4 +1,6 @@
 const { Client } = require('pg');
+const fs = require("fs").promises;
+const path = require("path");
 
 // 1. CONFIGURATION
 let target_database = "";
@@ -6,6 +8,7 @@ let TOUNRAMENT_ID = "";
 const API_BASE_URL = 'https://play.toornament.com/api/matches'; // <-- Change to actual URL
 const TARGET_TABLE = 'entire_liga_flat';
 const ITEMS_PER_PAGE = 128; // The max items returned per request
+const LOCAL_DIR = path.join(__dirname,"./../../../api/manual_inserts/2562692125320538111");
 const EXCLUDED_PATHS=
 [
     "publicnotes",
@@ -40,6 +43,17 @@ const EXCLUDED_PATHS=
 
 
 ];
+
+async function loadManualMatches() {
+    const file = path.join(LOCAL_DIR, 'matches.json');
+    try {
+        const items = JSON.parse(await fs.readFile(file, 'utf8'));
+        return items.map(item => flattenJSON(item));
+    } catch (err) {
+        if (err.code === 'ENOENT') return []; // no manual file, nothing to add
+        throw err;
+    }
+}
 
 // 2. JSON Flattening (adapted with your specific exclusions and map logic)
 function flattenJSON(obj, prefix = '') {
@@ -140,6 +154,11 @@ async function fetchAllData() {
             offset+=128; // Move to next page for the next loop
         }
     }
+
+    const manualRecords = await loadManualMatches();
+    allRecords.push(...manualRecords);
+    console.log(`Added ${manualRecords.length} manual matches. Total: ${allRecords.length}`);
+
 
     return allRecords;
 }

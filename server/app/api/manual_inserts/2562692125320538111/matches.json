@@ -1,0 +1,4946 @@
+[
+  {
+    "id": "1000000000000000001",
+    "publicNotes": null,
+    "opponents": [
+      {
+        "participant": {
+          "id": "2590319602359265279",
+          "logo": {
+            "id": "2590415429764390896"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "LU",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2590415429764390896/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2590415429764390896/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2590415429764390896/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2590415429764390896/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2590415429764390896/logo_large"
+            }
+          },
+          "name": "LUnatics Ludwigshafen",
+          "team": null,
+          "lineup": []
+        },
+        "number": 1,
+        "position": 2,
+        "rank": null,
+        "result": "loss",
+        "forfeit": false,
+        "score": 2
+      },
+      {
+        "participant": {
+          "id": "2590340016575748095",
+          "logo": {
+            "id": "2598042595367002097"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "RUBG",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2598042595367002097/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2598042595367002097/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2598042595367002097/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2598042595367002097/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2598042595367002097/logo_large"
+            }
+          },
+          "name": "RUB Goats",
+          "team": null,
+          "lineup": []
+        },
+        "number": 2,
+        "position": 1,
+        "rank": null,
+        "result": "win",
+        "forfeit": false,
+        "score": 3
+      }
+    ],
+    "tournament": {
+      "id": "2562692125320538111",
+      "discipline": "overwatch2",
+      "name": "Uniliga OW Winter 2026/27",
+      "status": "running",
+      "participantType": "team",
+      "scheduledDateStart": "2026-10-21",
+      "scheduledDateEnd": "2027-02-28",
+      "public": false,
+      "logo": {
+        "id": "2562692125328926718"
+      },
+      "settings": {
+        "paymentGateway": null,
+        "discipline": {
+          "map": {
+            "aatlis": {
+              "label": "Aatlis"
+            },
+            "antarctic_peninsula": {
+              "label": "Antarctic Peninsula"
+            },
+            "blizzard_world": {
+              "label": "Blizzard World"
+            },
+            "busan": {
+              "label": "Busan"
+            },
+            "circuit_royal": {
+              "label": "Circuit Royal"
+            },
+            "colosseo": {
+              "label": "Colosseo"
+            },
+            "dorado": {
+              "label": "Dorado"
+            },
+            "eichenwalde": {
+              "label": "Eichenwalde"
+            },
+            "esperanca": {
+              "label": "Esperança"
+            },
+            "hanaoka": {
+              "label": "Hanaoka"
+            },
+            "havana": {
+              "label": "Havana"
+            },
+            "hollywood": {
+              "label": "Hollywood"
+            },
+            "ilios": {
+              "label": "Ilios"
+            },
+            "junkertown": {
+              "label": "Junkertown"
+            },
+            "king_s_row": {
+              "label": "King's Row"
+            },
+            "lijiang_tower": {
+              "label": "Lijiang Tower"
+            },
+            "midtown": {
+              "label": "Midtown"
+            },
+            "neon_junction": {
+              "label": "Neon Junction"
+            },
+            "nepal": {
+              "label": "Nepal"
+            },
+            "new_junk_city": {
+              "label": "New Junk City"
+            },
+            "new_queen_street": {
+              "label": "New Queen Street"
+            },
+            "numbani": {
+              "label": "Numbani"
+            },
+            "oasis": {
+              "label": "Oasis"
+            },
+            "paraiso": {
+              "label": "Paraíso"
+            },
+            "rialto": {
+              "label": "Rialto"
+            },
+            "route_66": {
+              "label": "Route 66"
+            },
+            "runasapi": {
+              "label": "Runasapi"
+            },
+            "samoa": {
+              "label": "Samoa"
+            },
+            "shambali_monastery": {
+              "label": "Shambali Monastery"
+            },
+            "suravasa": {
+              "label": "Suravasa"
+            },
+            "throne_of_anubis": {
+              "label": "Throne of Anubis"
+            },
+            "watchpoint_gibraltar": {
+              "label": "Watchpoint: Gibraltar"
+            },
+            "watchpoint_grimsvoetn": {
+              "label": "Watchpoint: Grimsvötn"
+            }
+          }
+        }
+      }
+    },
+    "stage": {
+      "id": "1100000000000000000",
+      "tournament": {
+        "id": "2562692125320538111"
+      },
+      "number": 99,
+      "name": "Seeding Week[Manual Inserted]",
+      "type": "oneshot",
+      "status": "completed",
+      "closed": true,
+      "settings": {
+        "size": 30,
+        "arrival": "sequential",
+        "departure": "mirror",
+        "nb_groups": 2,
+        "calculators": [
+          {
+            "name": "match_result_points",
+            "options": {
+              "win": 100,
+              "draw": 0,
+              "loss": 0
+            }
+          },
+          {
+            "name": "match_result_forfeit_penalties",
+            "options": {
+              "forfeit": 0
+            }
+          },
+          {
+            "name": "match_set_result_points",
+            "options": {
+              "win": 1,
+              "draw": 0,
+              "loss": -1
+            }
+          }
+        ],
+        "tiebreakers": [
+          {
+            "name": "match_score_difference_overall",
+            "options": {}
+          },
+          {
+            "name": "points_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "match_score_difference_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "manual",
+            "options": {}
+          }
+        ],
+        "group_naming": "number",
+        "round_naming": "number",
+        "pairing_method": "p_balanced"
+      }
+    },
+    "group": {
+      "id": "1010000000000000001",
+      "number": 1,
+      "name": "2. Liga",
+      "status": "completed",
+      "closed": false,
+      "settings": {
+        "size": 8,
+        "pairing_values": [
+          [
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              7
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              6
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              5
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        ]
+      }
+    },
+    "round": {
+      "id": "1100000000000000101",
+      "number": 1,
+      "name": "Round 1",
+      "status": "completed",
+      "closed": true
+    },
+    "number": 1,
+    "type": "duel",
+    "scoreType": "points",
+    "status": "completed",
+    "scheduledDatetime": null,
+    "playedAt": "2026-12-10T08:55:00+00:00",
+    "reportStatus": null,
+    "reportClosed": true,
+    "settings": {
+      "format": {
+        "type": "best_of",
+        "options": {
+          "interrupt": false,
+          "calculation": "none",
+          "nb_match_sets": 7
+        }
+      },
+      "report": {
+        "proof": {
+          "accepts": [
+            "image"
+          ]
+        },
+        "enabled": false
+      },
+      "size": 0
+    }
+  },
+  {
+    "id": "1000000000000000002",
+    "publicNotes": null,
+    "opponents": [
+      {
+        "participant": {
+          "id": "2590306783029176319",
+          "logo": {
+            "id": "2594473540990982128"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "DGA",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2594473540990982128/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2594473540990982128/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2594473540990982128/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2594473540990982128/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2594473540990982128/logo_large"
+            }
+          },
+          "name": "DG Athena",
+          "team": null,
+          "lineup": []
+        },
+        "number": 1,
+        "position": 1,
+        "rank": null,
+        "result": "win",
+        "forfeit": false,
+        "score": 3
+      },
+      {
+        "participant": {
+          "id": "2585138453276159999",
+          "logo": {
+            "id": "2592085834417821679"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "DAP",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2592085834417821679/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2592085834417821679/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2592085834417821679/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2592085834417821679/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2592085834417821679/logo_large"
+            }
+          },
+          "name": "DA Purrgatory",
+          "team": null,
+          "lineup": []
+        },
+        "number": 2,
+        "position": 2,
+        "rank": null,
+        "result": "loss",
+        "forfeit": false,
+        "score": 2
+      }
+    ],
+    "tournament": {
+      "id": "2562692125320538111",
+      "discipline": "overwatch2",
+      "name": "Uniliga OW Winter 2026/27",
+      "status": "running",
+      "participantType": "team",
+      "scheduledDateStart": "2026-10-21",
+      "scheduledDateEnd": "2027-02-28",
+      "public": false,
+      "logo": {
+        "id": "2562692125328926718"
+      },
+      "settings": {
+        "paymentGateway": null,
+        "discipline": {
+          "map": {
+            "aatlis": {
+              "label": "Aatlis"
+            },
+            "antarctic_peninsula": {
+              "label": "Antarctic Peninsula"
+            },
+            "blizzard_world": {
+              "label": "Blizzard World"
+            },
+            "busan": {
+              "label": "Busan"
+            },
+            "circuit_royal": {
+              "label": "Circuit Royal"
+            },
+            "colosseo": {
+              "label": "Colosseo"
+            },
+            "dorado": {
+              "label": "Dorado"
+            },
+            "eichenwalde": {
+              "label": "Eichenwalde"
+            },
+            "esperanca": {
+              "label": "Esperança"
+            },
+            "hanaoka": {
+              "label": "Hanaoka"
+            },
+            "havana": {
+              "label": "Havana"
+            },
+            "hollywood": {
+              "label": "Hollywood"
+            },
+            "ilios": {
+              "label": "Ilios"
+            },
+            "junkertown": {
+              "label": "Junkertown"
+            },
+            "king_s_row": {
+              "label": "King's Row"
+            },
+            "lijiang_tower": {
+              "label": "Lijiang Tower"
+            },
+            "midtown": {
+              "label": "Midtown"
+            },
+            "neon_junction": {
+              "label": "Neon Junction"
+            },
+            "nepal": {
+              "label": "Nepal"
+            },
+            "new_junk_city": {
+              "label": "New Junk City"
+            },
+            "new_queen_street": {
+              "label": "New Queen Street"
+            },
+            "numbani": {
+              "label": "Numbani"
+            },
+            "oasis": {
+              "label": "Oasis"
+            },
+            "paraiso": {
+              "label": "Paraíso"
+            },
+            "rialto": {
+              "label": "Rialto"
+            },
+            "route_66": {
+              "label": "Route 66"
+            },
+            "runasapi": {
+              "label": "Runasapi"
+            },
+            "samoa": {
+              "label": "Samoa"
+            },
+            "shambali_monastery": {
+              "label": "Shambali Monastery"
+            },
+            "suravasa": {
+              "label": "Suravasa"
+            },
+            "throne_of_anubis": {
+              "label": "Throne of Anubis"
+            },
+            "watchpoint_gibraltar": {
+              "label": "Watchpoint: Gibraltar"
+            },
+            "watchpoint_grimsvoetn": {
+              "label": "Watchpoint: Grimsvötn"
+            }
+          }
+        }
+      }
+    },
+    "stage": {
+      "id": "1100000000000000000",
+      "tournament": {
+        "id": "2562692125320538111"
+      },
+      "number": 99,
+      "name": "Seeding Week[Manual Inserted]",
+      "type": "oneshot",
+      "status": "completed",
+      "closed": true,
+      "settings": {
+        "size": 30,
+        "arrival": "sequential",
+        "departure": "mirror",
+        "nb_groups": 2,
+        "calculators": [
+          {
+            "name": "match_result_points",
+            "options": {
+              "win": 100,
+              "draw": 0,
+              "loss": 0
+            }
+          },
+          {
+            "name": "match_result_forfeit_penalties",
+            "options": {
+              "forfeit": 0
+            }
+          },
+          {
+            "name": "match_set_result_points",
+            "options": {
+              "win": 1,
+              "draw": 0,
+              "loss": -1
+            }
+          }
+        ],
+        "tiebreakers": [
+          {
+            "name": "match_score_difference_overall",
+            "options": {}
+          },
+          {
+            "name": "points_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "match_score_difference_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "manual",
+            "options": {}
+          }
+        ],
+        "group_naming": "number",
+        "round_naming": "number",
+        "pairing_method": "p_balanced"
+      }
+    },
+    "group": {
+      "id": "1010000000000000001",
+      "number": 1,
+      "name": "2. Liga",
+      "status": "completed",
+      "closed": false,
+      "settings": {
+        "size": 8,
+        "pairing_values": [
+          [
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              7
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              6
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              5
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        ]
+      }
+    },
+    "round": {
+      "id": "1100000000000000101",
+      "number": 1,
+      "name": "Round 1",
+      "status": "completed",
+      "closed": true
+    },
+    "number": 2,
+    "type": "duel",
+    "scoreType": "points",
+    "status": "completed",
+    "scheduledDatetime": null,
+    "playedAt": "2026-12-10T08:55:00+00:00",
+    "reportStatus": null,
+    "reportClosed": true,
+    "settings": {
+      "format": {
+        "type": "best_of",
+        "options": {
+          "interrupt": false,
+          "calculation": "none",
+          "nb_match_sets": 7
+        }
+      },
+      "report": {
+        "proof": {
+          "accepts": [
+            "image"
+          ]
+        },
+        "enabled": false
+      },
+      "size": 0
+    }
+  },
+  {
+    "id": "1000000000000000003",
+    "publicNotes": null,
+    "opponents": [
+      {
+        "participant": {
+          "id": "2590958711318716415",
+          "logo": {
+            "id": "2605299058783404016"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "KITSCH",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2605299058783404016/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2605299058783404016/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2605299058783404016/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2605299058783404016/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2605299058783404016/logo_large"
+            }
+          },
+          "name": "KIT SC Holy Inting Gamblers",
+          "team": null,
+          "lineup": []
+        },
+        "number": 1,
+        "position": 2,
+        "rank": null,
+        "result": "loss",
+        "forfeit": false,
+        "score": 1
+      },
+      {
+        "participant": {
+          "id": "2585145856863547391",
+          "logo": {
+            "id": "2587805412202659824"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "LESCC",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2587805412202659824/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2587805412202659824/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2587805412202659824/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2587805412202659824/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2587805412202659824/logo_large"
+            }
+          },
+          "name": "LES Connewitz Crusaders",
+          "team": null,
+          "lineup": []
+        },
+        "number": 2,
+        "position": 1,
+        "rank": null,
+        "result": "win",
+        "forfeit": false,
+        "score": 3
+      }
+    ],
+    "tournament": {
+      "id": "2562692125320538111",
+      "discipline": "overwatch2",
+      "name": "Uniliga OW Winter 2026/27",
+      "status": "running",
+      "participantType": "team",
+      "scheduledDateStart": "2026-10-21",
+      "scheduledDateEnd": "2027-02-28",
+      "public": false,
+      "logo": {
+        "id": "2562692125328926718"
+      },
+      "settings": {
+        "paymentGateway": null,
+        "discipline": {
+          "map": {
+            "aatlis": {
+              "label": "Aatlis"
+            },
+            "antarctic_peninsula": {
+              "label": "Antarctic Peninsula"
+            },
+            "blizzard_world": {
+              "label": "Blizzard World"
+            },
+            "busan": {
+              "label": "Busan"
+            },
+            "circuit_royal": {
+              "label": "Circuit Royal"
+            },
+            "colosseo": {
+              "label": "Colosseo"
+            },
+            "dorado": {
+              "label": "Dorado"
+            },
+            "eichenwalde": {
+              "label": "Eichenwalde"
+            },
+            "esperanca": {
+              "label": "Esperança"
+            },
+            "hanaoka": {
+              "label": "Hanaoka"
+            },
+            "havana": {
+              "label": "Havana"
+            },
+            "hollywood": {
+              "label": "Hollywood"
+            },
+            "ilios": {
+              "label": "Ilios"
+            },
+            "junkertown": {
+              "label": "Junkertown"
+            },
+            "king_s_row": {
+              "label": "King's Row"
+            },
+            "lijiang_tower": {
+              "label": "Lijiang Tower"
+            },
+            "midtown": {
+              "label": "Midtown"
+            },
+            "neon_junction": {
+              "label": "Neon Junction"
+            },
+            "nepal": {
+              "label": "Nepal"
+            },
+            "new_junk_city": {
+              "label": "New Junk City"
+            },
+            "new_queen_street": {
+              "label": "New Queen Street"
+            },
+            "numbani": {
+              "label": "Numbani"
+            },
+            "oasis": {
+              "label": "Oasis"
+            },
+            "paraiso": {
+              "label": "Paraíso"
+            },
+            "rialto": {
+              "label": "Rialto"
+            },
+            "route_66": {
+              "label": "Route 66"
+            },
+            "runasapi": {
+              "label": "Runasapi"
+            },
+            "samoa": {
+              "label": "Samoa"
+            },
+            "shambali_monastery": {
+              "label": "Shambali Monastery"
+            },
+            "suravasa": {
+              "label": "Suravasa"
+            },
+            "throne_of_anubis": {
+              "label": "Throne of Anubis"
+            },
+            "watchpoint_gibraltar": {
+              "label": "Watchpoint: Gibraltar"
+            },
+            "watchpoint_grimsvoetn": {
+              "label": "Watchpoint: Grimsvötn"
+            }
+          }
+        }
+      }
+    },
+    "stage": {
+      "id": "1100000000000000000",
+      "tournament": {
+        "id": "2562692125320538111"
+      },
+      "number": 99,
+      "name": "Seeding Week[Manual Inserted]",
+      "type": "oneshot",
+      "status": "completed",
+      "closed": true,
+      "settings": {
+        "size": 30,
+        "arrival": "sequential",
+        "departure": "mirror",
+        "nb_groups": 2,
+        "calculators": [
+          {
+            "name": "match_result_points",
+            "options": {
+              "win": 100,
+              "draw": 0,
+              "loss": 0
+            }
+          },
+          {
+            "name": "match_result_forfeit_penalties",
+            "options": {
+              "forfeit": 0
+            }
+          },
+          {
+            "name": "match_set_result_points",
+            "options": {
+              "win": 1,
+              "draw": 0,
+              "loss": -1
+            }
+          }
+        ],
+        "tiebreakers": [
+          {
+            "name": "match_score_difference_overall",
+            "options": {}
+          },
+          {
+            "name": "points_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "match_score_difference_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "manual",
+            "options": {}
+          }
+        ],
+        "group_naming": "number",
+        "round_naming": "number",
+        "pairing_method": "p_balanced"
+      }
+    },
+    "group": {
+      "id": "1010000000000000001",
+      "number": 1,
+      "name": "2. Liga",
+      "status": "completed",
+      "closed": false,
+      "settings": {
+        "size": 8,
+        "pairing_values": [
+          [
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              7
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              6
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              5
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        ]
+      }
+    },
+    "round": {
+      "id": "1100000000000000101",
+      "number": 1,
+      "name": "Round 1",
+      "status": "completed",
+      "closed": true
+    },
+    "number": 3,
+    "type": "duel",
+    "scoreType": "points",
+    "status": "completed",
+    "scheduledDatetime": null,
+    "playedAt": "2026-12-10T08:55:00+00:00",
+    "reportStatus": null,
+    "reportClosed": true,
+    "settings": {
+      "format": {
+        "type": "best_of",
+        "options": {
+          "interrupt": false,
+          "calculation": "none",
+          "nb_match_sets": 7
+        }
+      },
+      "report": {
+        "proof": {
+          "accepts": [
+            "image"
+          ]
+        },
+        "enabled": false
+      },
+      "size": 0
+    }
+  },
+  {
+    "id": "1000000000000000004",
+    "publicNotes": null,
+    "opponents": [
+      {
+        "participant": {
+          "id": "2590392939621117951",
+          "logo": {
+            "id": "2592093148319346671"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "RUBGNÖ",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2592093148319346671/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2592093148319346671/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2592093148319346671/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2592093148319346671/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2592093148319346671/logo_large"
+            }
+          },
+          "name": "RUB Goats Nö LG",
+          "team": null,
+          "lineup": []
+        },
+        "number": 1,
+        "position": 1,
+        "rank": null,
+        "result": "win",
+        "forfeit": false,
+        "score": 3
+      },
+      {
+        "participant": {
+          "id": "2590301407059513343",
+          "logo": {
+            "id": "2592092605219801073"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "HsGLF",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2592092605219801073/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2592092605219801073/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2592092605219801073/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2592092605219801073/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2592092605219801073/logo_large"
+            }
+          },
+          "name": "HsGL Fennecs",
+          "team": null,
+          "lineup": []
+        },
+        "number": 2,
+        "position": 2,
+        "rank": null,
+        "result": "loss",
+        "forfeit": false,
+        "score": 1
+      }
+    ],
+    "tournament": {
+      "id": "2562692125320538111",
+      "discipline": "overwatch2",
+      "name": "Uniliga OW Winter 2026/27",
+      "status": "running",
+      "participantType": "team",
+      "scheduledDateStart": "2026-10-21",
+      "scheduledDateEnd": "2027-02-28",
+      "public": false,
+      "logo": {
+        "id": "2562692125328926718"
+      },
+      "settings": {
+        "paymentGateway": null,
+        "discipline": {
+          "map": {
+            "aatlis": {
+              "label": "Aatlis"
+            },
+            "antarctic_peninsula": {
+              "label": "Antarctic Peninsula"
+            },
+            "blizzard_world": {
+              "label": "Blizzard World"
+            },
+            "busan": {
+              "label": "Busan"
+            },
+            "circuit_royal": {
+              "label": "Circuit Royal"
+            },
+            "colosseo": {
+              "label": "Colosseo"
+            },
+            "dorado": {
+              "label": "Dorado"
+            },
+            "eichenwalde": {
+              "label": "Eichenwalde"
+            },
+            "esperanca": {
+              "label": "Esperança"
+            },
+            "hanaoka": {
+              "label": "Hanaoka"
+            },
+            "havana": {
+              "label": "Havana"
+            },
+            "hollywood": {
+              "label": "Hollywood"
+            },
+            "ilios": {
+              "label": "Ilios"
+            },
+            "junkertown": {
+              "label": "Junkertown"
+            },
+            "king_s_row": {
+              "label": "King's Row"
+            },
+            "lijiang_tower": {
+              "label": "Lijiang Tower"
+            },
+            "midtown": {
+              "label": "Midtown"
+            },
+            "neon_junction": {
+              "label": "Neon Junction"
+            },
+            "nepal": {
+              "label": "Nepal"
+            },
+            "new_junk_city": {
+              "label": "New Junk City"
+            },
+            "new_queen_street": {
+              "label": "New Queen Street"
+            },
+            "numbani": {
+              "label": "Numbani"
+            },
+            "oasis": {
+              "label": "Oasis"
+            },
+            "paraiso": {
+              "label": "Paraíso"
+            },
+            "rialto": {
+              "label": "Rialto"
+            },
+            "route_66": {
+              "label": "Route 66"
+            },
+            "runasapi": {
+              "label": "Runasapi"
+            },
+            "samoa": {
+              "label": "Samoa"
+            },
+            "shambali_monastery": {
+              "label": "Shambali Monastery"
+            },
+            "suravasa": {
+              "label": "Suravasa"
+            },
+            "throne_of_anubis": {
+              "label": "Throne of Anubis"
+            },
+            "watchpoint_gibraltar": {
+              "label": "Watchpoint: Gibraltar"
+            },
+            "watchpoint_grimsvoetn": {
+              "label": "Watchpoint: Grimsvötn"
+            }
+          }
+        }
+      }
+    },
+    "stage": {
+      "id": "1100000000000000000",
+      "tournament": {
+        "id": "2562692125320538111"
+      },
+      "number": 99,
+      "name": "Seeding Week[Manual Inserted]",
+      "type": "oneshot",
+      "status": "completed",
+      "closed": true,
+      "settings": {
+        "size": 30,
+        "arrival": "sequential",
+        "departure": "mirror",
+        "nb_groups": 2,
+        "calculators": [
+          {
+            "name": "match_result_points",
+            "options": {
+              "win": 100,
+              "draw": 0,
+              "loss": 0
+            }
+          },
+          {
+            "name": "match_result_forfeit_penalties",
+            "options": {
+              "forfeit": 0
+            }
+          },
+          {
+            "name": "match_set_result_points",
+            "options": {
+              "win": 1,
+              "draw": 0,
+              "loss": -1
+            }
+          }
+        ],
+        "tiebreakers": [
+          {
+            "name": "match_score_difference_overall",
+            "options": {}
+          },
+          {
+            "name": "points_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "match_score_difference_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "manual",
+            "options": {}
+          }
+        ],
+        "group_naming": "number",
+        "round_naming": "number",
+        "pairing_method": "p_balanced"
+      }
+    },
+    "group": {
+      "id": "1010000000000000001",
+      "number": 1,
+      "name": "2. Liga",
+      "status": "completed",
+      "closed": false,
+      "settings": {
+        "size": 8,
+        "pairing_values": [
+          [
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              7
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              6
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              5
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        ]
+      }
+    },
+    "round": {
+      "id": "1100000000000000101",
+      "number": 1,
+      "name": "Round 1",
+      "status": "completed",
+      "closed": true
+    },
+    "number": 4,
+    "type": "duel",
+    "scoreType": "points",
+    "status": "completed",
+    "scheduledDatetime": null,
+    "playedAt": "2026-12-10T08:55:00+00:00",
+    "reportStatus": null,
+    "reportClosed": true,
+    "settings": {
+      "format": {
+        "type": "best_of",
+        "options": {
+          "interrupt": false,
+          "calculation": "none",
+          "nb_match_sets": 7
+        }
+      },
+      "report": {
+        "proof": {
+          "accepts": [
+            "image"
+          ]
+        },
+        "enabled": false
+      },
+      "size": 0
+    }
+  },
+  {
+    "id": "1000000000000000005",
+    "publicNotes": null,
+    "opponents": [
+      {
+        "participant": {
+          "id": "2586483836587278335",
+          "logo": {
+            "id": "2586484342439610353"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "MOGO",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2586484342439610353/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2586484342439610353/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2586484342439610353/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2586484342439610353/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2586484342439610353/logo_large"
+            }
+          },
+          "name": "Mogontiacum",
+          "team": null,
+          "lineup": []
+        },
+        "number": 1,
+        "position": 2,
+        "rank": null,
+        "result": "loss",
+        "forfeit": false,
+        "score": 0
+      },
+      {
+        "participant": {
+          "id": "2590342235314575359",
+          "logo": {
+            "id": "2595208096518971376"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "KITWL",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2595208096518971376/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2595208096518971376/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2595208096518971376/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2595208096518971376/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2595208096518971376/logo_large"
+            }
+          },
+          "name": "KIT SC White Lotus",
+          "team": null,
+          "lineup": []
+        },
+        "number": 2,
+        "position": 1,
+        "rank": null,
+        "result": "win",
+        "forfeit": false,
+        "score": 3
+      }
+    ],
+    "tournament": {
+      "id": "2562692125320538111",
+      "discipline": "overwatch2",
+      "name": "Uniliga OW Winter 2026/27",
+      "status": "running",
+      "participantType": "team",
+      "scheduledDateStart": "2026-10-21",
+      "scheduledDateEnd": "2027-02-28",
+      "public": false,
+      "logo": {
+        "id": "2562692125328926718"
+      },
+      "settings": {
+        "paymentGateway": null,
+        "discipline": {
+          "map": {
+            "aatlis": {
+              "label": "Aatlis"
+            },
+            "antarctic_peninsula": {
+              "label": "Antarctic Peninsula"
+            },
+            "blizzard_world": {
+              "label": "Blizzard World"
+            },
+            "busan": {
+              "label": "Busan"
+            },
+            "circuit_royal": {
+              "label": "Circuit Royal"
+            },
+            "colosseo": {
+              "label": "Colosseo"
+            },
+            "dorado": {
+              "label": "Dorado"
+            },
+            "eichenwalde": {
+              "label": "Eichenwalde"
+            },
+            "esperanca": {
+              "label": "Esperança"
+            },
+            "hanaoka": {
+              "label": "Hanaoka"
+            },
+            "havana": {
+              "label": "Havana"
+            },
+            "hollywood": {
+              "label": "Hollywood"
+            },
+            "ilios": {
+              "label": "Ilios"
+            },
+            "junkertown": {
+              "label": "Junkertown"
+            },
+            "king_s_row": {
+              "label": "King's Row"
+            },
+            "lijiang_tower": {
+              "label": "Lijiang Tower"
+            },
+            "midtown": {
+              "label": "Midtown"
+            },
+            "neon_junction": {
+              "label": "Neon Junction"
+            },
+            "nepal": {
+              "label": "Nepal"
+            },
+            "new_junk_city": {
+              "label": "New Junk City"
+            },
+            "new_queen_street": {
+              "label": "New Queen Street"
+            },
+            "numbani": {
+              "label": "Numbani"
+            },
+            "oasis": {
+              "label": "Oasis"
+            },
+            "paraiso": {
+              "label": "Paraíso"
+            },
+            "rialto": {
+              "label": "Rialto"
+            },
+            "route_66": {
+              "label": "Route 66"
+            },
+            "runasapi": {
+              "label": "Runasapi"
+            },
+            "samoa": {
+              "label": "Samoa"
+            },
+            "shambali_monastery": {
+              "label": "Shambali Monastery"
+            },
+            "suravasa": {
+              "label": "Suravasa"
+            },
+            "throne_of_anubis": {
+              "label": "Throne of Anubis"
+            },
+            "watchpoint_gibraltar": {
+              "label": "Watchpoint: Gibraltar"
+            },
+            "watchpoint_grimsvoetn": {
+              "label": "Watchpoint: Grimsvötn"
+            }
+          }
+        }
+      }
+    },
+    "stage": {
+      "id": "1100000000000000000",
+      "tournament": {
+        "id": "2562692125320538111"
+      },
+      "number": 99,
+      "name": "Seeding Week[Manual Inserted]",
+      "type": "oneshot",
+      "status": "completed",
+      "closed": true,
+      "settings": {
+        "size": 30,
+        "arrival": "sequential",
+        "departure": "mirror",
+        "nb_groups": 2,
+        "calculators": [
+          {
+            "name": "match_result_points",
+            "options": {
+              "win": 100,
+              "draw": 0,
+              "loss": 0
+            }
+          },
+          {
+            "name": "match_result_forfeit_penalties",
+            "options": {
+              "forfeit": 0
+            }
+          },
+          {
+            "name": "match_set_result_points",
+            "options": {
+              "win": 1,
+              "draw": 0,
+              "loss": -1
+            }
+          }
+        ],
+        "tiebreakers": [
+          {
+            "name": "match_score_difference_overall",
+            "options": {}
+          },
+          {
+            "name": "points_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "match_score_difference_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "manual",
+            "options": {}
+          }
+        ],
+        "group_naming": "number",
+        "round_naming": "number",
+        "pairing_method": "p_balanced"
+      }
+    },
+    "group": {
+      "id": "1010000000000000001",
+      "number": 1,
+      "name": "2. Liga",
+      "status": "completed",
+      "closed": false,
+      "settings": {
+        "size": 8,
+        "pairing_values": [
+          [
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              7
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              6
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              5
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        ]
+      }
+    },
+    "round": {
+      "id": "1100000000000000101",
+      "number": 1,
+      "name": "Round 1",
+      "status": "completed",
+      "closed": true
+    },
+    "number": 5,
+    "type": "duel",
+    "scoreType": "points",
+    "status": "completed",
+    "scheduledDatetime": null,
+    "playedAt": "2026-12-10T08:55:00+00:00",
+    "reportStatus": null,
+    "reportClosed": true,
+    "settings": {
+      "format": {
+        "type": "best_of",
+        "options": {
+          "interrupt": false,
+          "calculation": "none",
+          "nb_match_sets": 7
+        }
+      },
+      "report": {
+        "proof": {
+          "accepts": [
+            "image"
+          ]
+        },
+        "enabled": false
+      },
+      "size": 0
+    }
+  },
+  {
+    "id": "1000000000000000006",
+    "publicNotes": null,
+    "opponents": [
+      {
+        "participant": {
+          "id": "2590379344771510271",
+          "logo": {
+            "id": "2610324495683543026"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "MH",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2610324495683543026/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2610324495683543026/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2610324495683543026/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2610324495683543026/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2610324495683543026/logo_large"
+            }
+          },
+          "name": "Mainhardt",
+          "team": null,
+          "lineup": []
+        },
+        "number": 1,
+        "position": 1,
+        "rank": null,
+        "result": "win",
+        "forfeit": false,
+        "score": 3
+      },
+      {
+        "participant": {
+          "id": "2590389729528520703",
+          "logo": {
+            "id": "2595936133340545008"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "BIAS",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2595936133340545008/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2595936133340545008/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2595936133340545008/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2595936133340545008/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2595936133340545008/logo_large"
+            }
+          },
+          "name": "Bielefeld Sapphire",
+          "team": null,
+          "lineup": []
+        },
+        "number": 2,
+        "position": 2,
+        "rank": null,
+        "result": "loss",
+        "forfeit": false,
+        "score": 2
+      }
+    ],
+    "tournament": {
+      "id": "2562692125320538111",
+      "discipline": "overwatch2",
+      "name": "Uniliga OW Winter 2026/27",
+      "status": "running",
+      "participantType": "team",
+      "scheduledDateStart": "2026-10-21",
+      "scheduledDateEnd": "2027-02-28",
+      "public": false,
+      "logo": {
+        "id": "2562692125328926718"
+      },
+      "settings": {
+        "paymentGateway": null,
+        "discipline": {
+          "map": {
+            "aatlis": {
+              "label": "Aatlis"
+            },
+            "antarctic_peninsula": {
+              "label": "Antarctic Peninsula"
+            },
+            "blizzard_world": {
+              "label": "Blizzard World"
+            },
+            "busan": {
+              "label": "Busan"
+            },
+            "circuit_royal": {
+              "label": "Circuit Royal"
+            },
+            "colosseo": {
+              "label": "Colosseo"
+            },
+            "dorado": {
+              "label": "Dorado"
+            },
+            "eichenwalde": {
+              "label": "Eichenwalde"
+            },
+            "esperanca": {
+              "label": "Esperança"
+            },
+            "hanaoka": {
+              "label": "Hanaoka"
+            },
+            "havana": {
+              "label": "Havana"
+            },
+            "hollywood": {
+              "label": "Hollywood"
+            },
+            "ilios": {
+              "label": "Ilios"
+            },
+            "junkertown": {
+              "label": "Junkertown"
+            },
+            "king_s_row": {
+              "label": "King's Row"
+            },
+            "lijiang_tower": {
+              "label": "Lijiang Tower"
+            },
+            "midtown": {
+              "label": "Midtown"
+            },
+            "neon_junction": {
+              "label": "Neon Junction"
+            },
+            "nepal": {
+              "label": "Nepal"
+            },
+            "new_junk_city": {
+              "label": "New Junk City"
+            },
+            "new_queen_street": {
+              "label": "New Queen Street"
+            },
+            "numbani": {
+              "label": "Numbani"
+            },
+            "oasis": {
+              "label": "Oasis"
+            },
+            "paraiso": {
+              "label": "Paraíso"
+            },
+            "rialto": {
+              "label": "Rialto"
+            },
+            "route_66": {
+              "label": "Route 66"
+            },
+            "runasapi": {
+              "label": "Runasapi"
+            },
+            "samoa": {
+              "label": "Samoa"
+            },
+            "shambali_monastery": {
+              "label": "Shambali Monastery"
+            },
+            "suravasa": {
+              "label": "Suravasa"
+            },
+            "throne_of_anubis": {
+              "label": "Throne of Anubis"
+            },
+            "watchpoint_gibraltar": {
+              "label": "Watchpoint: Gibraltar"
+            },
+            "watchpoint_grimsvoetn": {
+              "label": "Watchpoint: Grimsvötn"
+            }
+          }
+        }
+      }
+    },
+    "stage": {
+      "id": "1100000000000000000",
+      "tournament": {
+        "id": "2562692125320538111"
+      },
+      "number": 99,
+      "name": "Seeding Week[Manual Inserted]",
+      "type": "oneshot",
+      "status": "completed",
+      "closed": true,
+      "settings": {
+        "size": 30,
+        "arrival": "sequential",
+        "departure": "mirror",
+        "nb_groups": 2,
+        "calculators": [
+          {
+            "name": "match_result_points",
+            "options": {
+              "win": 100,
+              "draw": 0,
+              "loss": 0
+            }
+          },
+          {
+            "name": "match_result_forfeit_penalties",
+            "options": {
+              "forfeit": 0
+            }
+          },
+          {
+            "name": "match_set_result_points",
+            "options": {
+              "win": 1,
+              "draw": 0,
+              "loss": -1
+            }
+          }
+        ],
+        "tiebreakers": [
+          {
+            "name": "match_score_difference_overall",
+            "options": {}
+          },
+          {
+            "name": "points_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "match_score_difference_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "manual",
+            "options": {}
+          }
+        ],
+        "group_naming": "number",
+        "round_naming": "number",
+        "pairing_method": "p_balanced"
+      }
+    },
+    "group": {
+      "id": "1010000000000000001",
+      "number": 1,
+      "name": "2. Liga",
+      "status": "completed",
+      "closed": false,
+      "settings": {
+        "size": 8,
+        "pairing_values": [
+          [
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              7
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              6
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              5
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        ]
+      }
+    },
+    "round": {
+      "id": "1100000000000000101",
+      "number": 1,
+      "name": "Round 1",
+      "status": "completed",
+      "closed": true
+    },
+    "number": 6,
+    "type": "duel",
+    "scoreType": "points",
+    "status": "completed",
+    "scheduledDatetime": null,
+    "playedAt": "2026-12-10T08:55:00+00:00",
+    "reportStatus": null,
+    "reportClosed": true,
+    "settings": {
+      "format": {
+        "type": "best_of",
+        "options": {
+          "interrupt": false,
+          "calculation": "none",
+          "nb_match_sets": 7
+        }
+      },
+      "report": {
+        "proof": {
+          "accepts": [
+            "image"
+          ]
+        },
+        "enabled": false
+      },
+      "size": 0
+    }
+  },
+  {
+    "id": "1000000000000000007",
+    "publicNotes": null,
+    "opponents": [
+      {
+        "participant": {
+          "id": "2590349006074681343",
+          "logo": {
+            "id": "2594467704516315121"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "UKGF",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2594467704516315121/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2594467704516315121/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2594467704516315121/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2594467704516315121/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2594467704516315121/logo_large"
+            }
+          },
+          "name": "UKG Fehler",
+          "team": null,
+          "lineup": []
+        },
+        "number": 1,
+        "position": 2,
+        "rank": null,
+        "result": "loss",
+        "forfeit": false,
+        "score": 0
+      },
+      {
+        "participant": {
+          "id": "2590957478285658111",
+          "logo": {
+            "id": "2592093525113767921"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "HSMWM",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2592093525113767921/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2592093525113767921/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2592093525113767921/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2592093525113767921/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2592093525113767921/logo_large"
+            }
+          },
+          "name": "HSMW Esports Medics",
+          "team": null,
+          "lineup": []
+        },
+        "number": 2,
+        "position": 1,
+        "rank": null,
+        "result": "win",
+        "forfeit": false,
+        "score": 3
+      }
+    ],
+    "tournament": {
+      "id": "2562692125320538111",
+      "discipline": "overwatch2",
+      "name": "Uniliga OW Winter 2026/27",
+      "status": "running",
+      "participantType": "team",
+      "scheduledDateStart": "2026-10-21",
+      "scheduledDateEnd": "2027-02-28",
+      "public": false,
+      "logo": {
+        "id": "2562692125328926718"
+      },
+      "settings": {
+        "paymentGateway": null,
+        "discipline": {
+          "map": {
+            "aatlis": {
+              "label": "Aatlis"
+            },
+            "antarctic_peninsula": {
+              "label": "Antarctic Peninsula"
+            },
+            "blizzard_world": {
+              "label": "Blizzard World"
+            },
+            "busan": {
+              "label": "Busan"
+            },
+            "circuit_royal": {
+              "label": "Circuit Royal"
+            },
+            "colosseo": {
+              "label": "Colosseo"
+            },
+            "dorado": {
+              "label": "Dorado"
+            },
+            "eichenwalde": {
+              "label": "Eichenwalde"
+            },
+            "esperanca": {
+              "label": "Esperança"
+            },
+            "hanaoka": {
+              "label": "Hanaoka"
+            },
+            "havana": {
+              "label": "Havana"
+            },
+            "hollywood": {
+              "label": "Hollywood"
+            },
+            "ilios": {
+              "label": "Ilios"
+            },
+            "junkertown": {
+              "label": "Junkertown"
+            },
+            "king_s_row": {
+              "label": "King's Row"
+            },
+            "lijiang_tower": {
+              "label": "Lijiang Tower"
+            },
+            "midtown": {
+              "label": "Midtown"
+            },
+            "neon_junction": {
+              "label": "Neon Junction"
+            },
+            "nepal": {
+              "label": "Nepal"
+            },
+            "new_junk_city": {
+              "label": "New Junk City"
+            },
+            "new_queen_street": {
+              "label": "New Queen Street"
+            },
+            "numbani": {
+              "label": "Numbani"
+            },
+            "oasis": {
+              "label": "Oasis"
+            },
+            "paraiso": {
+              "label": "Paraíso"
+            },
+            "rialto": {
+              "label": "Rialto"
+            },
+            "route_66": {
+              "label": "Route 66"
+            },
+            "runasapi": {
+              "label": "Runasapi"
+            },
+            "samoa": {
+              "label": "Samoa"
+            },
+            "shambali_monastery": {
+              "label": "Shambali Monastery"
+            },
+            "suravasa": {
+              "label": "Suravasa"
+            },
+            "throne_of_anubis": {
+              "label": "Throne of Anubis"
+            },
+            "watchpoint_gibraltar": {
+              "label": "Watchpoint: Gibraltar"
+            },
+            "watchpoint_grimsvoetn": {
+              "label": "Watchpoint: Grimsvötn"
+            }
+          }
+        }
+      }
+    },
+    "stage": {
+      "id": "1100000000000000000",
+      "tournament": {
+        "id": "2562692125320538111"
+      },
+      "number": 99,
+      "name": "Seeding Week[Manual Inserted]",
+      "type": "oneshot",
+      "status": "completed",
+      "closed": true,
+      "settings": {
+        "size": 30,
+        "arrival": "sequential",
+        "departure": "mirror",
+        "nb_groups": 2,
+        "calculators": [
+          {
+            "name": "match_result_points",
+            "options": {
+              "win": 100,
+              "draw": 0,
+              "loss": 0
+            }
+          },
+          {
+            "name": "match_result_forfeit_penalties",
+            "options": {
+              "forfeit": 0
+            }
+          },
+          {
+            "name": "match_set_result_points",
+            "options": {
+              "win": 1,
+              "draw": 0,
+              "loss": -1
+            }
+          }
+        ],
+        "tiebreakers": [
+          {
+            "name": "match_score_difference_overall",
+            "options": {}
+          },
+          {
+            "name": "points_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "match_score_difference_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "manual",
+            "options": {}
+          }
+        ],
+        "group_naming": "number",
+        "round_naming": "number",
+        "pairing_method": "p_balanced"
+      }
+    },
+    "group": {
+      "id": "1010000000000000001",
+      "number": 1,
+      "name": "2. Liga",
+      "status": "completed",
+      "closed": false,
+      "settings": {
+        "size": 8,
+        "pairing_values": [
+          [
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              7
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              6
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              5
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        ]
+      }
+    },
+    "round": {
+      "id": "1100000000000000101",
+      "number": 1,
+      "name": "Round 1",
+      "status": "completed",
+      "closed": true
+    },
+    "number": 7,
+    "type": "duel",
+    "scoreType": "points",
+    "status": "completed",
+    "scheduledDatetime": null,
+    "playedAt": "2026-12-10T08:55:00+00:00",
+    "reportStatus": null,
+    "reportClosed": true,
+    "settings": {
+      "format": {
+        "type": "best_of",
+        "options": {
+          "interrupt": false,
+          "calculation": "none",
+          "nb_match_sets": 7
+        }
+      },
+      "report": {
+        "proof": {
+          "accepts": [
+            "image"
+          ]
+        },
+        "enabled": false
+      },
+      "size": 0
+    }
+  },
+  {
+    "id": "1000000000000000008",
+    "publicNotes": null,
+    "opponents": [
+      {
+        "participant": {
+          "id": "2590293821056663551",
+          "logo": {
+            "id": "2594473718359666671"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "DGC",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2594473718359666671/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2594473718359666671/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2594473718359666671/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2594473718359666671/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2594473718359666671/logo_large"
+            }
+          },
+          "name": "DG Chronos",
+          "team": null,
+          "lineup": []
+        },
+        "number": 1,
+        "position": 1,
+        "rank": null,
+        "result": "win",
+        "forfeit": false,
+        "score": 3
+      },
+      {
+        "participant": {
+          "id": "2590371840929994751",
+          "logo": {
+            "id": "2592845269694898161"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "DGS",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2592845269694898161/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2592845269694898161/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2592845269694898161/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2592845269694898161/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2592845269694898161/logo_large"
+            }
+          },
+          "name": "DG Strix",
+          "team": null,
+          "lineup": []
+        },
+        "number": 2,
+        "position": 2,
+        "rank": null,
+        "result": "loss",
+        "forfeit": false,
+        "score": 2
+      }
+    ],
+    "tournament": {
+      "id": "2562692125320538111",
+      "discipline": "overwatch2",
+      "name": "Uniliga OW Winter 2026/27",
+      "status": "running",
+      "participantType": "team",
+      "scheduledDateStart": "2026-10-21",
+      "scheduledDateEnd": "2027-02-28",
+      "public": false,
+      "logo": {
+        "id": "2562692125328926718"
+      },
+      "settings": {
+        "paymentGateway": null,
+        "discipline": {
+          "map": {
+            "aatlis": {
+              "label": "Aatlis"
+            },
+            "antarctic_peninsula": {
+              "label": "Antarctic Peninsula"
+            },
+            "blizzard_world": {
+              "label": "Blizzard World"
+            },
+            "busan": {
+              "label": "Busan"
+            },
+            "circuit_royal": {
+              "label": "Circuit Royal"
+            },
+            "colosseo": {
+              "label": "Colosseo"
+            },
+            "dorado": {
+              "label": "Dorado"
+            },
+            "eichenwalde": {
+              "label": "Eichenwalde"
+            },
+            "esperanca": {
+              "label": "Esperança"
+            },
+            "hanaoka": {
+              "label": "Hanaoka"
+            },
+            "havana": {
+              "label": "Havana"
+            },
+            "hollywood": {
+              "label": "Hollywood"
+            },
+            "ilios": {
+              "label": "Ilios"
+            },
+            "junkertown": {
+              "label": "Junkertown"
+            },
+            "king_s_row": {
+              "label": "King's Row"
+            },
+            "lijiang_tower": {
+              "label": "Lijiang Tower"
+            },
+            "midtown": {
+              "label": "Midtown"
+            },
+            "neon_junction": {
+              "label": "Neon Junction"
+            },
+            "nepal": {
+              "label": "Nepal"
+            },
+            "new_junk_city": {
+              "label": "New Junk City"
+            },
+            "new_queen_street": {
+              "label": "New Queen Street"
+            },
+            "numbani": {
+              "label": "Numbani"
+            },
+            "oasis": {
+              "label": "Oasis"
+            },
+            "paraiso": {
+              "label": "Paraíso"
+            },
+            "rialto": {
+              "label": "Rialto"
+            },
+            "route_66": {
+              "label": "Route 66"
+            },
+            "runasapi": {
+              "label": "Runasapi"
+            },
+            "samoa": {
+              "label": "Samoa"
+            },
+            "shambali_monastery": {
+              "label": "Shambali Monastery"
+            },
+            "suravasa": {
+              "label": "Suravasa"
+            },
+            "throne_of_anubis": {
+              "label": "Throne of Anubis"
+            },
+            "watchpoint_gibraltar": {
+              "label": "Watchpoint: Gibraltar"
+            },
+            "watchpoint_grimsvoetn": {
+              "label": "Watchpoint: Grimsvötn"
+            }
+          }
+        }
+      }
+    },
+    "stage": {
+      "id": "1100000000000000000",
+      "tournament": {
+        "id": "2562692125320538111"
+      },
+      "number": 99,
+      "name": "Seeding Week[Manual Inserted]",
+      "type": "oneshot",
+      "status": "completed",
+      "closed": true,
+      "settings": {
+        "size": 30,
+        "arrival": "sequential",
+        "departure": "mirror",
+        "nb_groups": 2,
+        "calculators": [
+          {
+            "name": "match_result_points",
+            "options": {
+              "win": 100,
+              "draw": 0,
+              "loss": 0
+            }
+          },
+          {
+            "name": "match_result_forfeit_penalties",
+            "options": {
+              "forfeit": 0
+            }
+          },
+          {
+            "name": "match_set_result_points",
+            "options": {
+              "win": 1,
+              "draw": 0,
+              "loss": -1
+            }
+          }
+        ],
+        "tiebreakers": [
+          {
+            "name": "match_score_difference_overall",
+            "options": {}
+          },
+          {
+            "name": "points_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "match_score_difference_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "manual",
+            "options": {}
+          }
+        ],
+        "group_naming": "number",
+        "round_naming": "number",
+        "pairing_method": "p_balanced"
+      }
+    },
+    "group": {
+      "id": "1010000000000000002",
+      "number": 2,
+      "name": "3. Liga",
+      "status": "completed",
+      "closed": false,
+      "settings": {
+        "size": 8,
+        "pairing_values": [
+          [
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              7
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              6
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              5
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        ]
+      }
+    },
+    "round": {
+      "id": "1100000000000000101",
+      "number": 1,
+      "name": "Round 1",
+      "status": "completed",
+      "closed": true
+    },
+    "number": 8,
+    "type": "duel",
+    "scoreType": "points",
+    "status": "completed",
+    "scheduledDatetime": null,
+    "playedAt": "2026-12-10T08:55:00+00:00",
+    "reportStatus": null,
+    "reportClosed": true,
+    "settings": {
+      "format": {
+        "type": "best_of",
+        "options": {
+          "interrupt": false,
+          "calculation": "none",
+          "nb_match_sets": 7
+        }
+      },
+      "report": {
+        "proof": {
+          "accepts": [
+            "image"
+          ]
+        },
+        "enabled": false
+      },
+      "size": 0
+    }
+  },
+  {
+    "id": "1000000000000000009",
+    "publicNotes": null,
+    "opponents": [
+      {
+        "participant": {
+          "id": "2590351879733934079",
+          "logo": null,
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "RUBGA"
+          },
+          "name": "RUB Goats Aqua",
+          "team": null,
+          "lineup": []
+        },
+        "number": 1,
+        "position": 2,
+        "rank": null,
+        "result": "loss",
+        "forfeit": false,
+        "score": 2
+      },
+      {
+        "participant": {
+          "id": "2590325631906181119",
+          "logo": {
+            "id": "2592848497953294322"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "HSKS",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2592848497953294322/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2592848497953294322/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2592848497953294322/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2592848497953294322/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2592848497953294322/logo_large"
+            }
+          },
+          "name": "HSK Satyrus",
+          "team": null,
+          "lineup": []
+        },
+        "number": 2,
+        "position": 1,
+        "rank": null,
+        "result": "win",
+        "forfeit": false,
+        "score": 3
+      }
+    ],
+    "tournament": {
+      "id": "2562692125320538111",
+      "discipline": "overwatch2",
+      "name": "Uniliga OW Winter 2026/27",
+      "status": "running",
+      "participantType": "team",
+      "scheduledDateStart": "2026-10-21",
+      "scheduledDateEnd": "2027-02-28",
+      "public": false,
+      "logo": {
+        "id": "2562692125328926718"
+      },
+      "settings": {
+        "paymentGateway": null,
+        "discipline": {
+          "map": {
+            "aatlis": {
+              "label": "Aatlis"
+            },
+            "antarctic_peninsula": {
+              "label": "Antarctic Peninsula"
+            },
+            "blizzard_world": {
+              "label": "Blizzard World"
+            },
+            "busan": {
+              "label": "Busan"
+            },
+            "circuit_royal": {
+              "label": "Circuit Royal"
+            },
+            "colosseo": {
+              "label": "Colosseo"
+            },
+            "dorado": {
+              "label": "Dorado"
+            },
+            "eichenwalde": {
+              "label": "Eichenwalde"
+            },
+            "esperanca": {
+              "label": "Esperança"
+            },
+            "hanaoka": {
+              "label": "Hanaoka"
+            },
+            "havana": {
+              "label": "Havana"
+            },
+            "hollywood": {
+              "label": "Hollywood"
+            },
+            "ilios": {
+              "label": "Ilios"
+            },
+            "junkertown": {
+              "label": "Junkertown"
+            },
+            "king_s_row": {
+              "label": "King's Row"
+            },
+            "lijiang_tower": {
+              "label": "Lijiang Tower"
+            },
+            "midtown": {
+              "label": "Midtown"
+            },
+            "neon_junction": {
+              "label": "Neon Junction"
+            },
+            "nepal": {
+              "label": "Nepal"
+            },
+            "new_junk_city": {
+              "label": "New Junk City"
+            },
+            "new_queen_street": {
+              "label": "New Queen Street"
+            },
+            "numbani": {
+              "label": "Numbani"
+            },
+            "oasis": {
+              "label": "Oasis"
+            },
+            "paraiso": {
+              "label": "Paraíso"
+            },
+            "rialto": {
+              "label": "Rialto"
+            },
+            "route_66": {
+              "label": "Route 66"
+            },
+            "runasapi": {
+              "label": "Runasapi"
+            },
+            "samoa": {
+              "label": "Samoa"
+            },
+            "shambali_monastery": {
+              "label": "Shambali Monastery"
+            },
+            "suravasa": {
+              "label": "Suravasa"
+            },
+            "throne_of_anubis": {
+              "label": "Throne of Anubis"
+            },
+            "watchpoint_gibraltar": {
+              "label": "Watchpoint: Gibraltar"
+            },
+            "watchpoint_grimsvoetn": {
+              "label": "Watchpoint: Grimsvötn"
+            }
+          }
+        }
+      }
+    },
+    "stage": {
+      "id": "1100000000000000000",
+      "tournament": {
+        "id": "2562692125320538111"
+      },
+      "number": 99,
+      "name": "Seeding Week[Manual Inserted]",
+      "type": "oneshot",
+      "status": "completed",
+      "closed": true,
+      "settings": {
+        "size": 30,
+        "arrival": "sequential",
+        "departure": "mirror",
+        "nb_groups": 2,
+        "calculators": [
+          {
+            "name": "match_result_points",
+            "options": {
+              "win": 100,
+              "draw": 0,
+              "loss": 0
+            }
+          },
+          {
+            "name": "match_result_forfeit_penalties",
+            "options": {
+              "forfeit": 0
+            }
+          },
+          {
+            "name": "match_set_result_points",
+            "options": {
+              "win": 1,
+              "draw": 0,
+              "loss": -1
+            }
+          }
+        ],
+        "tiebreakers": [
+          {
+            "name": "match_score_difference_overall",
+            "options": {}
+          },
+          {
+            "name": "points_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "match_score_difference_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "manual",
+            "options": {}
+          }
+        ],
+        "group_naming": "number",
+        "round_naming": "number",
+        "pairing_method": "p_balanced"
+      }
+    },
+    "group": {
+      "id": "1010000000000000002",
+      "number": 2,
+      "name": "3. Liga",
+      "status": "completed",
+      "closed": false,
+      "settings": {
+        "size": 8,
+        "pairing_values": [
+          [
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              7
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              6
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              5
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        ]
+      }
+    },
+    "round": {
+      "id": "1100000000000000101",
+      "number": 1,
+      "name": "Round 1",
+      "status": "completed",
+      "closed": true
+    },
+    "number": 9,
+    "type": "duel",
+    "scoreType": "points",
+    "status": "completed",
+    "scheduledDatetime": null,
+    "playedAt": "2026-12-10T08:55:00+00:00",
+    "reportStatus": null,
+    "reportClosed": true,
+    "settings": {
+      "format": {
+        "type": "best_of",
+        "options": {
+          "interrupt": false,
+          "calculation": "none",
+          "nb_match_sets": 7
+        }
+      },
+      "report": {
+        "proof": {
+          "accepts": [
+            "image"
+          ]
+        },
+        "enabled": false
+      },
+      "size": 0
+    }
+  },
+  {
+    "id": "1000000000000000010",
+    "publicNotes": null,
+    "opponents": [
+      {
+        "participant": {
+          "id": "2590348178676869119",
+          "logo": {
+            "id": "2594477426216744946"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "LUNA",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2594477426216744946/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2594477426216744946/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2594477426216744946/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2594477426216744946/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2594477426216744946/logo_large"
+            }
+          },
+          "name": "LUNA Void Veterans",
+          "team": null,
+          "lineup": []
+        },
+        "number": 1,
+        "position": 2,
+        "rank": null,
+        "result": "loss",
+        "forfeit": false,
+        "score": 1
+      },
+      {
+        "participant": {
+          "id": "2590337051487920127",
+          "logo": {
+            "id": "2592078761037883377"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "BMAK",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2592078761037883377/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2592078761037883377/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2592078761037883377/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2592078761037883377/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2592078761037883377/logo_large"
+            }
+          },
+          "name": "Berlin Makaken",
+          "team": null,
+          "lineup": []
+        },
+        "number": 2,
+        "position": 1,
+        "rank": null,
+        "result": "win",
+        "forfeit": false,
+        "score": 3
+      }
+    ],
+    "tournament": {
+      "id": "2562692125320538111",
+      "discipline": "overwatch2",
+      "name": "Uniliga OW Winter 2026/27",
+      "status": "running",
+      "participantType": "team",
+      "scheduledDateStart": "2026-10-21",
+      "scheduledDateEnd": "2027-02-28",
+      "public": false,
+      "logo": {
+        "id": "2562692125328926718"
+      },
+      "settings": {
+        "paymentGateway": null,
+        "discipline": {
+          "map": {
+            "aatlis": {
+              "label": "Aatlis"
+            },
+            "antarctic_peninsula": {
+              "label": "Antarctic Peninsula"
+            },
+            "blizzard_world": {
+              "label": "Blizzard World"
+            },
+            "busan": {
+              "label": "Busan"
+            },
+            "circuit_royal": {
+              "label": "Circuit Royal"
+            },
+            "colosseo": {
+              "label": "Colosseo"
+            },
+            "dorado": {
+              "label": "Dorado"
+            },
+            "eichenwalde": {
+              "label": "Eichenwalde"
+            },
+            "esperanca": {
+              "label": "Esperança"
+            },
+            "hanaoka": {
+              "label": "Hanaoka"
+            },
+            "havana": {
+              "label": "Havana"
+            },
+            "hollywood": {
+              "label": "Hollywood"
+            },
+            "ilios": {
+              "label": "Ilios"
+            },
+            "junkertown": {
+              "label": "Junkertown"
+            },
+            "king_s_row": {
+              "label": "King's Row"
+            },
+            "lijiang_tower": {
+              "label": "Lijiang Tower"
+            },
+            "midtown": {
+              "label": "Midtown"
+            },
+            "neon_junction": {
+              "label": "Neon Junction"
+            },
+            "nepal": {
+              "label": "Nepal"
+            },
+            "new_junk_city": {
+              "label": "New Junk City"
+            },
+            "new_queen_street": {
+              "label": "New Queen Street"
+            },
+            "numbani": {
+              "label": "Numbani"
+            },
+            "oasis": {
+              "label": "Oasis"
+            },
+            "paraiso": {
+              "label": "Paraíso"
+            },
+            "rialto": {
+              "label": "Rialto"
+            },
+            "route_66": {
+              "label": "Route 66"
+            },
+            "runasapi": {
+              "label": "Runasapi"
+            },
+            "samoa": {
+              "label": "Samoa"
+            },
+            "shambali_monastery": {
+              "label": "Shambali Monastery"
+            },
+            "suravasa": {
+              "label": "Suravasa"
+            },
+            "throne_of_anubis": {
+              "label": "Throne of Anubis"
+            },
+            "watchpoint_gibraltar": {
+              "label": "Watchpoint: Gibraltar"
+            },
+            "watchpoint_grimsvoetn": {
+              "label": "Watchpoint: Grimsvötn"
+            }
+          }
+        }
+      }
+    },
+    "stage": {
+      "id": "1100000000000000000",
+      "tournament": {
+        "id": "2562692125320538111"
+      },
+      "number": 99,
+      "name": "Seeding Week[Manual Inserted]",
+      "type": "oneshot",
+      "status": "completed",
+      "closed": true,
+      "settings": {
+        "size": 30,
+        "arrival": "sequential",
+        "departure": "mirror",
+        "nb_groups": 2,
+        "calculators": [
+          {
+            "name": "match_result_points",
+            "options": {
+              "win": 100,
+              "draw": 0,
+              "loss": 0
+            }
+          },
+          {
+            "name": "match_result_forfeit_penalties",
+            "options": {
+              "forfeit": 0
+            }
+          },
+          {
+            "name": "match_set_result_points",
+            "options": {
+              "win": 1,
+              "draw": 0,
+              "loss": -1
+            }
+          }
+        ],
+        "tiebreakers": [
+          {
+            "name": "match_score_difference_overall",
+            "options": {}
+          },
+          {
+            "name": "points_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "match_score_difference_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "manual",
+            "options": {}
+          }
+        ],
+        "group_naming": "number",
+        "round_naming": "number",
+        "pairing_method": "p_balanced"
+      }
+    },
+    "group": {
+      "id": "1010000000000000002",
+      "number": 2,
+      "name": "3. Liga",
+      "status": "completed",
+      "closed": false,
+      "settings": {
+        "size": 8,
+        "pairing_values": [
+          [
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              7
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              6
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              5
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        ]
+      }
+    },
+    "round": {
+      "id": "1100000000000000101",
+      "number": 1,
+      "name": "Round 1",
+      "status": "completed",
+      "closed": true
+    },
+    "number": 10,
+    "type": "duel",
+    "scoreType": "points",
+    "status": "completed",
+    "scheduledDatetime": null,
+    "playedAt": "2026-12-10T08:55:00+00:00",
+    "reportStatus": null,
+    "reportClosed": true,
+    "settings": {
+      "format": {
+        "type": "best_of",
+        "options": {
+          "interrupt": false,
+          "calculation": "none",
+          "nb_match_sets": 7
+        }
+      },
+      "report": {
+        "proof": {
+          "accepts": [
+            "image"
+          ]
+        },
+        "enabled": false
+      },
+      "size": 0
+    }
+  },
+  {
+    "id": "1000000000000000011",
+    "publicNotes": null,
+    "opponents": [
+      {
+        "participant": {
+          "id": "2590391281190303743",
+          "logo": null,
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "AIXAH"
+          },
+          "name": "AIX Au Huur",
+          "team": null,
+          "lineup": []
+        },
+        "number": 1,
+        "position": 1,
+        "rank": null,
+        "result": "win",
+        "forfeit": false,
+        "score": 3
+      },
+      {
+        "participant": {
+          "id": "2590395688447619071",
+          "logo": {
+            "id": "2592856454351874036"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "RUBGV",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2592856454351874036/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2592856454351874036/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2592856454351874036/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2592856454351874036/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2592856454351874036/logo_large"
+            }
+          },
+          "name": "RUB Goats Venom",
+          "team": null,
+          "lineup": []
+        },
+        "number": 2,
+        "position": 2,
+        "rank": null,
+        "result": "loss",
+        "forfeit": false,
+        "score": 0
+      }
+    ],
+    "tournament": {
+      "id": "2562692125320538111",
+      "discipline": "overwatch2",
+      "name": "Uniliga OW Winter 2026/27",
+      "status": "running",
+      "participantType": "team",
+      "scheduledDateStart": "2026-10-21",
+      "scheduledDateEnd": "2027-02-28",
+      "public": false,
+      "logo": {
+        "id": "2562692125328926718"
+      },
+      "settings": {
+        "paymentGateway": null,
+        "discipline": {
+          "map": {
+            "aatlis": {
+              "label": "Aatlis"
+            },
+            "antarctic_peninsula": {
+              "label": "Antarctic Peninsula"
+            },
+            "blizzard_world": {
+              "label": "Blizzard World"
+            },
+            "busan": {
+              "label": "Busan"
+            },
+            "circuit_royal": {
+              "label": "Circuit Royal"
+            },
+            "colosseo": {
+              "label": "Colosseo"
+            },
+            "dorado": {
+              "label": "Dorado"
+            },
+            "eichenwalde": {
+              "label": "Eichenwalde"
+            },
+            "esperanca": {
+              "label": "Esperança"
+            },
+            "hanaoka": {
+              "label": "Hanaoka"
+            },
+            "havana": {
+              "label": "Havana"
+            },
+            "hollywood": {
+              "label": "Hollywood"
+            },
+            "ilios": {
+              "label": "Ilios"
+            },
+            "junkertown": {
+              "label": "Junkertown"
+            },
+            "king_s_row": {
+              "label": "King's Row"
+            },
+            "lijiang_tower": {
+              "label": "Lijiang Tower"
+            },
+            "midtown": {
+              "label": "Midtown"
+            },
+            "neon_junction": {
+              "label": "Neon Junction"
+            },
+            "nepal": {
+              "label": "Nepal"
+            },
+            "new_junk_city": {
+              "label": "New Junk City"
+            },
+            "new_queen_street": {
+              "label": "New Queen Street"
+            },
+            "numbani": {
+              "label": "Numbani"
+            },
+            "oasis": {
+              "label": "Oasis"
+            },
+            "paraiso": {
+              "label": "Paraíso"
+            },
+            "rialto": {
+              "label": "Rialto"
+            },
+            "route_66": {
+              "label": "Route 66"
+            },
+            "runasapi": {
+              "label": "Runasapi"
+            },
+            "samoa": {
+              "label": "Samoa"
+            },
+            "shambali_monastery": {
+              "label": "Shambali Monastery"
+            },
+            "suravasa": {
+              "label": "Suravasa"
+            },
+            "throne_of_anubis": {
+              "label": "Throne of Anubis"
+            },
+            "watchpoint_gibraltar": {
+              "label": "Watchpoint: Gibraltar"
+            },
+            "watchpoint_grimsvoetn": {
+              "label": "Watchpoint: Grimsvötn"
+            }
+          }
+        }
+      }
+    },
+    "stage": {
+      "id": "1100000000000000000",
+      "tournament": {
+        "id": "2562692125320538111"
+      },
+      "number": 99,
+      "name": "Seeding Week[Manual Inserted]",
+      "type": "oneshot",
+      "status": "completed",
+      "closed": true,
+      "settings": {
+        "size": 30,
+        "arrival": "sequential",
+        "departure": "mirror",
+        "nb_groups": 2,
+        "calculators": [
+          {
+            "name": "match_result_points",
+            "options": {
+              "win": 100,
+              "draw": 0,
+              "loss": 0
+            }
+          },
+          {
+            "name": "match_result_forfeit_penalties",
+            "options": {
+              "forfeit": 0
+            }
+          },
+          {
+            "name": "match_set_result_points",
+            "options": {
+              "win": 1,
+              "draw": 0,
+              "loss": -1
+            }
+          }
+        ],
+        "tiebreakers": [
+          {
+            "name": "match_score_difference_overall",
+            "options": {}
+          },
+          {
+            "name": "points_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "match_score_difference_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "manual",
+            "options": {}
+          }
+        ],
+        "group_naming": "number",
+        "round_naming": "number",
+        "pairing_method": "p_balanced"
+      }
+    },
+    "group": {
+      "id": "1010000000000000002",
+      "number": 2,
+      "name": "3. Liga",
+      "status": "completed",
+      "closed": false,
+      "settings": {
+        "size": 8,
+        "pairing_values": [
+          [
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              7
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              6
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              5
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        ]
+      }
+    },
+    "round": {
+      "id": "1100000000000000101",
+      "number": 1,
+      "name": "Round 1",
+      "status": "completed",
+      "closed": true
+    },
+    "number": 11,
+    "type": "duel",
+    "scoreType": "points",
+    "status": "completed",
+    "scheduledDatetime": null,
+    "playedAt": "2026-12-10T08:55:00+00:00",
+    "reportStatus": null,
+    "reportClosed": true,
+    "settings": {
+      "format": {
+        "type": "best_of",
+        "options": {
+          "interrupt": false,
+          "calculation": "none",
+          "nb_match_sets": 7
+        }
+      },
+      "report": {
+        "proof": {
+          "accepts": [
+            "image"
+          ]
+        },
+        "enabled": false
+      },
+      "size": 0
+    }
+  },
+  {
+    "id": "1000000000000000012",
+    "publicNotes": null,
+    "opponents": [
+      {
+        "participant": {
+          "id": "2590309754596816895",
+          "logo": null,
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "PBE"
+          },
+          "name": "PBE Mondhasen",
+          "team": null,
+          "lineup": []
+        },
+        "number": 1,
+        "position": 1,
+        "rank": null,
+        "result": "win",
+        "forfeit": false,
+        "score": 3
+      },
+      {
+        "participant": {
+          "id": "2590359482246379519",
+          "logo": null,
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "ESUGLF"
+          },
+          "name": "ESUG Lückenfüller",
+          "team": null,
+          "lineup": []
+        },
+        "number": 2,
+        "position": 2,
+        "rank": null,
+        "result": "loss",
+        "forfeit": false,
+        "score": 2
+      }
+    ],
+    "tournament": {
+      "id": "2562692125320538111",
+      "discipline": "overwatch2",
+      "name": "Uniliga OW Winter 2026/27",
+      "status": "running",
+      "participantType": "team",
+      "scheduledDateStart": "2026-10-21",
+      "scheduledDateEnd": "2027-02-28",
+      "public": false,
+      "logo": {
+        "id": "2562692125328926718"
+      },
+      "settings": {
+        "paymentGateway": null,
+        "discipline": {
+          "map": {
+            "aatlis": {
+              "label": "Aatlis"
+            },
+            "antarctic_peninsula": {
+              "label": "Antarctic Peninsula"
+            },
+            "blizzard_world": {
+              "label": "Blizzard World"
+            },
+            "busan": {
+              "label": "Busan"
+            },
+            "circuit_royal": {
+              "label": "Circuit Royal"
+            },
+            "colosseo": {
+              "label": "Colosseo"
+            },
+            "dorado": {
+              "label": "Dorado"
+            },
+            "eichenwalde": {
+              "label": "Eichenwalde"
+            },
+            "esperanca": {
+              "label": "Esperança"
+            },
+            "hanaoka": {
+              "label": "Hanaoka"
+            },
+            "havana": {
+              "label": "Havana"
+            },
+            "hollywood": {
+              "label": "Hollywood"
+            },
+            "ilios": {
+              "label": "Ilios"
+            },
+            "junkertown": {
+              "label": "Junkertown"
+            },
+            "king_s_row": {
+              "label": "King's Row"
+            },
+            "lijiang_tower": {
+              "label": "Lijiang Tower"
+            },
+            "midtown": {
+              "label": "Midtown"
+            },
+            "neon_junction": {
+              "label": "Neon Junction"
+            },
+            "nepal": {
+              "label": "Nepal"
+            },
+            "new_junk_city": {
+              "label": "New Junk City"
+            },
+            "new_queen_street": {
+              "label": "New Queen Street"
+            },
+            "numbani": {
+              "label": "Numbani"
+            },
+            "oasis": {
+              "label": "Oasis"
+            },
+            "paraiso": {
+              "label": "Paraíso"
+            },
+            "rialto": {
+              "label": "Rialto"
+            },
+            "route_66": {
+              "label": "Route 66"
+            },
+            "runasapi": {
+              "label": "Runasapi"
+            },
+            "samoa": {
+              "label": "Samoa"
+            },
+            "shambali_monastery": {
+              "label": "Shambali Monastery"
+            },
+            "suravasa": {
+              "label": "Suravasa"
+            },
+            "throne_of_anubis": {
+              "label": "Throne of Anubis"
+            },
+            "watchpoint_gibraltar": {
+              "label": "Watchpoint: Gibraltar"
+            },
+            "watchpoint_grimsvoetn": {
+              "label": "Watchpoint: Grimsvötn"
+            }
+          }
+        }
+      }
+    },
+    "stage": {
+      "id": "1100000000000000000",
+      "tournament": {
+        "id": "2562692125320538111"
+      },
+      "number": 99,
+      "name": "Seeding Week[Manual Inserted]",
+      "type": "oneshot",
+      "status": "completed",
+      "closed": true,
+      "settings": {
+        "size": 30,
+        "arrival": "sequential",
+        "departure": "mirror",
+        "nb_groups": 2,
+        "calculators": [
+          {
+            "name": "match_result_points",
+            "options": {
+              "win": 100,
+              "draw": 0,
+              "loss": 0
+            }
+          },
+          {
+            "name": "match_result_forfeit_penalties",
+            "options": {
+              "forfeit": 0
+            }
+          },
+          {
+            "name": "match_set_result_points",
+            "options": {
+              "win": 1,
+              "draw": 0,
+              "loss": -1
+            }
+          }
+        ],
+        "tiebreakers": [
+          {
+            "name": "match_score_difference_overall",
+            "options": {}
+          },
+          {
+            "name": "points_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "match_score_difference_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "manual",
+            "options": {}
+          }
+        ],
+        "group_naming": "number",
+        "round_naming": "number",
+        "pairing_method": "p_balanced"
+      }
+    },
+    "group": {
+      "id": "1010000000000000002",
+      "number": 2,
+      "name": "3. Liga",
+      "status": "completed",
+      "closed": false,
+      "settings": {
+        "size": 8,
+        "pairing_values": [
+          [
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              7
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              6
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              5
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        ]
+      }
+    },
+    "round": {
+      "id": "1100000000000000101",
+      "number": 1,
+      "name": "Round 1",
+      "status": "completed",
+      "closed": true
+    },
+    "number": 12,
+    "type": "duel",
+    "scoreType": "points",
+    "status": "completed",
+    "scheduledDatetime": null,
+    "playedAt": "2026-12-10T08:55:00+00:00",
+    "reportStatus": null,
+    "reportClosed": true,
+    "settings": {
+      "format": {
+        "type": "best_of",
+        "options": {
+          "interrupt": false,
+          "calculation": "none",
+          "nb_match_sets": 7
+        }
+      },
+      "report": {
+        "proof": {
+          "accepts": [
+            "image"
+          ]
+        },
+        "enabled": false
+      },
+      "size": 0
+    }
+  }
+]

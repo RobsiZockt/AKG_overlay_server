@@ -1,10 +1,14 @@
 const { Client } = require('pg');
+const fs = require("fs");
+const path = require("path");
 
 // --- CONFIGURATION ---
 const SOURCE_COLUMN = 'id';
 const SOURCE_TABLE = 'entire_liga_flat';
 const NEW_TABLE = 'matches';
+const LOCAL_DIR = path.join(__dirname,"./../../../api/manual_inserts/2562692125320538111");
 let target_database ="";
+let manual_details=null;
 
 // Note: Because JSON arrays use numbers natively, "item_" is removed from the path.
 // e.g., "lineup_item_0_logo" becomes "lineup_0_logo".
@@ -51,6 +55,8 @@ let EXCLUDED_PATHS = [
 
 ];
 
+const isManualId = (id) => /^1\d{18}$/.test(String(id));
+
 function generateExcludePaths(){
     let arr;
     for(let i = 0; i<10;i++){
@@ -58,6 +64,17 @@ function generateExcludePaths(){
         EXCLUDED_PATHS= EXCLUDED_PATHS.concat(arr);
     }
 
+}
+
+function getManualDetail(id) {
+    if (!manual_details) {
+        const file = path.join(LOCAL_DIR, 'matchdetails.json');
+        manual_details = JSON.parse(fs.readFileSync(file, 'utf8'));
+        
+    }
+    const detail = manual_details[String(id)];
+    if (!detail) throw new Error(`No manual detail found for match ${id}`);
+    return structuredClone(detail); // so processJsonData can't mutate the cached copy
 }
 
 // 1. New JSON Flattener
@@ -109,6 +126,9 @@ function flattenJSON(obj, prefix = '') {
 
 // 2. Updated Fetch for JSON
 async function fetchJsonData(entryValue) {
+    if(isManualId(entryValue)){
+        return getManualDetail(entryValue);
+    }
     const path = "https://play.toornament.com/api/matches/" + entryValue; 
     const response = await fetch(path, {
         method: 'GET',
@@ -128,7 +148,6 @@ async function fetchJsonData(entryValue) {
 // 3. Updated Filter Function
 function processJsonData(jsonObject, originalValue) {
     const flattenedData = flattenJSON(jsonObject);
-    console.log(flattenedData);
     flattenedData.source_value = originalValue;
     return flattenedData;
 }

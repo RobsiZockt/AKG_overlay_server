@@ -1,0 +1,1046 @@
+[
+  {
+    "properties": {
+      "score_for": 3,
+      "score_against": 0,
+      "score_difference": 3,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590957478285658111",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000001",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 1,
+    "position": 1,
+    "rank": 1,
+    "points": 1,
+    "participant": {
+      "id": "2590957478285658111",
+      "logo": {
+        "id": "2592093525113767921"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "HSMWM",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2592093525113767921/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2592093525113767921/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2592093525113767921/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2592093525113767921/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2592093525113767921/logo_large"
+        }
+      },
+      "name": "HSMW Esports Medics",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 3,
+      "score_against": 0,
+      "score_difference": 3,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590342235314575359",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000001",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 2,
+    "position": 2,
+    "rank": 2,
+    "points": 1,
+    "participant": {
+      "id": "2590342235314575359",
+      "logo": {
+        "id": "2595208096518971376"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "KITWL",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2595208096518971376/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2595208096518971376/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2595208096518971376/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2595208096518971376/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2595208096518971376/logo_large"
+        }
+      },
+      "name": "KIT SC White Lotus",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 3,
+      "score_against": 1,
+      "score_difference": 2,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2585145856863547391",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000001",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 3,
+    "position": 3,
+    "rank": 3,
+    "points": 1,
+    "participant": {
+      "id": "2585145856863547391",
+      "logo": {
+        "id": "2587805412202659824"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "LESCC",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2587805412202659824/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2587805412202659824/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2587805412202659824/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2587805412202659824/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2587805412202659824/logo_large"
+        }
+      },
+      "name": "LES Connewitz Crusaders",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 3,
+      "score_against": 1,
+      "score_difference": 2,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590392939621117951",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000001",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 4,
+    "position": 4,
+    "rank": 4,
+    "points": 1,
+    "participant": {
+      "id": "2590392939621117951",
+      "logo": {
+        "id": "2592093148319346671"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "RUBGNÖ",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2592093148319346671/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2592093148319346671/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2592093148319346671/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2592093148319346671/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2592093148319346671/logo_large"
+        }
+      },
+      "name": "RUB Goats Nö LG",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 3,
+      "score_against": 2,
+      "score_difference": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590306783029176319",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000001",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 5,
+    "position": 5,
+    "rank": 5,
+    "points": 1,
+    "participant": {
+      "id": "2590306783029176319",
+      "logo": {
+        "id": "2594473540990982128"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "DGA",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2594473540990982128/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2594473540990982128/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2594473540990982128/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2594473540990982128/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2594473540990982128/logo_large"
+        }
+      },
+      "name": "DG Athena",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 3,
+      "score_against": 2,
+      "score_difference": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590379344771510271",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000001",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 6,
+    "position": 6,
+    "rank": 6,
+    "points": 1,
+    "participant": {
+      "id": "2590379344771510271",
+      "logo": {
+        "id": "2610324495683543026"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "MH",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2610324495683543026/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2610324495683543026/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2610324495683543026/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2610324495683543026/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2610324495683543026/logo_large"
+        }
+      },
+      "name": "Mainhardt",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 3,
+      "score_against": 2,
+      "score_difference": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590340016575748095",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000001",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 7,
+    "position": 7,
+    "rank": 7,
+    "points": 1,
+    "participant": {
+      "id": "2590340016575748095",
+      "logo": {
+        "id": "2598042595367002097"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "RUBG",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2598042595367002097/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2598042595367002097/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2598042595367002097/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2598042595367002097/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2598042595367002097/logo_large"
+        }
+      },
+      "name": "RUB Goats",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 2,
+      "score_against": 3,
+      "score_difference": -1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590389729528520703",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000001",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 8,
+    "position": 8,
+    "rank": 8,
+    "points": 0,
+    "participant": {
+      "id": "2590389729528520703",
+      "logo": {
+        "id": "2595936133340545008"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "BIAS",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2595936133340545008/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2595936133340545008/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2595936133340545008/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2595936133340545008/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2595936133340545008/logo_large"
+        }
+      },
+      "name": "Bielefeld Sapphire",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 2,
+      "score_against": 3,
+      "score_difference": -1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2585138453276159999",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000001",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 9,
+    "position": 9,
+    "rank": 9,
+    "points": 0,
+    "participant": {
+      "id": "2585138453276159999",
+      "logo": {
+        "id": "2592085834417821679"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "DAP",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2592085834417821679/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2592085834417821679/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2592085834417821679/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2592085834417821679/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2592085834417821679/logo_large"
+        }
+      },
+      "name": "DA Purrgatory",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 2,
+      "score_against": 3,
+      "score_difference": -1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590319602359265279",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000001",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 10,
+    "position": 10,
+    "rank": 10,
+    "points": 0,
+    "participant": {
+      "id": "2590319602359265279",
+      "logo": {
+        "id": "2590415429764390896"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "LU",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2590415429764390896/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2590415429764390896/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2590415429764390896/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2590415429764390896/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2590415429764390896/logo_large"
+        }
+      },
+      "name": "LUnatics Ludwigshafen",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 1,
+      "score_against": 3,
+      "score_difference": -2,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590301407059513343",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000001",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 11,
+    "position": 11,
+    "rank": 11,
+    "points": 0,
+    "participant": {
+      "id": "2590301407059513343",
+      "logo": {
+        "id": "2592092605219801073"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "HsGLF",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2592092605219801073/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2592092605219801073/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2592092605219801073/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2592092605219801073/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2592092605219801073/logo_large"
+        }
+      },
+      "name": "HsGL Fennecs",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 1,
+      "score_against": 3,
+      "score_difference": -2,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590958711318716415",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000001",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 12,
+    "position": 12,
+    "rank": 12,
+    "points": 0,
+    "participant": {
+      "id": "2590958711318716415",
+      "logo": {
+        "id": "2605299058783404016"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "KITSCH",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2605299058783404016/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2605299058783404016/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2605299058783404016/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2605299058783404016/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2605299058783404016/logo_large"
+        }
+      },
+      "name": "KIT SC Holy Inting Gamblers",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 0,
+      "score_against": 3,
+      "score_difference": -3,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2586483836587278335",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000001",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 13,
+    "position": 13,
+    "rank": 13,
+    "points": 0,
+    "participant": {
+      "id": "2586483836587278335",
+      "logo": {
+        "id": "2586484342439610353"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "MOGO",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2586484342439610353/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2586484342439610353/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2586484342439610353/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2586484342439610353/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2586484342439610353/logo_large"
+        }
+      },
+      "name": "Mogontiacum",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 0,
+      "score_against": 3,
+      "score_difference": -3,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590349006074681343",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000001",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 14,
+    "position": 14,
+    "rank": 14,
+    "points": 0,
+    "participant": {
+      "id": "2590349006074681343",
+      "logo": {
+        "id": "2594467704516315121"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "UKGF",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2594467704516315121/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2594467704516315121/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2594467704516315121/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2594467704516315121/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2594467704516315121/logo_large"
+        }
+      },
+      "name": "UKG Fehler",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 3,
+      "score_against": 0,
+      "score_difference": 3,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590391281190303743",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000002",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 1,
+    "position": 1,
+    "rank": 1,
+    "points": 1,
+    "participant": {
+      "id": "2590391281190303743",
+      "logo": null,
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "AIXAH"
+      },
+      "name": "AIX Au Huur",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 3,
+      "score_against": 1,
+      "score_difference": 2,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590337051487920127",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000002",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 2,
+    "position": 2,
+    "rank": 2,
+    "points": 1,
+    "participant": {
+      "id": "2590337051487920127",
+      "logo": {
+        "id": "2592078761037883377"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "BMAK",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2592078761037883377/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2592078761037883377/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2592078761037883377/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2592078761037883377/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2592078761037883377/logo_large"
+        }
+      },
+      "name": "Berlin Makaken",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 3,
+      "score_against": 2,
+      "score_difference": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590293821056663551",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000002",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 3,
+    "position": 3,
+    "rank": 3,
+    "points": 1,
+    "participant": {
+      "id": "2590293821056663551",
+      "logo": {
+        "id": "2594473718359666671"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "DGC",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2594473718359666671/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2594473718359666671/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2594473718359666671/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2594473718359666671/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2594473718359666671/logo_large"
+        }
+      },
+      "name": "DG Chronos",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 3,
+      "score_against": 2,
+      "score_difference": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590325631906181119",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000002",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 4,
+    "position": 4,
+    "rank": 4,
+    "points": 1,
+    "participant": {
+      "id": "2590325631906181119",
+      "logo": {
+        "id": "2592848497953294322"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "HSKS",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2592848497953294322/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2592848497953294322/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2592848497953294322/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2592848497953294322/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2592848497953294322/logo_large"
+        }
+      },
+      "name": "HSK Satyrus",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 3,
+      "score_against": 2,
+      "score_difference": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590309754596816895",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000002",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 5,
+    "position": 5,
+    "rank": 5,
+    "points": 1,
+    "participant": {
+      "id": "2590309754596816895",
+      "logo": null,
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "PBE"
+      },
+      "name": "PBE Mondhasen",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 2,
+      "score_against": 3,
+      "score_difference": -1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590371840929994751",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000002",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 6,
+    "position": 6,
+    "rank": 6,
+    "points": 0,
+    "participant": {
+      "id": "2590371840929994751",
+      "logo": {
+        "id": "2592845269694898161"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "DGS",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2592845269694898161/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2592845269694898161/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2592845269694898161/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2592845269694898161/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2592845269694898161/logo_large"
+        }
+      },
+      "name": "DG Strix",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 2,
+      "score_against": 3,
+      "score_difference": -1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590359482246379519",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000002",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 7,
+    "position": 7,
+    "rank": 7,
+    "points": 0,
+    "participant": {
+      "id": "2590359482246379519",
+      "logo": null,
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "ESUGLF"
+      },
+      "name": "ESUG Lückenfüller",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 2,
+      "score_against": 3,
+      "score_difference": -1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590351879733934079",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000002",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 8,
+    "position": 8,
+    "rank": 8,
+    "points": 0,
+    "participant": {
+      "id": "2590351879733934079",
+      "logo": null,
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "RUBGA"
+      },
+      "name": "RUB Goats Aqua",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 1,
+      "score_against": 3,
+      "score_difference": -2,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590348178676869119",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000002",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 9,
+    "position": 9,
+    "rank": 9,
+    "points": 0,
+    "participant": {
+      "id": "2590348178676869119",
+      "logo": {
+        "id": "2594477426216744946"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "LUNA",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2594477426216744946/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2594477426216744946/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2594477426216744946/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2594477426216744946/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2594477426216744946/logo_large"
+        }
+      },
+      "name": "LUNA Void Veterans",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 0,
+      "score_against": 3,
+      "score_difference": -3,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590395688447619071",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000002",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 10,
+    "position": 10,
+    "rank": 10,
+    "points": 0,
+    "participant": {
+      "id": "2590395688447619071",
+      "logo": {
+        "id": "2592856454351874036"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "RUBGV",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2592856454351874036/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2592856454351874036/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2592856454351874036/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2592856454351874036/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2592856454351874036/logo_large"
+        }
+      },
+      "name": "RUB Goats Venom",
+      "team": null,
+      "lineup": []
+    }
+  }
+]
