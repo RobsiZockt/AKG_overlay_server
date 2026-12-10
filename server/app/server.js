@@ -1601,7 +1601,7 @@ function toApiResponse(array, params = new URLSearchParams()) {
   };
 }
 
-app.get("/groups/:toornament_id",async(req,res)=>{
+app.get("/groups/:toornament_id",cors(corsOptions),async(req,res)=>{
   const tId = req.params.toornament_id;
   const file_loc = path.join(btm,tId,"groups.json");
   const data = await JSON.parse(await fs.readFile(file_loc,"utf-8"));
@@ -1609,7 +1609,7 @@ app.get("/groups/:toornament_id",async(req,res)=>{
 
 })
 
-app.get("/rankings/:toornament_id/:groupid",async(req,res)=>{
+app.get("/rankings/:toornament_id/:groupid",cors(corsOptions),async(req,res)=>{
   const tId = req.params.toornament_id;
   const gId = req.params.groupid;
   const file_loc = path.join(btm,tId,"rankings.json");
@@ -1624,7 +1624,7 @@ app.get("/rankings/:toornament_id/:groupid",async(req,res)=>{
 
 })
 
-app.get("/matches/:toornament_id/:groupid",async(req,res)=>{
+app.get("/matches/:toornament_id/:groupid",cors(corsOptions),async(req,res)=>{
   const tId = req.params.toornament_id;
   const gId = req.params.groupid;
   const file_loc = path.join(btm,tId,"matches.json");
