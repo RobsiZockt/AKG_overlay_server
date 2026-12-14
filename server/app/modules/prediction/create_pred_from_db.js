@@ -346,6 +346,84 @@ async function getPrediction( host,  user, password, database, map_name, team1_i
     return prediction;
   
 }
+
+
+const MIN_WINS_FOR_SWEEP = 2;
+
+async function getStreakStats(client, id) {
+  const { rows } = await client.query(
+    `SELECT
+        m.id AS match_id,
+        msr.result AS set_result,
+        CASE WHEN m.opponents_0_participant_id = $1
+             THEN m.opponents_0_result
+             ELSE m.opponents_1_result END AS match_result
+     FROM matches m
+     LEFT JOIN match_sets ms ON ms.match_id = m.id
+     LEFT JOIN match_set_results msr
+            ON msr.match_set_id = ms.id AND msr.participant_id = $1
+     WHERE m.opponents_0_participant_id = $1
+        OR m.opponents_1_participant_id = $1
+     ORDER BY m.playedat, m.id, ms.set_number`,
+    [id]
+  );
+
+  // one entry per match, in play order
+  const matches = new Map();
+  for (const r of rows) {
+    if (!matches.has(r.match_id))
+      matches.set(r.match_id, { result: r.match_result, sets: [] });
+    if (r.set_result) matches.get(r.match_id).sets.push(r.set_result);
+  }
+
+  let current = 0, longest = 0, reverseSweeps = 0, closeCalls = 0;
+
+  for (const m of matches.values()) {
+    if (!m.result) continue; // unplayed / unfinished
+
+    // match-level win streak
+    if (m.result === 'win') {
+      current++;
+      longest = Math.max(longest, current);
+    } else {
+      current = 0;
+    }
+
+    if (m.result !== 'win') continue;
+
+    const wins = m.sets.filter(s => s === 'win').length;
+    const losses = m.sets.filter(s => s === 'loss').length;
+    const w = wins;                // maps needed to win this match
+    if (w < MIN_WINS_FOR_SWEEP || losses !== w - 1) continue;
+
+    const opening = m.sets.slice(0, w - 1);
+    if (opening.every(s => s === 'loss')) reverseSweeps++;   // L L W W W
+    else if (opening.every(s => s === 'win')) closeCalls++;  // W W L L W
+  }
+
+  return {
+    longest_win_streak: longest,
+    current_win_streak: current,
+    reverse_sweeps: reverseSweeps,
+    close_calls: closeCalls,
+  };
+}
+
+async function getStageGap(client, id) {
+  const { rows } = await client.query(
+    `SELECT ROUND((me.rating - AVG(o.rating))::numeric) AS stage_gap
+     FROM team_rating me
+     JOIN team_rating o
+       ON o.stage_id = me.stage_id AND o.team_id <> me.team_id
+     WHERE me.team_id = $1
+     GROUP BY me.rating`,
+    [id]
+  );
+  if (!rows.length) return { stage_gap: 'n/a' };
+  const v = Number(rows[0].stage_gap);
+  return { diff_to_stage_avg: (v > 0 ? '+' : '') + v };
+}
+
 async function getTeamDetails(host, user, password, database, id) {
   const client = new Client({
     host: host,
@@ -408,7 +486,16 @@ async function getTeamDetails(host, user, password, database, id) {
         FROM SatsCalculator sc
         CROSS JOIN BestWorstMap bwm ;`,
     );
-     const data = Object.entries(result.rows[0]).map(([key,value])=>({txt:key,value:String(value)}));
+
+    const streaks = await getStreakStats(client, id);
+    const stage_gap = await getStageGap(client,id);
+    const data = [
+      ...Object.entries(result.rows[0]),
+      ...Object.entries(streaks),
+      ...Object.entries(stage_gap),
+      ...Object.entries({"ideen_für_mehr_stats?":"DM me :3"})
+    ].map(([key, value]) => ({ txt: key, value: String(value) }));
+     
      return data;
      
   } catch (error) {
