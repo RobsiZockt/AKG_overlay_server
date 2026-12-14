@@ -7438,5 +7438,628 @@
       "size": 0
     },
     "reportEnabled": false
+  },
+  "1000000000000000013": {
+    "id": "1000000000000000013",
+    "publicNotes": null,
+    "opponents": [
+      {
+        "participant": {
+          "id": "2590957835701493759",
+          "logo": {
+            "id": "2592852299868391411"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "LESGO",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2592852299868391411/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2592852299868391411/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2592852299868391411/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2592852299868391411/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2592852299868391411/logo_large"
+            }
+          },
+          "name": "LES GOOO",
+          "team": null,
+          "lineup": []
+        },
+        "number": 1,
+        "position": 1,
+        "rank": null,
+        "result": "win",
+        "forfeit": false,
+        "score": 3,
+        "properties": {}
+      },
+      {
+        "participant": {
+          "id": "2590331218635223039",
+          "logo": {
+            "id": "2594474643492497394"
+          },
+          "type": "team",
+          "customFieldValues": {
+            "teamkurzel": "UDS",
+            "logo": {
+              "icon_small": "https://play.toornament.com/media/file/2594474643492497394/icon_small",
+              "icon_medium": "https://play.toornament.com/media/file/2594474643492497394/icon_medium",
+              "logo_small": "https://play.toornament.com/media/file/2594474643492497394/logo_small",
+              "logo_medium": "https://play.toornament.com/media/file/2594474643492497394/logo_medium",
+              "logo_large": "https://play.toornament.com/media/file/2594474643492497394/logo_large"
+            }
+          },
+          "name": "bUDSweiser",
+          "team": null,
+          "lineup": []
+        },
+        "number": 2,
+        "position": 2,
+        "rank": null,
+        "result": "loss",
+        "forfeit": false,
+        "score": 0,
+        "properties": {}
+      }
+    ],
+    "matchSets": [
+      {
+        "number": 1,
+        "type": "duel",
+        "scoreType": "points",
+        "status": "completed",
+        "opponents": [
+          {
+            "number": 1,
+            "position": 1,
+            "rank": null,
+            "result": "win",
+            "forfeit": false,
+            "score": 2,
+            "properties": {}
+          },
+          {
+            "number": 2,
+            "position": 2,
+            "rank": null,
+            "result": "loss",
+            "forfeit": false,
+            "score": 0,
+            "properties": {}
+          }
+        ],
+        "properties": {
+          "map": "nepal"
+        }
+      },
+      {
+        "number": 2,
+        "type": "duel",
+        "scoreType": "points",
+        "status": "completed",
+        "opponents": [
+          {
+            "number": 1,
+            "position": 1,
+            "rank": null,
+            "result": "win",
+            "forfeit": false,
+            "score": 1,
+            "properties": {}
+          },
+          {
+            "number": 2,
+            "position": 2,
+            "rank": null,
+            "result": "loss",
+            "forfeit": false,
+            "score": 0,
+            "properties": {}
+          }
+        ],
+        "properties": {
+          "map": "esperanca"
+        }
+      },
+      {
+        "number": 3,
+        "type": "duel",
+        "scoreType": "points",
+        "status": "completed",
+        "opponents": [
+          {
+            "number": 1,
+            "position": 1,
+            "rank": null,
+            "result": "win",
+            "forfeit": false,
+            "score": 3,
+            "properties": {}
+          },
+          {
+            "number": 2,
+            "position": 2,
+            "rank": null,
+            "result": "loss",
+            "forfeit": false,
+            "score": 2,
+            "properties": {}
+          }
+        ],
+        "properties": {
+          "map": "suravasa"
+        }
+      },
+      {
+        "number": 4,
+        "type": "duel",
+        "scoreType": "points",
+        "status": "pending",
+        "opponents": [
+          {
+            "number": 1,
+            "position": 1,
+            "rank": null,
+            "result": null,
+            "forfeit": false,
+            "score": null,
+            "properties": {}
+          },
+          {
+            "number": 2,
+            "position": 2,
+            "rank": null,
+            "result": null,
+            "forfeit": false,
+            "score": null,
+            "properties": {}
+          }
+        ],
+        "properties": {
+          "map": null
+        }
+      },
+      {
+        "number": 5,
+        "type": "duel",
+        "scoreType": "points",
+        "status": "pending",
+        "opponents": [
+          {
+            "number": 1,
+            "position": 1,
+            "rank": null,
+            "result": null,
+            "forfeit": false,
+            "score": null,
+            "properties": {}
+          },
+          {
+            "number": 2,
+            "position": 2,
+            "rank": null,
+            "result": null,
+            "forfeit": false,
+            "score": null,
+            "properties": {}
+          }
+        ],
+        "properties": {
+          "map": null
+        }
+      },
+      {
+        "number": 6,
+        "type": "duel",
+        "scoreType": "points",
+        "status": "pending",
+        "opponents": [
+          {
+            "number": 1,
+            "position": 1,
+            "rank": null,
+            "result": null,
+            "forfeit": false,
+            "score": null,
+            "properties": {}
+          },
+          {
+            "number": 2,
+            "position": 2,
+            "rank": null,
+            "result": null,
+            "forfeit": false,
+            "score": null,
+            "properties": {}
+          }
+        ],
+        "properties": {
+          "map": null
+        }
+      },
+      {
+        "number": 7,
+        "type": "duel",
+        "scoreType": "points",
+        "status": "pending",
+        "opponents": [
+          {
+            "number": 1,
+            "position": 1,
+            "rank": null,
+            "result": null,
+            "forfeit": false,
+            "score": null,
+            "properties": {}
+          },
+          {
+            "number": 2,
+            "position": 2,
+            "rank": null,
+            "result": null,
+            "forfeit": false,
+            "score": null,
+            "properties": {}
+          }
+        ],
+        "properties": {
+          "map": null
+        }
+      }
+    ],
+    "tournament": {
+      "id": "2562692125320538111",
+      "discipline": "overwatch2",
+      "name": "Uniliga OW Winter 2026/27",
+      "status": "running",
+      "participantType": "team",
+      "scheduledDateStart": "2026-10-21",
+      "scheduledDateEnd": "2027-02-28",
+      "public": false,
+      "logo": {
+        "id": "2562692125328926718"
+      },
+      "settings": {
+        "paymentGateway": null,
+        "discipline": {
+          "map": {
+            "aatlis": {
+              "label": "Aatlis"
+            },
+            "antarctic_peninsula": {
+              "label": "Antarctic Peninsula"
+            },
+            "blizzard_world": {
+              "label": "Blizzard World"
+            },
+            "busan": {
+              "label": "Busan"
+            },
+            "circuit_royal": {
+              "label": "Circuit Royal"
+            },
+            "colosseo": {
+              "label": "Colosseo"
+            },
+            "dorado": {
+              "label": "Dorado"
+            },
+            "eichenwalde": {
+              "label": "Eichenwalde"
+            },
+            "esperanca": {
+              "label": "Esperança"
+            },
+            "hanaoka": {
+              "label": "Hanaoka"
+            },
+            "havana": {
+              "label": "Havana"
+            },
+            "hollywood": {
+              "label": "Hollywood"
+            },
+            "ilios": {
+              "label": "Ilios"
+            },
+            "junkertown": {
+              "label": "Junkertown"
+            },
+            "king_s_row": {
+              "label": "King's Row"
+            },
+            "lijiang_tower": {
+              "label": "Lijiang Tower"
+            },
+            "midtown": {
+              "label": "Midtown"
+            },
+            "neon_junction": {
+              "label": "Neon Junction"
+            },
+            "nepal": {
+              "label": "Nepal"
+            },
+            "new_junk_city": {
+              "label": "New Junk City"
+            },
+            "new_queen_street": {
+              "label": "New Queen Street"
+            },
+            "numbani": {
+              "label": "Numbani"
+            },
+            "oasis": {
+              "label": "Oasis"
+            },
+            "paraiso": {
+              "label": "Paraíso"
+            },
+            "rialto": {
+              "label": "Rialto"
+            },
+            "route_66": {
+              "label": "Route 66"
+            },
+            "runasapi": {
+              "label": "Runasapi"
+            },
+            "samoa": {
+              "label": "Samoa"
+            },
+            "shambali_monastery": {
+              "label": "Shambali Monastery"
+            },
+            "suravasa": {
+              "label": "Suravasa"
+            },
+            "throne_of_anubis": {
+              "label": "Throne of Anubis"
+            },
+            "watchpoint_gibraltar": {
+              "label": "Watchpoint: Gibraltar"
+            },
+            "watchpoint_grimsvoetn": {
+              "label": "Watchpoint: Grimsvötn"
+            }
+          }
+        }
+      }
+    },
+    "stage": {
+      "id": "1100000000000000000",
+      "tournament": {
+        "id": "2562692125320538111"
+      },
+      "number": 99,
+      "name": "Seeding Week[Manual Inserted]",
+      "type": "oneshot",
+      "status": "completed",
+      "closed": true,
+      "settings": {
+        "size": 30,
+        "arrival": "sequential",
+        "departure": "mirror",
+        "nb_groups": 2,
+        "calculators": [
+          {
+            "name": "match_result_points",
+            "options": {
+              "win": 100,
+              "draw": 0,
+              "loss": 0
+            }
+          },
+          {
+            "name": "match_result_forfeit_penalties",
+            "options": {
+              "forfeit": 0
+            }
+          },
+          {
+            "name": "match_set_result_points",
+            "options": {
+              "win": 1,
+              "draw": 0,
+              "loss": -1
+            }
+          }
+        ],
+        "tiebreakers": [
+          {
+            "name": "match_score_difference_overall",
+            "options": {}
+          },
+          {
+            "name": "points_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "match_score_difference_head_to_head",
+            "options": {}
+          },
+          {
+            "name": "manual",
+            "options": {}
+          }
+        ],
+        "group_naming": "number",
+        "round_naming": "number",
+        "pairing_method": "p_balanced"
+      }
+    },
+    "group": {
+      "id": "1010000000000000002",
+      "number": 2,
+      "name": "3. Liga",
+      "status": "completed",
+      "closed": false,
+      "settings": {
+        "size": 8,
+        "pairing_values": [
+          [
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              7
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              6
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              5
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        ]
+      }
+    },
+    "round": {
+      "id": "1100000000000000101",
+      "number": 1,
+      "name": "Round 1",
+      "status": "completed",
+      "closed": true
+    },
+    "number": 1,
+    "type": "duel",
+    "scoreType": "points",
+    "status": "completed",
+    "scheduledDatetime": null,
+    "playedAt": "2026-12-14T11:00:00+00:00",
+    "reportStatus": null,
+    "reportClosed": true,
+    "settings": {
+      "format": {
+        "type": "best_of",
+        "options": {
+          "interrupt": false,
+          "calculation": "none",
+          "nb_match_sets": 7
+        }
+      },
+      "report": {
+        "proof": {
+          "accepts": [
+            "image"
+          ]
+        },
+        "enabled": false
+      },
+      "size": 0
+    },
+    "reportEnabled": false
   }
 }

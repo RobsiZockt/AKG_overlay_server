@@ -668,6 +668,51 @@
   {
     "properties": {
       "score_for": 3,
+      "score_against": 0,
+      "score_difference": 3,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590957835701493759",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000002",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 2,
+    "position": 2,
+    "rank": 2,
+    "points": 1,
+    "participant": {
+      "id": "2590957835701493759",
+      "logo": {
+        "id": "2592852299868391411"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "LESGO",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2592852299868391411/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2592852299868391411/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2592852299868391411/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2592852299868391411/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2592852299868391411/logo_large"
+        }
+      },
+      "name": "LES GOOO",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 3,
       "score_against": 1,
       "score_difference": 2,
       "wins": 1,
@@ -685,9 +730,9 @@
         }
       }
     },
-    "number": 2,
-    "position": 2,
-    "rank": 2,
+    "number": 3,
+    "position": 3,
+    "rank": 3,
     "points": 1,
     "participant": {
       "id": "2590337051487920127",
@@ -730,9 +775,9 @@
         }
       }
     },
-    "number": 3,
-    "position": 3,
-    "rank": 3,
+    "number": 4,
+    "position": 4,
+    "rank": 4,
     "points": 1,
     "participant": {
       "id": "2590293821056663551",
@@ -775,9 +820,9 @@
         }
       }
     },
-    "number": 4,
-    "position": 4,
-    "rank": 4,
+    "number": 5,
+    "position": 5,
+    "rank": 5,
     "points": 1,
     "participant": {
       "id": "2590325631906181119",
@@ -820,9 +865,9 @@
         }
       }
     },
-    "number": 5,
-    "position": 5,
-    "rank": 5,
+    "number": 6,
+    "position": 6,
+    "rank": 6,
     "points": 1,
     "participant": {
       "id": "2590309754596816895",
@@ -856,9 +901,9 @@
         }
       }
     },
-    "number": 6,
-    "position": 6,
-    "rank": 6,
+    "number": 7,
+    "position": 7,
+    "rank": 7,
     "points": 0,
     "participant": {
       "id": "2590371840929994751",
@@ -901,9 +946,9 @@
         }
       }
     },
-    "number": 7,
-    "position": 7,
-    "rank": 7,
+    "number": 8,
+    "position": 8,
+    "rank": 8,
     "points": 0,
     "participant": {
       "id": "2590359482246379519",
@@ -937,9 +982,9 @@
         }
       }
     },
-    "number": 8,
-    "position": 8,
-    "rank": 8,
+    "number": 9,
+    "position": 9,
+    "rank": 9,
     "points": 0,
     "participant": {
       "id": "2590351879733934079",
@@ -973,9 +1018,9 @@
         }
       }
     },
-    "number": 9,
-    "position": 9,
-    "rank": 9,
+    "number": 10,
+    "position": 10,
+    "rank": 10,
     "points": 0,
     "participant": {
       "id": "2590348178676869119",
@@ -1009,6 +1054,51 @@
       "played": 1,
       "forfeits": 0
     },
+    "id": "2590331218635223039",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000002",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 11,
+    "position": 11,
+    "rank": 11,
+    "points": 0,
+    "participant": {
+      "id": "2590331218635223039",
+      "logo": {
+        "id": "2594474643492497394"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "UDS",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2594474643492497394/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2594474643492497394/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2594474643492497394/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2594474643492497394/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2594474643492497394/logo_large"
+        }
+      },
+      "name": "bUDSweiser",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 0,
+      "score_against": 3,
+      "score_difference": -3,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "played": 1,
+      "forfeits": 0
+    },
     "id": "2590395688447619071",
     "ranking": {
       "group": {
@@ -1018,9 +1108,9 @@
         }
       }
     },
-    "number": 10,
-    "position": 10,
-    "rank": 10,
+    "number": 12,
+    "position": 12,
+    "rank": 12,
     "points": 0,
     "participant": {
       "id": "2590395688447619071",
