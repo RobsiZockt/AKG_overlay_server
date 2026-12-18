@@ -26,7 +26,7 @@ let leastGames = $state(Infinity);
 
     async function getData() {
     try {
-      const res = await fetch(`/api/pred/power_rating/pf`, {
+      const res = await fetch(`/api/pred/power_rating/pf/overall`, {
         method: "GET",
         headers: { "Content-Type": "application/json" },
       });

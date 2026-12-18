@@ -273,7 +273,7 @@ async function predict_map_outcome(
   };
 }
 
-async function getAllTeamRatings(glicko = null,host, user,password,db) {
+async function getAllTeamRatings(glicko = null,host, user,password,db,map) {
   // If the caller already processed the matches,
   // reuse that instance.
   
@@ -281,31 +281,42 @@ async function getAllTeamRatings(glicko = null,host, user,password,db) {
   const teams = await getTeamData(host, user,password,db);
   const teamLookup = new Map(teams.map((team) => [team.id, team]));
   const result = {};
-
+  let mapratingbyID;
+    if(map !="overall"){
+      const maprating = glicko.getAllMapRatings()[map];
+      mapratingbyID = Object.fromEntries(maprating);
+    }
   for (const [teamId, ratingData] of glicko.getAllTeams()) {
     const teamInfo = teamLookup.get(teamId);
-
     if (!teamInfo) {
       continue;
     }
 
+    let tmr; 
+    if(mapratingbyID!=undefined){
+      tmr = mapratingbyID[teamId];
+    }
+    
     result[teamId] = {
       name: teamInfo.name,
       rating: Number(ratingData.rating.toFixed(2)),
+      map_dev: Number((tmr?.deviation ?? 0).toFixed(2)),
       rd: Number(ratingData.rd.toFixed(2)),
+      map_rd: Number((tmr?.rd ?? 0).toFixed(2)),
       sigma: Number(ratingData.sigma.toFixed(5)),
       games: ratingData.games,
-      id:teamId,
+      map_games: tmr?.games ?? 0,
+      id: teamId,
     };
   }
 
   return result;
 }
 
-async function sendAllTeamRatings( host,  user, password, database) {
+async function sendAllTeamRatings( host,  user, password, database, map) {
   const sc = await loadToCache(host,  user, password, database);
- 
-  const allTeamRatings = await getAllTeamRatings(glicko,host, user,password,database);
+  
+  const allTeamRatings = await getAllTeamRatings(glicko,host, user,password,database,map);
 
   return Object.values(allTeamRatings).sort((a, b) => b.rating - a.rating);
   //return console.log(Object.values(allTeamRatings).sort((a, b) => b.rating - a.rating));

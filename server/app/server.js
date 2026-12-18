@@ -1316,29 +1316,23 @@ app.get("/pred/predict_current",[],async(req,res)=>{
   }
 })
 
-app.get("/pred/power_rating/:db",
+app.get("/pred/power_rating/:db/:map",
 [],async(req,res)=>{
   try{
-    let db = req.params.db;
+    let {db,map} = req.params;
+    //Get teamrating of PREFIRE (for kjell / Tulow)
     if (db =="pf") {db = "prefire_clone";}
-    const content = await getDB.getAllTeamRatings("db","readonly_user","readonly_password",db);
+    const savemap=map.toLowerCase().replace(" ","_").replace(":","").replace("'","_");
+    const content = await getDB.getAllTeamRatings("db","readonly_user","readonly_password",db,savemap);
     //res.json(JSON.parse(content));
     res.json(content);
   } catch (err){
-    res.status(500).json({error:err});
+    res.status(500).json({error:err.message});
   }
 })
 
-//Get teamrating of PREFIRE (for kjell / Tulow)
-app.get("/pred/power_rating/pf",[],async(req,res)=>{
-   try{
-    const db = "prefire_clone";
-    const content = await getDB.getAllTeamRatings("db","readonly_user","readonly_password",db);
-    res.json(content);
-  } catch (err){
-    res.status(500).json({error:err});
-  }
-})
+
+
 
 app.get("/pred/IDV/:id/:season",[],async(req,res)=>{
   try{
