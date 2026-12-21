@@ -766,7 +766,7 @@
       "played": 1,
       "forfeits": 0
     },
-    "id": "2590293821056663551",
+    "id": "2590382746176030719",
     "ranking": {
       "group": {
         "id": "1010000000000000002",
@@ -778,6 +778,51 @@
     "number": 4,
     "position": 4,
     "rank": 4,
+    "points": 1,
+    "participant": {
+      "id": "2590382746176030719",
+      "logo": {
+        "id": "2590424334448570352"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "ECFS",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2590424334448570352/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2590424334448570352/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2590424334448570352/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2590424334448570352/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2590424334448570352/logo_large"
+        }
+      },
+      "name": "1. ECF SendHelpAgain",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 3,
+      "score_against": 2,
+      "score_difference": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590293821056663551",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000002",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 5,
+    "position": 5,
+    "rank": 5,
     "points": 1,
     "participant": {
       "id": "2590293821056663551",
@@ -820,9 +865,9 @@
         }
       }
     },
-    "number": 5,
-    "position": 5,
-    "rank": 5,
+    "number": 6,
+    "position": 6,
+    "rank": 6,
     "points": 1,
     "participant": {
       "id": "2590325631906181119",
@@ -865,9 +910,9 @@
         }
       }
     },
-    "number": 6,
-    "position": 6,
-    "rank": 6,
+    "number": 7,
+    "position": 7,
+    "rank": 7,
     "points": 1,
     "participant": {
       "id": "2590309754596816895",
@@ -901,9 +946,9 @@
         }
       }
     },
-    "number": 7,
-    "position": 7,
-    "rank": 7,
+    "number": 8,
+    "position": 8,
+    "rank": 8,
     "points": 0,
     "participant": {
       "id": "2590371840929994751",
@@ -946,9 +991,9 @@
         }
       }
     },
-    "number": 8,
-    "position": 8,
-    "rank": 8,
+    "number": 9,
+    "position": 9,
+    "rank": 9,
     "points": 0,
     "participant": {
       "id": "2590359482246379519",
@@ -982,9 +1027,9 @@
         }
       }
     },
-    "number": 9,
-    "position": 9,
-    "rank": 9,
+    "number": 10,
+    "position": 10,
+    "rank": 10,
     "points": 0,
     "participant": {
       "id": "2590351879733934079",
@@ -994,6 +1039,51 @@
         "teamkurzel": "RUBGA"
       },
       "name": "RUB Goats Aqua",
+      "team": null,
+      "lineup": []
+    }
+  },
+  {
+    "properties": {
+      "score_for": 2,
+      "score_against": 3,
+      "score_difference": -1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "played": 1,
+      "forfeits": 0
+    },
+    "id": "2590401095831134207",
+    "ranking": {
+      "group": {
+        "id": "1010000000000000002",
+        "stage": {
+          "id": "1100000000000000000"
+        }
+      }
+    },
+    "number": 11,
+    "position": 11,
+    "rank": 11,
+    "points": 0,
+    "participant": {
+      "id": "2590401095831134207",
+      "logo": {
+        "id": "2594465521989808112"
+      },
+      "type": "team",
+      "customFieldValues": {
+        "teamkurzel": "UKGR",
+        "logo": {
+          "icon_small": "https://play.toornament.com/media/file/2594465521989808112/icon_small",
+          "icon_medium": "https://play.toornament.com/media/file/2594465521989808112/icon_medium",
+          "logo_small": "https://play.toornament.com/media/file/2594465521989808112/logo_small",
+          "logo_medium": "https://play.toornament.com/media/file/2594465521989808112/logo_medium",
+          "logo_large": "https://play.toornament.com/media/file/2594465521989808112/logo_large"
+        }
+      },
+      "name": "UKG Runaway",
       "team": null,
       "lineup": []
     }
@@ -1018,9 +1108,9 @@
         }
       }
     },
-    "number": 10,
-    "position": 10,
-    "rank": 10,
+    "number": 12,
+    "position": 12,
+    "rank": 12,
     "points": 0,
     "participant": {
       "id": "2590348178676869119",
@@ -1063,9 +1153,9 @@
         }
       }
     },
-    "number": 11,
-    "position": 11,
-    "rank": 11,
+    "number": 13,
+    "position": 13,
+    "rank": 13,
     "points": 0,
     "participant": {
       "id": "2590331218635223039",
@@ -1108,9 +1198,9 @@
         }
       }
     },
-    "number": 12,
-    "position": 12,
-    "rank": 12,
+    "number": 14,
+    "position": 14,
+    "rank": 14,
     "points": 0,
     "participant": {
       "id": "2590395688447619071",
