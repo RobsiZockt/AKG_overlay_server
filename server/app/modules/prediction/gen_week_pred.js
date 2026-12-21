@@ -8,7 +8,7 @@ let teamLookup=null;
 let teamLogos=null;
 
 let pool = new Pool();
-  
+
 
 function leagueState(matches) {
   const size = matches[0].group.settings.size;
@@ -29,6 +29,8 @@ function leagueState(matches) {
   return { current, nextDay, overdue };
 }
 
+const dayOf = m => m.round.number + (m.group?.name === "Losers Bracket" ? 1 : 0);
+
 function analyse(items) {
   // bucket by stage+group
   const buckets = new Map();
@@ -41,22 +43,26 @@ function analyse(items) {
   const stages = [];
   for (const [key, matches] of buckets) {
     const s = matches[0].stage;
-    const base = { key, stageId: s.id, name: s.name, type: s.type, stageNumber: s.number };
-
-    if (s.type === "league" && matches[0].group) {
+    const base = { key, stageId: s.id, name: s.name, type: s.type, stageNumber: s.number };   
+    const nums = matches.filter(m => m.round?.number != null).map(dayOf);
+    if ((s.type === "league") && matches[0].group) {
       stages.push({ ...base, ...leagueState(matches) });
     } else {
-      // swiss + wildcard/relegation/unknown: highest round returned = current
-      const nums = matches.map(m => m.round?.number).filter(n => n != null);
-      stages.push({ ...base, current: nums.length ? Math.max(...nums) : null, overdue: [] });
+      // brackets: earliest open round; swiss/unknown: latest generated round
+      const pick = s.type.endsWith("elimination") ? Math.min : Math.max;
+      stages.push({ ...base, current: nums.length ? pick(...nums) : null, overdue: [] });
     }
   }
 
-  // global matchday = most common current among leagues
+  // only regular-season stages vote
+  const VOTERS = new Set(["league", "single_elimination", "double_elimination"]);
   const counts = new Map();
-  for (const st of stages.filter(x => x.type === "league" && x.current != null))
+  for (const st of stages) {
+    if (!VOTERS.has(st.type) || st.current == null) continue;
     counts.set(st.current, (counts.get(st.current) ?? 0) + 1);
-  const globalDay = [...counts.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
+  }
+  // most votes wins; on a tie, the earlier day
+  const globalDay = [...counts].sort((a, b) => b[1] - a[1] || a[0] - b[0])[0]?.[0] ?? null;
 
   return { globalDay, stages };
 }
@@ -76,7 +82,7 @@ function run(items) {
   // matchday -> stage -> matchups
   const days = new Map();
   for (const m of open) {
-    const d = m.round.number;
+    const d = dayOf(m);
     if (!days.has(d)) days.set(d, new Map());
     const byStage = days.get(d);
     const sk = m.stage.id;
@@ -325,11 +331,13 @@ async function Gen_Pred(db) {
     teamLookup = await loadTeams();
     teamLogos = await loadLogos();
     let predictions = [];
-    const all_matches = await getMatchups();;
+    const all_matches = await getMatchups();
     const matches = all_matches.matchdays.find(d=> d.day == all_matches.globalDay);
+    console.log(matches);
     for(stage of matches.stages){
         let results=[];
         for(m of stage.matchups){
+          console.log(m);
             const dat = await predict_map_outcome(glicko,"OVERALL",m[0],m[1],0,0,0);
             results.push(dat);
         };
