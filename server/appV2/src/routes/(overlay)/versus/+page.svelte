@@ -29,14 +29,14 @@
         <PlayerBar team="blue" name={p.name} main={p.main} extra={p.extra} role={p.role} slot={p.id} />
       {/each}
       <!-- rtl so blue fills from the center side; the mini bar resets to ltr -->
-      <div class="grid grid-cols-3 grid-rows-2 gap-3 [direction:rtl]">
+      <div class="grid grid-cols-3 grid-rows-2 gap-3 pr-4 [direction:rtl]">
         {#each blueSubs as p (p.key)}
           <PlayerBarMini team="blue" name={p.name} main={p.main} role={p.role} />
         {/each}
       </div>
     </section>
 
-    <div class="flex items-center justify-center">
+    <div class="flex items-center justify-center pb-[180px]">
       <span class="font-[teko] text-[120px] leading-none text-white drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)]">VS</span>
     </div>
 
@@ -44,7 +44,7 @@
       {#each redStarters as p (p.key)}
         <PlayerBar team="red" name={p.name} main={p.main} extra={p.extra} role={p.role} slot={p.id} />
       {/each}
-      <div class="grid grid-cols-3 grid-rows-2 gap-3">
+      <div class="grid grid-cols-3 grid-rows-2 gap-3 pl-4">
         {#each redSubs as p (p.key)}
           <PlayerBarMini team="red" name={p.name} main={p.main} role={p.role} />
         {/each}
