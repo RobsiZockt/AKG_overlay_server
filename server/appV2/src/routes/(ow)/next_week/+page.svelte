@@ -5,7 +5,6 @@ import PredDisplay from "$lib/assets/Pred/pred_display.svelte";
   import OWFooter from "$lib/assets/ow/OW-Footer.svelte";
   import OWNav from "$lib/assets/ow/OW-Nav.svelte";
   import Title from "$lib/assets/ow/Title.svelte";
-  import Notification from "$lib/assets/Pred/Notification.svelte";
   import NotificationBar from "$lib/assets/ow/NotificationBar.svelte";
 
 let predictData;
@@ -46,6 +45,7 @@ async function get_week_Pred() {
   <!---->
 </div>
 <div class="bg-[#1e1e1e] flex flex-col items-center justify-center w-full max-w-[1330px]">
+{#if predictData != 0}
   {#each predictData as stage}
   <div class="w-full py-6">
       <span class="font-[Cascadia Mono] text-white text-3xl drop-shadow-[0_1.4px_1.4px_rgba(0,0,0,0.8)] whitespace-pre font-mono p-2 underline">{stage.stage}</span>
@@ -63,6 +63,11 @@ async function get_week_Pred() {
       </div>
       {/if}
   {/each}
+  {:else}
+  <div class="">
+    Wow, so much Empty
+  </div>
+  {/if}
   </div>
 <OWFooter></OWFooter>
 </div>
