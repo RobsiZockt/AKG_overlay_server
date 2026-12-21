@@ -3,11 +3,12 @@
     import { onMount } from "svelte";
 
     let {mode="", time=""} = $props();
-    onMount(()=>stream_config_static.load());
     const target = $state(new Date());
     let finished = $state(false);
     let timer = $state([0,0,0]);
 
+    const SHOW_CLOCK_AFTER_MS = 2 * 60 * 1000; // 2 minutes at 00:00
+    let finishedAt = null;
 
     $effect(()=>{
         if(time=="") return;
@@ -26,22 +27,36 @@
 
     function update(){
         const now = new Date();
-        const diff = target-now;
 
-        if(diff<=0){
-            finished=true;
-            clearInterval(calc);
+        if(finished){
+            // countdown is over: after 2 min of 00:00 show the current time
+            if(now - finishedAt >= SHOW_CLOCK_AFTER_MS){
+                timer = [now.getHours(), now.getMinutes(), now.getSeconds()];
+            }
             return;
         }
-        
+
+        const diff = target - now;
+
+        if(diff<=0){
+            finished = true;
+            finishedAt = now;
+            timer = [0,0,0];
+            return;
+        }
+
         const hours = Math.floor(diff / (1000 * 60 * 60));
         const minutes = Math.floor((diff / (1000 * 60)) % 60);
         const seconds = Math.floor((diff / 1000) % 60);
 
         timer = [hours,minutes,seconds];
-
     }
-    const calc =setInterval(update,500);
+
+    onMount(()=>{
+        stream_config_static.load();
+        const calc = setInterval(update,500);
+        return ()=>clearInterval(calc);
+    });
 
     const classconf="text-white text-8xl";
 </script>
