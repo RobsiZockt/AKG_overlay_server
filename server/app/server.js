@@ -1481,6 +1481,10 @@ app.get('/me/admin',reqAuth,reqRole("admin"),async(req,res)=>{
  res.status(200).json({status: "ok"});
 })
 
+app.get('/me/previs',reqAuth,reqRole("previs"),async(req,res)=>{
+ res.status(200).json({status: "ok"});
+})
+
 // END AUTH API
 
 
