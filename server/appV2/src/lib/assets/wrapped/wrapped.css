@@ -1,0 +1,7 @@
+/* Shared text helpers. Component styles override these. */
+.tk { display: block; transform: translateY(.1em); text-shadow: 0 1.4px 1.4px rgba(0,0,0,.8); }
+.dim { color: #9ca3af; }
+.small { font-size: 30px; }
+.accent { color: var(--e, var(--c)); }
+.bignum { font-size: 250px; font-weight: 600; line-height: .8; }
+.vline { width: 1px; align-self: stretch; background: rgba(255,255,255,.25); transform: skewX(-24deg); }
