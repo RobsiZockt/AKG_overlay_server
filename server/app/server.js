@@ -40,6 +40,7 @@ const getDB = require("./modules/prediction/create_pred_from_db.js");
 const init_insertDB = require("./modules/prediction/pipeline_run_ff.js");
 const init_DB = require("./modules/prediction/create_new_db.js");
 const get_next_pred = require("./modules/prediction/gen_week_pred.js");
+const getWrapped = require("./modules/prediction/wrapped/getwrapped.js");
 const { type } = require("os");
 
 // AUTH SYS
@@ -1322,7 +1323,7 @@ app.get("/pred/power_rating/:db/:map",
     let {db,map} = req.params;
     //Get teamrating of PREFIRE (for kjell / Tulow)
     if (db =="pf") {db = "prefire_clone";}
-    const savemap=map.toLowerCase().replace(" ","_").replace(":","").replace("'","_");
+    const savemap=map.toLowerCase().replaceAll(" ","_").replace(":","").replace("'","_").replace("ö","oe");
     const content = await getDB.getAllTeamRatings("db","readonly_user","readonly_password",db,savemap);
     //res.json(JSON.parse(content));
     res.json(content);
@@ -1638,6 +1639,42 @@ app.get("/matches/:toornament_id/:groupid",cors(corsOptions),async(req,res)=>{
 })
 
 // END BETTER TOORNAMENT
+
+// START WRAPPED API
+
+app.get("/wrapped/teamcolors",reqAuth,reqRole("previs"),async(req,res)=>{
+    try{
+  const details = await getWrapped.getColors("wise_26");
+  res.json(details);
+  }
+  catch(error){
+      res.status(500).json({error: error.message});
+  }
+})
+
+app.get("/wrapped/:team",reqAuth,reqRole("previs"),async(req,res)=>{
+    
+  try{
+    console.log(decodeURIComponent(req.params.team).toUpperCase());
+  const id = await getDB.getTeamIDbyKurz("db","readonly_user","readonly_password","wise_26",decodeURIComponent(req.params.team));
+  const details = await getWrapped.get(id,"wise_26");
+  res.json(details);
+  }
+  catch(error){
+      res.status(500).json({error: error.message});
+  }
+})
+
+app.post("/wrapped/",reqAuth,reqRole("previs"),async(req,res)=>{  
+  try{
+  const details = await getWrapped.create("wise_26",map_data);
+  res.json(details);
+  }
+  catch(error){
+      res.status(500).json({error: "Something went terrible wrong, check if folder exists."});
+  }
+})
+//END WRAPPED API
 
 app.listen(PORT, '0.0.0.0', () => console.log(`Server is listening on ${PORT}`));
 

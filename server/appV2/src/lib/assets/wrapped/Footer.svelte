@@ -1,6 +1,6 @@
 <footer>
   <span class="tk dim">RZ Power Rating</span>
-  <span class="tk dim">v0.0 Sonnet5.5 we are so cooked</span>
+  <span class="tk dim">v0.5</span>
 </footer>
 
 <style>

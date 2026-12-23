@@ -14,7 +14,14 @@
     position: relative; box-sizing: border-box; padding: 40px 40px 32px;
     background: linear-gradient(180deg, color-mix(in srgb, var(--e) 35%, transparent), transparent 70%), #000000ee;
     box-shadow: inset 0 6px 0 0 var(--e);
-    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 68px), calc(100% - 30px) 100%, 0 100%);
+    clip-path: polygon(
+      26px 0,
+      100% 0,
+      100% calc(100% - 68px),
+      calc(100% - 30px) 100%,
+      0 100%,
+      0 58px
+    );
   }
   .tag {
     position: absolute; top: 6px; left: 0; height: 52px; padding: 0 30px 0 44px;

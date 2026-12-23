@@ -5,7 +5,13 @@
 </script>
 
 <Panel tag={map.kind} color={map.color} class="map">
-  <div class="shot"><span class="tk">{map.type}</span></div>
+    <div class="shot" class:has-img={map.url}>
+    {#if map.url}
+      <img src={map.url} alt={map.name} />
+    {:else}
+      <span class="tk">{map.type}</span>
+    {/if}
+  </div>
   <div class="minfo">
     <span class="tk mname">{map.name}</span>
     <div class="meta">
@@ -26,6 +32,11 @@
       repeating-linear-gradient(-66deg, rgba(255,255,255,.05) 0 14px, transparent 14px 28px),
       linear-gradient(160deg, color-mix(in srgb, var(--e) 40%, #111), #111);
     font-size: 100px; color: rgba(255,255,255,.18);
+  }
+  .shot img {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
   }
   .minfo { padding: 22px 32px 28px; }
   .mname { font-size: 68px; font-weight: 600; line-height: 1; }

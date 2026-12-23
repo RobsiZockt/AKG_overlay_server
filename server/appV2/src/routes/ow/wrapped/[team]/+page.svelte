@@ -5,6 +5,7 @@
   import OverviewPage from '$lib/assets/wrapped/pages/OverviewPage.svelte';;
   import HistoryPage from '$lib/assets/wrapped/pages/HistoryPage.svelte';
   import OneStatPage from '$lib/assets/wrapped/pages/OneStatPage.svelte';
+  import { teamdata } from '$lib/stores/TeamData.js';
 
   let { data } = $props();
 
@@ -31,6 +32,9 @@
     goto(url, { replaceState: true, noScroll: true, keepFocus: true });
   }
 </script>
+<svelte:head>
+  <title>OW Uniliga Wrapped - {data.wrapped.team.name}</title>
+</svelte:head>
 
 <!-- key: remount on every page so the animations replay -->
 {#key index}

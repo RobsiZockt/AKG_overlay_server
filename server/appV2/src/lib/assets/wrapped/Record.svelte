@@ -23,7 +23,7 @@
   section { display: flex; flex-direction: column; gap: 24px; flex: none; }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
   :global(.panel.stat) { height: 230px; padding-top: 74px; display: flex; align-items: center; gap: 24px; }
-  .bignum.sm { font-size: 150px; }
+  .bignum.sm { font-size: 110px; }
   .w { color: var(--c); font-weight: 600; }
   .l { color: #6b7280; font-weight: 600; }
   .sep { color: #4b5563; margin: 0 .08em; font-weight: 500; }
